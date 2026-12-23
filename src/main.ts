@@ -183,7 +183,7 @@ async function setYear(target: number, initial = false) {
         progress.hidden = false
         atlas.classList.add('waiting')
       }, 120)
-      const result = await loadBorders(year, initial ? download : undefined)
+      const result = await loadBorders(year, download)
       if (ticket !== own) return
       borders = result.sort(byArea)
     }
@@ -475,7 +475,7 @@ async function comparison(event: Battle, node: HTMLElement) {
   const dates = [stepYear(event.year, -1), event.end ?? event.year]
   const places = await Promise.all(
     dates.map(async (date) => {
-      const rows = await loadBorders(date)
+      const rows = await loadBorders(date, download)
       return rows.find((row) => within(row, event))
     }),
   )

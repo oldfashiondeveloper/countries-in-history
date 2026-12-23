@@ -1,3 +1,4 @@
+import { createHash } from 'node:crypto'
 import { defineConfig, loadEnv } from 'vite'
 import { readFileSync, mkdirSync, writeFileSync, readdirSync, statSync } from 'node:fs'
 import { resolve } from 'node:path'
@@ -90,6 +91,18 @@ export default defineConfig(({ mode }) => {
       { level: 9 },
     )
   }
+  // Deploy one content-addressed namespace for every mutually dependent
+  // binary. Keep the original paths for existing links and older clients.
+  const binaries = Object.entries(files).filter(([key]) => key.endsWith('.bin'))
+  for (const file of readdirSync('public/data/borders').sort()) {
+    if (file.endsWith('.bin'))
+      binaries.push(['data/borders/' + file, readFileSync('public/data/borders/' + file)])
+  }
+  const digest = createHash('sha256')
+  for (const [path, bytes] of binaries) digest.update(path).update(String(bytes.length)).update(bytes)
+  const dataPrefix = 'releases/' + digest.digest('hex').slice(0, 16) + '/'
+  for (const [path, bytes] of binaries) files[dataPrefix + path] = bytes
+
   function render(code: Language, entry?: Battle) {
     const zh = code === 'zh'
     const suffix = entry ? slug(entry) : ''
@@ -193,21 +206,11 @@ export default defineConfig(({ mode }) => {
     base,
     define: {
       __REGIONAL_ALIASES__: JSON.stringify(regionalAliases),
+      __DATA_PREFIX__: JSON.stringify(dataPrefix),
       __ASSET_BYTES__: JSON.stringify({
-        ...Object.fromEntries(
-          [
-            'maps/world.webp',
-            'maps/world-small.webp',
-            ...readdirSync('public/data/borders')
-              .filter((p) => p.endsWith('.bin'))
-              .map((p) => 'data/borders/' + p),
-          ].map((p) => [p, statSync('public/' + p).size]),
-        ),
-        ...Object.fromEntries(
-          Object.entries(files)
-            .filter(([k]) => k.endsWith('.bin'))
-            .map(([k, v]) => [k, v.length]),
-        ),
+        'maps/world.webp': statSync('public/maps/world.webp').size,
+        'maps/world-small.webp': statSync('public/maps/world-small.webp').size,
+        ...Object.fromEntries(binaries.map(([path, bytes]) => [path, bytes.length])),
       }),
     },
     build: { target: 'es2022', rolldownOptions: { input: ['index.html'] } },

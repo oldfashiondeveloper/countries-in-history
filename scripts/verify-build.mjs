@@ -62,6 +62,13 @@ for (const code of Object.keys(languages)) {
   }
 }
 console.log('Verified all event names in', Object.keys(languages).length, 'production locales.')
+const revisions = readdirSync('dist/releases')
+assert.equal(revisions.length, 1)
+assert.match(revisions[0], /^[0-9a-f]{16}$/)
+for (const name of readdirSync('dist/data', { recursive: true }).filter((name) => name.endsWith('.bin'))) {
+  const versioned = 'dist/releases/' + revisions[0] + '/data/' + name
+  assert.ok(readFileSync(versioned).equals(readFileSync('dist/data/' + name)), versioned)
+}
 const secrets = existsSync('.env')
   ? Object.entries(parseEnv(readFileSync('.env', 'utf8')))
       .filter(([k, v]) => k.startsWith('CLOUDFLARE_') && v.length > 7)

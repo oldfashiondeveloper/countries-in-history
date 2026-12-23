@@ -1,5 +1,6 @@
 // Fetch streams expose decoded bytes, which can differ from HTTP Content-Length.
 // Use the build's file sizes so gzip, Brotli and cached responses are comparable.
+declare const __DATA_PREFIX__: string
 declare const __ASSET_BYTES__: Record<string, number>
 const sizes = __ASSET_BYTES__
 const fractions = new Map<string, number>()
@@ -24,8 +25,10 @@ function update(path: string, loaded: number, complete: boolean) {
 
 export async function download(path: string) {
   update(path, 0, false)
-  const response = await fetch(import.meta.env.BASE_URL + path)
+  const prefix = path.startsWith('data/') ? __DATA_PREFIX__ : ''
+  const response = await fetch(import.meta.env.BASE_URL + prefix + path)
   if (!response.ok) throw new Error(path + ' HTTP ' + response.status)
+  if (previous === 100) return new Uint8Array(await response.arrayBuffer())
   if (!response.body) {
     const data = new Uint8Array(await response.arrayBuffer())
     update(path, data.length, true)

@@ -24,6 +24,14 @@ const browser = await chromium.launch({
   args,
 })
 const errors = []
+const revisions = new Set()
+function checkDataRequest(request) {
+  const path = new URL(request.url()).pathname
+  if (!path.endsWith('.bin')) return
+  const version = path.match(/\/releases\/([a-f0-9]{16})\/data\//)
+  if (!version) errors.push('Unversioned binary request ' + path)
+  else revisions.add(version[1])
+}
 const context = await browser.newContext({
   viewport: { width: 390, height: 844 },
   hasTouch: true,
@@ -32,6 +40,7 @@ const context = await browser.newContext({
   reducedMotion: 'reduce',
 })
 const page = await context.newPage()
+page.on('request', checkDataRequest)
 page.on('pageerror', (e) => errors.push(String(e)))
 page.on('response', (r) => {
   if (r.status() >= 400) errors.push([r.status(), new URL(r.url()).pathname])
@@ -274,6 +283,7 @@ try {
   await checkDefaultSpeed()
   console.log('First-load progress, 1× playback, nine translated roots and narrow-screen FAQs passed.')
   const pc = await browser.newPage({ viewport: { width: 1440, height: 900 }, reducedMotion: 'reduce' })
+  pc.on('request', checkDataRequest)
   pc.on('pageerror', (e) => errors.push(String(e)))
   await pc.goto(root)
   await pc.waitForSelector('#atlas.ready', { timeout: 25000 })
@@ -542,6 +552,7 @@ try {
   assert.ok((await pc.locator('#results button').count()) > 20)
   await clickPc('#dismiss')
   assert.deepEqual(errors, [])
+  assert.equal(revisions.size, 1)
   console.log(
     'Desktop navigation, trackpad-style input, timeline, autoplay, search, FAQ and SEO checks passed.',
   )
