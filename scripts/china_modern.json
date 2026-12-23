@@ -112,7 +112,7 @@
   {"en": "Battle of Liuhe", "zh": "浏河登陆战", "start": 1932, "end": 1932, "lat": 31.51, "lon": 121.27, "kind": "battle", "source": "https://zh.wikipedia.org/wiki/一二八事变"},
   {"en": "Rehe campaign", "zh": "热河战役", "start": 1933, "end": 1933, "lat": 40.98, "lon": 117.94, "kind": "campaign", "source": "https://zh.wikipedia.org/wiki/热河战役", "qid": "Q2948000"},
   {"en": "Fujian Rebellion", "zh": "福建事变", "start": 1933, "end": 1934, "lat": 26.08, "lon": 119.3, "kind": "campaign", "source": "https://zh.wikipedia.org/wiki/福建事变", "qid": "Q17004843"},
-  {"en": "Xi'an Incident", "zh": "西安事变", "start": 1936, "end": 1936, "lat": 34.36, "lon": 109.21, "kind": "campaign", "source": "https://zh.wikipedia.org/wiki/西安事变", "qid": "Q244941"},
+  {"en": "Xi'an Incident", "zh": "西安事变", "start": 1936, "end": 1936, "lat": 34.36, "lon": 109.21, "kind": "milestone", "source": "https://english.scio.gov.cn/featured/chinakeywords/2018-03/16/content_50715088.htm", "qid": "Q244941"},
   {"en": "First Phase Offensive in Korea", "zh": "抗美援朝第一次战役", "start": 1950, "end": 1950, "lat": 40.15, "lon": 125.79, "kind": "campaign", "source": "https://zh.wikipedia.org/wiki/第一次战役", "qid": "Q15932430"},
   {"en": "Third Phase Offensive in Korea", "zh": "抗美援朝第三次战役", "start": 1950, "end": 1951, "lat": 37.94, "lon": 126.76, "kind": "campaign", "source": "https://zh.wikipedia.org/wiki/第三次战役", "qid": "Q15928213"},
   {"en": "Second Phase Offensive in Korea", "zh": "抗美援朝第二次战役", "start": 1950, "end": 1950, "lat": 39.66, "lon": 125.9, "kind": "campaign", "source": "https://zh.wikipedia.org/wiki/朝鮮戰爭"},

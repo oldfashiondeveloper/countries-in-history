@@ -9,9 +9,9 @@ const down = i('ChevronDown', 14)
 export const layout = `
   <div id="glow"></div><canvas id="earth"></canvas><canvas id="map" tabindex="0" aria-label="${t.globe}"></canvas>
   <header>
-    <a class="brand" href="${import.meta.env.BASE_URL}${prefix(lang)}" aria-label="ChronoAtlas">
+    <a class="brand" href="${import.meta.env.BASE_URL}${prefix(lang)}" aria-label="Country History · ChronoAtlas">
       <img src="${import.meta.env.BASE_URL}mark.svg" width="46" height="46" alt="">
-      <span>${zh ? t.title : 'Chrono<em>Atlas</em>'}</span>
+      <span>${zh ? t.title : 'Country <em>History</em>'}</span>
     </a>
     <button id="search" aria-label="${t.search}">${i('Search', 19)}<span>${t.search}</span><kbd>/</kbd></button>
     <div id="options">
@@ -29,7 +29,7 @@ export const layout = `
     </button>
     <div class="stats">
       <button id="countries">${i('Flag', 16)}<span id="total"></span> ${t.countries}</button>
-      <button id="battles">${i('Swords', 17)}<span id="count"></span> ${t.battles}</button>
+      <button id="battles">${i('CalendarDays', 17)}<span id="count"></span> ${t.battles}</button>
     </div>
     <section id="key">
       <h2>${t.featured}</h2><div id="picks"></div>
@@ -37,7 +37,7 @@ export const layout = `
     </section>
   </div>
   <aside id="panel" class="glass" hidden></aside>
-  <button id="mobile-events" class="glass">${i('Swords', 16)} ${t.featured} ${i('ChevronRight', 13)}</button>
+  <button id="mobile-events" class="glass">${i('CalendarDays', 16)} ${t.featured} ${i('ChevronRight', 13)}</button>
   <div id="tools">
     <img class="compass" src="${import.meta.env.BASE_URL}compass.svg" alt="">
     <div>${btn('plus', 'Plus', t.plus, 21)}${btn('minus', 'Minus', t.minus, 21)}</div>

@@ -1,0 +1,420 @@
+[
+  {
+    "year": -1750,
+    "lat": 32.54,
+    "lon": 44.42,
+    "source": "https://www.louvre.fr/en/the-code-of-hammurabi",
+    "names": [
+      "Laws of Hammurabi inscribed on a stele (approx.)",
+      "《汉谟拉比法典》刻于石碑（约）",
+      "ハンムラビ法典を石碑に刻む（推定）",
+      "함무라비 법전 비석에 새김 (추정)",
+      "Gravure des lois de Hammurabi sur une stèle (date approximative)",
+      "Hammurapis Gesetze in Stein gemeißelt (ungefähr)",
+      "Inscripción de las leyes de Hammurabi en una estela (fecha aproximada)",
+      "Inscrição das leis de Hamurábi numa estela (data aproximada)",
+      "Incisione delle leggi di Hammurabi su una stele (data approssimativa)",
+      "Законы Хаммурапи высечены на стеле (приблизительно)",
+      "Hukum Hammurabi dipahat pada prasasti (perkiraan)"
+    ]
+  },
+  {
+    "year": -763,
+    "lat": 35.46,
+    "lon": 43.26,
+    "source": "https://eclipse.gsfc.nasa.gov/SEhistory/SEhistory.html",
+    "names": [
+      "Solar eclipse recorded in Assyria",
+      "亚述日食记录",
+      "アッシリアで日食を記録",
+      "아시리아의 일식 기록",
+      "Éclipse solaire consignée en Assyrie",
+      "Aufzeichnung einer Sonnenfinsternis in Assyrien",
+      "Eclipse solar registrado en Asiria",
+      "Eclipse solar registrado na Assíria",
+      "Eclissi solare documentata in Assiria",
+      "Солнечное затмение в ассирийских летописях",
+      "Gerhana Matahari dicatat di Asyur"
+    ]
+  },
+  {
+    "year": -518,
+    "lat": 29.935,
+    "lon": 52.891,
+    "source": "https://www.getty.edu/art/exhibitions/persia/explore.html",
+    "names": [
+      "Darius I founds Persepolis",
+      "大流士一世兴建波斯波利斯",
+      "ダレイオス1世がペルセポリスを建設",
+      "다리우스 1세의 페르세폴리스 건설",
+      "Darius Ier fonde Persépolis",
+      "Dareios I. gründet Persepolis",
+      "Darío I funda Persépolis",
+      "Dario I funda Persépolis",
+      "Dario I fonda Persepoli",
+      "Дарий I основывает Персеполь",
+      "Darius I mendirikan Persepolis"
+    ]
+  },
+  {
+    "year": -331,
+    "lat": 31.2,
+    "lon": 29.9,
+    "source": "https://www.bibalex.org/alexcinema/historical/background.html",
+    "names": [
+      "Founding of Alexandria in Egypt",
+      "埃及亚历山大城奠基",
+      "エジプトのアレクサンドリア建設",
+      "이집트 알렉산드리아 건설",
+      "Fondation d’Alexandrie en Égypte",
+      "Gründung Alexandrias in Ägypten",
+      "Fundación de Alejandría en Egipto",
+      "Fundação de Alexandria no Egito",
+      "Fondazione di Alessandria d’Egitto",
+      "Основание Александрии в Египте",
+      "Pendirian Aleksandria di Mesir"
+    ]
+  },
+  {
+    "year": -221,
+    "lat": 34.39,
+    "lon": 108.85,
+    "source": "https://mzzj.sh.gov.cn/2021xwzx_zxdt/20260713/21e360be322e43ed8d3351a6a2e22eb1.html",
+    "names": [
+      "Ying Zheng takes the title of First Emperor of Qin",
+      "嬴政称始皇帝",
+      "嬴政が秦の始皇帝を称す",
+      "영정이 진시황을 칭함",
+      "Ying Zheng prend le titre de premier empereur des Qin",
+      "Ying Zheng nimmt den Titel Erster Kaiser von Qin an",
+      "Ying Zheng adopta el título de primer emperador de Qin",
+      "Ying Zheng assume o título de primeiro imperador de Qin",
+      "Ying Zheng assume il titolo di primo imperatore di Qin",
+      "Ин Чжэн принимает титул первого императора Цинь",
+      "Ying Zheng menyandang gelar Kaisar Pertama Qin"
+    ]
+  },
+  {
+    "year": -138,
+    "lat": 34.33,
+    "lon": 108.86,
+    "source": "https://www.nopss.gov.cn/n1/2016/0524/c373410-28375131.html",
+    "names": [
+      "Zhang Qian departs on his first mission to Central Asia",
+      "张骞首次出使西域",
+      "張騫、初めて西域へ出発",
+      "장건의 첫 서역 사행",
+      "Première mission de Zhang Qian en Asie centrale",
+      "Zhang Qians erste Gesandtschaft nach Zentralasien",
+      "Primera misión de Zhang Qian a Asia Central",
+      "Primeira missão de Zhang Qian à Ásia Central",
+      "Prima missione di Zhang Qian in Asia centrale",
+      "Первое посольство Чжан Цяня в Центральную Азию",
+      "Misi pertama Zhang Qian ke Asia Tengah"
+    ]
+  },
+  {
+    "year": 105,
+    "lat": 34.73,
+    "lon": 112.63,
+    "source": "https://mzj.sh.gov.cn/lnb-wsws/20250916/be52dc4a525f4bdb8201d942df1d586c.html",
+    "names": [
+      "Cai Lun presents his papermaking method to the Han court",
+      "蔡伦向汉廷呈报造纸法",
+      "蔡倫が後漢の朝廷に製紙法を献上",
+      "채륜이 후한 조정에 제지법을 보고",
+      "Cai Lun présente sa méthode de fabrication du papier à la cour des Han",
+      "Cai Lun stellt dem Han-Hof sein Verfahren zur Papierherstellung vor",
+      "Cai Lun presenta su método de fabricación de papel a la corte Han",
+      "Cai Lun apresenta seu método de fabricação de papel à corte Han",
+      "Cai Lun presenta alla corte Han il suo metodo per produrre carta",
+      "Цай Лунь представляет способ изготовления бумаги двору Хань",
+      "Cai Lun memperkenalkan cara pembuatan kertas kepada istana Han"
+    ]
+  },
+  {
+    "year": 615,
+    "lat": 17.484,
+    "lon": -92.047,
+    "source": "https://www.famsi.org/mayawriting/calvin/royal_dynasties.pdf#page=24",
+    "names": [
+      "Pakal ascends the throne of Palenque",
+      "帕卡尔在帕伦克即位",
+      "パカルがパレンケ王に即位",
+      "파칼의 팔렝케 왕위 즉위",
+      "Pakal monte sur le trône de Palenque",
+      "Pakal besteigt den Thron von Palenque",
+      "Pakal asciende al trono de Palenque",
+      "Pakal sobe ao trono de Palenque",
+      "Pakal sale al trono di Palenque",
+      "Пакаль восходит на престол Паленке",
+      "Pakal naik takhta di Palenque"
+    ]
+  },
+  {
+    "year": 710,
+    "lat": 34.69,
+    "lon": 135.795,
+    "source": "https://whc.unesco.org/uploads/nominations/870.pdf#page=23",
+    "names": [
+      "Japan moves its capital to Nara",
+      "日本迁都平城京",
+      "平城京遷都",
+      "일본의 헤이조쿄 천도",
+      "Nara devient la capitale du Japon",
+      "Nara wird Hauptstadt Japans",
+      "Nara se convierte en capital de Japón",
+      "Nara torna-se capital do Japão",
+      "Nara diventa capitale del Giappone",
+      "Перенос столицы Японии в Нару",
+      "Nara menjadi ibu kota Jepang"
+    ]
+  },
+  {
+    "year": 762,
+    "lat": 33.34,
+    "lon": 44.36,
+    "source": "https://es.unesco.org/silkroad/sites/default/files/knowledge-bank-article/vol_IVa%20silk%20road_central%20asia%20under%20the%20umayyads%20and%20the%20early%20abbasids.pdf#page=14",
+    "names": [
+      "Al-Mansur founds Baghdad",
+      "曼苏尔创建巴格达",
+      "マンスールがバグダードを建設",
+      "알만수르의 바그다드 건설",
+      "Al-Mansur fonde Bagdad",
+      "Al-Mansur gründet Bagdad",
+      "Al-Mansur funda Bagdad",
+      "Al-Mansur funda Bagdá",
+      "Al-Mansur fonda Baghdad",
+      "Аль-Мансур основывает Багдад",
+      "Al-Mansur mendirikan Bagdad"
+    ]
+  },
+  {
+    "year": 1324,
+    "lat": 30.04,
+    "lon": 31.26,
+    "source": "https://caravans.library.northwestern.edu/tour/mansa-musas-hajj-to-mecca/",
+    "names": [
+      "Mansa Musa visits Cairo on his pilgrimage",
+      "曼萨·穆萨朝觐途中到访开罗",
+      "マンサ・ムーサが巡礼の途中でカイロを訪問",
+      "만사 무사가 순례 도중 카이로 방문",
+      "Mansa Moussa fait halte au Caire pendant son pèlerinage",
+      "Mansa Musa besucht auf seiner Pilgerreise Kairo",
+      "Mansa Musa visita El Cairo durante su peregrinación",
+      "Mansa Musa visita o Cairo durante sua peregrinação",
+      "Mansa Musa visita il Cairo durante il pellegrinaggio",
+      "Манса Муса посещает Каир во время паломничества",
+      "Mansa Musa singgah di Kairo dalam perjalanan haji"
+    ]
+  },
+  {
+    "year": 1325,
+    "lat": 35.79,
+    "lon": -5.81,
+    "source": "https://orias.berkeley.edu/resources-teachers/travels-ibn-battuta/journey/across-north-africa-cairo-1325",
+    "names": [
+      "Ibn Battuta leaves Tangier on pilgrimage",
+      "伊本·白图泰离开丹吉尔启程朝觐",
+      "イブン・バットゥータがタンジールから巡礼に出発",
+      "이븐 바투타가 탕헤르에서 순례길에 오름",
+      "Ibn Battûta quitte Tanger pour le pèlerinage",
+      "Ibn Battuta bricht von Tanger zur Pilgerfahrt auf",
+      "Ibn Battuta parte de Tánger en peregrinación",
+      "Ibn Battuta parte de Tânger em peregrinação",
+      "Ibn Battuta parte da Tangeri in pellegrinaggio",
+      "Ибн Баттута отправляется в паломничество из Танжера",
+      "Ibnu Batutah berangkat dari Tangier untuk berhaji"
+    ]
+  },
+  {
+    "year": 1405,
+    "lat": 31.51,
+    "lon": 121.26,
+    "source": "https://www.jsstb.gov.cn/mtjj/201301/t20130107_3520492.htm",
+    "names": [
+      "Zheng He begins his first ocean voyage",
+      "郑和首次下西洋",
+      "鄭和の第1回南海遠征",
+      "정화의 첫 대항해",
+      "Premier voyage maritime de Zheng He",
+      "Erste Seereise Zheng Hes",
+      "Primer viaje marítimo de Zheng He",
+      "Primeira viagem marítima de Zheng He",
+      "Primo viaggio marittimo di Zheng He",
+      "Первое морское путешествие Чжэн Хэ",
+      "Pelayaran pertama Cheng Ho"
+    ]
+  },
+  {
+    "year": 1507,
+    "lat": 19.344,
+    "lon": -99.09,
+    "source": "https://iztapalapa.cdmx.gob.mx/principal/boletines/boletines/Noviembre2025/021125BOL435.pdf#page=2",
+    "names": [
+      "New Fire ceremony at Cerro de la Estrella",
+      "星山新火仪式",
+      "セロ・デ・ラ・エストレージャで新火の儀式",
+      "세로데라에스트레야의 새 불 의식",
+      "Cérémonie du Feu nouveau au Cerro de la Estrella",
+      "Neufeuerzeremonie auf dem Cerro de la Estrella",
+      "Ceremonia del Fuego Nuevo en el Cerro de la Estrella",
+      "Cerimônia do Fogo Novo no Cerro de la Estrella",
+      "Cerimonia del Fuoco Nuovo sul Cerro de la Estrella",
+      "Церемония Нового огня на горе Серро-де-ла-Эстрелья",
+      "Upacara Api Baru di Cerro de la Estrella"
+    ]
+  },
+  {
+    "year": 1539,
+    "lat": 19.434,
+    "lon": -99.13,
+    "source": "https://www.dgcs.unam.mx/boletin/bdboletin/2004/2004_075zzz.html",
+    "names": [
+      "Mexico City's first printing press",
+      "墨西哥城首家印刷所开业",
+      "メキシコ市初の印刷所が開業",
+      "멕시코시티 최초의 인쇄소 설립",
+      "Première imprimerie de Mexico",
+      "Erste Druckerei in Mexiko-Stadt",
+      "Primera imprenta de la Ciudad de México",
+      "Primeira tipografia da Cidade do México",
+      "Prima tipografia di Città del Messico",
+      "Первая типография в Мехико",
+      "Percetakan pertama di Kota Meksiko"
+    ]
+  },
+  {
+    "year": 1551,
+    "lat": -12.044,
+    "lon": -77.032,
+    "source": "https://letras.unmsm.edu.pe/historia/",
+    "names": [
+      "Founding of San Marcos University in Lima",
+      "利马圣马尔科斯大学创立",
+      "リマにサン・マルコス大学創立",
+      "리마 산마르코스 대학교 설립",
+      "Fondation de l’université San Marcos à Lima",
+      "Gründung der Universität San Marcos in Lima",
+      "Fundación de la Universidad de San Marcos en Lima",
+      "Fundação da Universidade de San Marcos em Lima",
+      "Fondazione dell’Università di San Marcos a Lima",
+      "Основание университета Сан-Маркос в Лиме",
+      "Pendirian Universitas San Marcos di Lima"
+    ]
+  },
+  {
+    "year": 1700,
+    "lat": 45,
+    "lon": -125,
+    "source": "https://earthquake.usgs.gov/earthquakes/eventpage/official17000127050000000",
+    "names": [
+      "Cascadia earthquake and tsunami",
+      "卡斯卡迪亚地震与海啸",
+      "カスケード地震と津波",
+      "캐스케이디아 지진과 쓰나미",
+      "Séisme et tsunami de Cascadia",
+      "Erdbeben und Tsunami in Cascadia",
+      "Terremoto y tsunami de Cascadia",
+      "Terremoto e tsunami de Cascádia",
+      "Terremoto e tsunami della Cascadia",
+      "Землетрясение и цунами в Каскадии",
+      "Gempa bumi dan tsunami Cascadia"
+    ]
+  },
+  {
+    "year": 1869,
+    "lat": 31.26,
+    "lon": 32.31,
+    "source": "https://hd.housedivided.dickinson.edu/node/22823",
+    "names": [
+      "Opening of the Suez Canal",
+      "苏伊士运河通航",
+      "スエズ運河開通",
+      "수에즈 운하 개통",
+      "Inauguration du canal de Suez",
+      "Eröffnung des Suezkanals",
+      "Inauguración del canal de Suez",
+      "Inauguração do Canal de Suez",
+      "Inaugurazione del canale di Suez",
+      "Открытие Суэцкого канала",
+      "Pembukaan Terusan Suez"
+    ]
+  },
+  {
+    "year": 1900,
+    "lat": 40.04,
+    "lon": 94.81,
+    "source": "https://www.dha.ac.cn/info/1425/3608.htm",
+    "names": [
+      "Rediscovery of the Library Cave at Dunhuang",
+      "敦煌莫高窟藏经洞发现",
+      "敦煌莫高窟の蔵経洞発見",
+      "둔황 막고굴 장경동 발견",
+      "Redécouverte de la grotte de la Bibliothèque à Dunhuang",
+      "Wiederentdeckung der Bibliothekshöhle von Dunhuang",
+      "Redescubrimiento de la cueva de la Biblioteca de Dunhuang",
+      "Redescoberta da gruta da Biblioteca de Dunhuang",
+      "Riscoperta della grotta della Biblioteca di Dunhuang",
+      "Открытие пещерной библиотеки в Дуньхуане",
+      "Penemuan kembali Gua Perpustakaan di Dunhuang"
+    ]
+  },
+  {
+    "year": 1914,
+    "lat": 9.12,
+    "lon": -79.7,
+    "source": "https://pancanal.com/en/panama-canal-celebrates-96-years-of-service-to-global-trade/",
+    "names": [
+      "Opening of the Panama Canal",
+      "巴拿马运河通航",
+      "パナマ運河開通",
+      "파나마 운하 개통",
+      "Inauguration du canal de Panama",
+      "Eröffnung des Panamakanals",
+      "Inauguración del canal de Panamá",
+      "Inauguração do Canal do Panamá",
+      "Inaugurazione del canale di Panama",
+      "Открытие Панамского канала",
+      "Pembukaan Terusan Panama"
+    ]
+  },
+  {
+    "year": 1955,
+    "lat": -6.921,
+    "lon": 107.61,
+    "source": "https://history.state.gov/milestones/1953-1960/bandung-conf",
+    "names": [
+      "Asian–African Conference in Bandung",
+      "万隆亚非会议",
+      "バンドンでアジア・アフリカ会議",
+      "반둥 아시아·아프리카 회의",
+      "Conférence afro-asiatique de Bandung",
+      "Asiatisch-afrikanische Konferenz von Bandung",
+      "Conferencia Afroasiática de Bandung",
+      "Conferência Afro-Asiática de Bandung",
+      "Conferenza afroasiatica di Bandung",
+      "Конференция стран Азии и Африки в Бандунге",
+      "Konferensi Asia Afrika di Bandung"
+    ]
+  },
+  {
+    "year": 1963,
+    "lat": 9.015,
+    "lon": 38.767,
+    "source": "https://au.int/en/overview",
+    "names": [
+      "Founding of the Organisation of African Unity",
+      "非洲统一组织成立",
+      "アフリカ統一機構発足",
+      "아프리카 통일 기구 창설",
+      "Création de l’Organisation de l’unité africaine",
+      "Gründung der Organisation für Afrikanische Einheit",
+      "Fundación de la Organización para la Unidad Africana",
+      "Criação da Organização da Unidade Africana",
+      "Fondazione dell’Organizzazione dell’Unità Africana",
+      "Создание Организации африканского единства",
+      "Pembentukan Organisasi Persatuan Afrika"
+    ]
+  }
+]

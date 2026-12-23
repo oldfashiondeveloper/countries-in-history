@@ -11,6 +11,8 @@ export interface BorderEntry {
   qid: string
   wiki: string
   memberOf: string
+  region?: 'core' | 'culture' | 'warlord'
+  reference?: string
   /** First pack containing this record. Long intervals may span several packs. */
   chunk: number
 }

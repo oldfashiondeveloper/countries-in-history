@@ -17,7 +17,22 @@ for (const url of pages) {
   assert.ok(page.includes('type="module"') && page.includes('.css'))
   const structured = JSON.parse(page.match(/application\/ld\+json">([^<]+)<\/script>/)[1])
   assert.equal(structured['@graph'][0].url, url.href)
-  assert.equal(structured['@graph'][1].mainEntity.length, 8)
+  assert.equal(page.match(/<h1>/g)?.length, 1)
+  if (file === 'index.html') {
+    assert.match(page, /<title>Country History [^<]+ \| ChronoAtlas<\/title>/)
+    assert.match(page, /<h1>Country History [^<]+<\/h1>/)
+    assert.match(page, /<meta name="description" content="Explore country history /)
+    assert.match(page, /property="og:title" content="Country History /)
+    const website = structured['@graph'].find((item) => item['@type'] === 'WebSite')
+    assert.equal(website.name, 'Country History')
+    assert.equal(website.alternateName, 'ChronoAtlas')
+    assert.equal(website.url, url.href)
+  }
+  assert.equal(structured['@graph'][1].mainEntity.length, 9)
+  assert.match(
+    structured['@graph'][1].mainEntity.at(-1).acceptedAnswer.text,
+    /oldfashiondeveloper\/countries-in-history.*PR/,
+  )
   assert.equal(page.match(/<link rel="alternate"/g).length, 12)
   assert.ok(page.includes('https://github.com/oldfashiondeveloper/countries-in-history'))
   assert.ok(page.includes('MIT-NO-Claude') && !page.includes('undefined'))
@@ -27,7 +42,7 @@ for (const url of pages) {
     assert.equal(structured['@graph'][0]['@type'], 'Article')
   }
   for (const link of page.matchAll(/(?:href|src)="(\/[^"]+)"/g)) {
-    const local = link[1].slice(pages[0].pathname.length)
+    const local = new URL(link[1], url).pathname.slice(pages[0].pathname.length)
     assert.ok(existsSync('dist/' + local), link[1])
   }
 }

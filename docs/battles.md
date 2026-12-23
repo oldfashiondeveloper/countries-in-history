@@ -1,10 +1,10 @@
-# Battle data
+# Battles and historical events
 
 The checked-in [battle index](../public/data/battles/index.json) combines an editorial supplement with a static, offline-readable extract of structured facts contributed to [Wikidata](https://www.wikidata.org/wiki/Wikidata:Licensing) under [CC0](https://creativecommons.org/publicdomain/zero/1.0/). The extractor queries the [University of Freiburg's QLever endpoint](https://qlever.dev/wikidata). No Wikipedia article text, images, casualty figures or commercial map layers are copied. Titles refer to articles linked directly from Wikidata. The app can display the data without credentials or a live query service.
 
 ## Published catalog
 
-The catalog contains 21,631 records. Of these, 10,127 have approximate coordinates and 8,812 carry Chinese titles directly in the shared index. The separate [localized title catalogs](../public/data/labels) cover every ID. An event with several locations uses one representative point. The number of events includes wars and their component actions. A blue flag distinguishes an administrative or political event from a military engagement. The map compares dated polygons at a point when the mapped name changes. Neither proximity nor timing proves that the event caused that change.
+The catalog contains 22,167 records. Of these, 10,663 have approximate coordinates and 9,348 carry Chinese titles directly in the shared index. The separate [localized title catalogs](../public/data/labels) cover every ID. An event with several locations uses one representative point. The number of events includes wars and their component actions. A blue flag distinguishes an administrative or political event from a military engagement. The map compares dated polygons at a point when the mapped name changes. Neither proximity nor timing proves that the event caused that change.
 
 [The merge](../scripts/supplement.py) drops two duplicate entries for Haemus and Olbia, applies coordinate corrections and inserts 2,114 records from the Chinese collections, 27 on [Alexander](alexander.md), 517 from medieval European collections, 266 from [Greek history and epic tradition](greece.md), and six additional records for transfers and the Fourth Battle of Siping. A shared Wikidata ID or normalized name and start year suppresses a duplicate candidate. Historical aliases, changing names and broad campaign titles can still produce overlaps.
 
@@ -29,9 +29,15 @@ The Roman and early Islamic review added 396 records, reconciled seven additiona
 | English Wikipedia links | 13,656 |
 | Chinese Wikipedia links | 2,779 |
 
-The earliest included item is the Egyptian campaign against Kerma, dated approximately 1506 BCE. The latest start year is 2024 CE. Eight events starting in the covered years have an end year of 2025, retained as recorded. Some years have no qualifying records. Coverage favors modern eras and regions with active Wikimedia communities. A missing marker says nothing about whether fighting occurred.
+The earliest entry in the Wikidata extract is the Egyptian campaign against Kerma, dated approximately 1506 BCE. The latest start year is 2024 CE. Eight events starting in the covered years have an end year of 2025, retained as recorded. Some years have no qualifying records. Coverage favors modern eras and regions with active Wikimedia communities. A missing marker says nothing about whether fighting occurred.
 
 The selection includes battles, naval battles, sieges, skirmishes, ambushes, landings, offensives, raids, air strikes and some broader military campaigns. Campaigns may contain separately indexed actions. Two events at the same point may be historically distinct. Filtering and deduplication cannot resolve every disputed identification, disputed date, wrong coordinate or mislabeled item. Never interpret marker counts as an estimate of military activity, loss of life or historical importance.
+
+## Milestones and births
+
+The supplement adds 189 events from the [warlord-era review](warlords.md). The catalog also contains 167 star markers, including the reclassified Xi'an Incident, selected [treaties](../scripts/treaties.json), [political changes](../scripts/milestones_political.json), [events in Muhammad's life](muhammad.md), [Islamic history](islamic-history.md) and [other milestones](../scripts/milestones.json). The estimate for Jesus's birth spans 6–4 BCE and uses Bethlehem as a traditional location. The marker represents a single event with an uncertain date. The map links 161 sampled changes of control to 194 related events. These links are examples and do not cover every change.
+
+There are 181 additional violet markers for [scientists and inventors](births-science.md), [artists and writers](births-arts.md) and [leaders, reformers and thinkers](births-leaders.md). The selection covers 60, 61 and 60 individuals respectively. The three collections use one record per person and 11 localized names. Each source entry provides a year, a city or locality point, a reference and an optional uncertainty flag. The browser supplies the localized birth wording. The personal names in the title catalogs remain directly searchable. Coordinates represent places at map scale. Traditional births already included as religious or cultural milestones retain the star symbol.
 
 ## How an event enters the index
 

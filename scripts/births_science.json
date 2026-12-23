@@ -1,0 +1,1150 @@
+[
+  {
+    "year": -624,
+    "lat": 37.53,
+    "lon": 27.28,
+    "source": "https://mathshistory.st-andrews.ac.uk/Biographies/Thales/",
+    "names": [
+      "Thales of Miletus",
+      "米利都的泰勒斯",
+      "ミレトスのタレス",
+      "밀레토스의 탈레스",
+      "Thalès de Milet",
+      "Thales von Milet",
+      "Tales de Mileto",
+      "Tales de Mileto",
+      "Talete di Mileto",
+      "Фалес Милетский",
+      "Thales dari Miletos"
+    ],
+    "uncertain": true
+  },
+  {
+    "year": -384,
+    "lat": 40.59,
+    "lon": 23.795,
+    "source": "https://mathshistory.st-andrews.ac.uk/Biographies/Aristotle/",
+    "names": [
+      "Aristotle",
+      "亚里士多德",
+      "アリストテレス",
+      "아리스토텔레스",
+      "Aristote",
+      "Aristoteles",
+      "Aristóteles",
+      "Aristóteles",
+      "Aristotele",
+      "Аристотель",
+      "Aristoteles"
+    ]
+  },
+  {
+    "year": -287,
+    "lat": 37.07,
+    "lon": 15.29,
+    "source": "https://mathshistory.st-andrews.ac.uk/Biographies/Archimedes/",
+    "names": [
+      "Archimedes",
+      "阿基米德",
+      "アルキメデス",
+      "아르키메데스",
+      "Archimède",
+      "Archimedes",
+      "Arquímedes",
+      "Arquimedes",
+      "Archimede",
+      "Архимед",
+      "Archimedes"
+    ],
+    "uncertain": true
+  },
+  {
+    "year": -276,
+    "lat": 32.825,
+    "lon": 21.86,
+    "source": "https://mathshistory.st-andrews.ac.uk/Biographies/Eratosthenes/",
+    "names": [
+      "Eratosthenes",
+      "埃拉托色尼",
+      "エラトステネス",
+      "에라토스테네스",
+      "Ératosthène",
+      "Eratosthenes",
+      "Eratóstenes",
+      "Eratóstenes",
+      "Eratostene",
+      "Эратосфен",
+      "Eratostenes"
+    ],
+    "uncertain": true
+  },
+  {
+    "year": -262,
+    "lat": 36.96,
+    "lon": 30.85,
+    "source": "https://mathshistory.st-andrews.ac.uk/Biographies/Apollonius/",
+    "names": [
+      "Apollonius of Perga",
+      "佩尔加的阿波罗尼奥斯",
+      "ペルガのアポロニオス",
+      "페르가의 아폴로니오스",
+      "Apollonios de Perga",
+      "Apollonios von Perge",
+      "Apolonio de Perge",
+      "Apolônio de Perga",
+      "Apollonio di Perga",
+      "Аполлоний Пергский",
+      "Apollonius dari Perga"
+    ],
+    "uncertain": true
+  },
+  {
+    "year": 78,
+    "lat": 33.184,
+    "lon": 112.617,
+    "source": "https://mathshistory.st-andrews.ac.uk/Biographies/Zhang_Heng/",
+    "names": [
+      "Zhang Heng",
+      "张衡",
+      "張衡",
+      "장형",
+      "Zhang Heng",
+      "Zhang Heng",
+      "Zhang Heng",
+      "Zhang Heng",
+      "Zhang Heng",
+      "Чжан Хэн",
+      "Zhang Heng"
+    ]
+  },
+  {
+    "year": 370,
+    "lat": 31.2,
+    "lon": 29.9,
+    "source": "https://mathshistory.st-andrews.ac.uk/Biographies/Hypatia/",
+    "names": [
+      "Hypatia of Alexandria",
+      "亚历山大的希帕蒂娅",
+      "アレクサンドリアのヒュパティア",
+      "알렉산드리아의 히파티아",
+      "Hypatie d’Alexandrie",
+      "Hypatia von Alexandria",
+      "Hipatia de Alejandría",
+      "Hipátia de Alexandria",
+      "Ipazia di Alessandria",
+      "Гипатия Александрийская",
+      "Hypatia dari Aleksandria"
+    ],
+    "uncertain": true
+  },
+  {
+    "year": 429,
+    "lat": 32.055,
+    "lon": 118.8,
+    "source": "https://mathshistory.st-andrews.ac.uk/Biographies/Zu_Chongzhi/",
+    "names": [
+      "Zu Chongzhi",
+      "祖冲之",
+      "祖沖之",
+      "조충지",
+      "Zu Chongzhi",
+      "Zu Chongzhi",
+      "Zu Chongzhi",
+      "Zu Chongzhi",
+      "Zu Chongzhi",
+      "Цзу Чунчжи",
+      "Zu Chongzhi"
+    ]
+  },
+  {
+    "year": 965,
+    "lat": 30.51,
+    "lon": 47.81,
+    "source": "https://wp.optics.arizona.edu/falco/wp-content/uploads/sites/57/2016/08/IEEECairo.pdf#page=1",
+    "names": [
+      "Ibn al-Haytham",
+      "伊本·海赛姆",
+      "イブン・ハイサム",
+      "이븐 알하이삼",
+      "Ibn al-Haytham",
+      "Ibn al-Haitham",
+      "Ibn al-Haytham",
+      "Ibn al-Haytham",
+      "Alhazen",
+      "Ибн аль-Хайсам",
+      "Ibnu al-Haitsam"
+    ],
+    "uncertain": true
+  },
+  {
+    "year": 973,
+    "lat": 41.683,
+    "lon": 60.75,
+    "source": "https://mathshistory.st-andrews.ac.uk/Biographies/Al-Biruni/",
+    "names": [
+      "Al-Biruni",
+      "比鲁尼",
+      "ビールーニー",
+      "알비루니",
+      "Al-Biruni",
+      "Al-Biruni",
+      "Al-Biruni",
+      "Al-Biruni",
+      "Al-Biruni",
+      "Аль-Бируни",
+      "Al-Biruni"
+    ]
+  },
+  {
+    "year": 980,
+    "lat": 39.994,
+    "lon": 64.382,
+    "source": "https://www.iranicaonline.org/articles/avicenna-ii/",
+    "names": [
+      "Ibn Sina",
+      "伊本·西那",
+      "イブン・スィーナー",
+      "이븐 시나",
+      "Avicenne",
+      "Avicenna",
+      "Avicena",
+      "Avicena",
+      "Avicenna",
+      "Ибн Сина",
+      "Ibnu Sina"
+    ],
+    "uncertain": true
+  },
+  {
+    "year": 1031,
+    "lat": 30.25,
+    "lon": 120.16,
+    "source": "https://mathshistory.st-andrews.ac.uk/Biographies/Shen_Kua/",
+    "names": [
+      "Shen Kuo",
+      "沈括",
+      "沈括",
+      "심괄",
+      "Shen Kuo",
+      "Shen Kuo",
+      "Shen Kuo",
+      "Shen Kuo",
+      "Shen Kuo",
+      "Шэнь Ко",
+      "Shen Kuo"
+    ]
+  },
+  {
+    "year": 1048,
+    "lat": 36.21,
+    "lon": 58.8,
+    "source": "https://mathshistory.st-andrews.ac.uk/Biographies/Khayyam/",
+    "names": [
+      "Omar Khayyam",
+      "奥马尔·海亚姆",
+      "ウマル・ハイヤーム",
+      "오마르 하이얌",
+      "Omar Khayyam",
+      "Omar Chayyām",
+      "Omar Jayam",
+      "Omar Khayyam",
+      "Omar Khayyam",
+      "Омар Хайям",
+      "Umar Khayyam"
+    ]
+  },
+  {
+    "year": 1114,
+    "lat": 16.83,
+    "lon": 75.71,
+    "source": "https://mathshistory.st-andrews.ac.uk/Biographies/Bhaskara_II/",
+    "names": [
+      "Bhaskara II",
+      "婆什迦罗二世",
+      "バースカラ2世",
+      "바스카라 2세",
+      "Bhāskara II",
+      "Bhaskara II",
+      "Bhaskara II",
+      "Bhaskara II",
+      "Bhāskara II",
+      "Бхаскара II",
+      "Bhaskara II"
+    ]
+  },
+  {
+    "year": 1201,
+    "lat": 36.487,
+    "lon": 59.52,
+    "source": "https://mathshistory.st-andrews.ac.uk/Biographies/Al-Tusi_Nasir/",
+    "names": [
+      "Nasir al-Din al-Tusi",
+      "纳西尔丁·图西",
+      "ナスィールッディーン・トゥースィー",
+      "나시르 앗딘 앗투시",
+      "Nasir al-Din al-Tusi",
+      "Nasir ad-Din at-Tusi",
+      "Nasir al-Din al-Tusi",
+      "Nasir al-Din al-Tusi",
+      "Nasir al-Din al-Tusi",
+      "Насир ад-Дин ат-Туси",
+      "Nasiruddin at-Tusi"
+    ]
+  },
+  {
+    "year": 1380,
+    "lat": 33.985,
+    "lon": 51.41,
+    "source": "https://mathshistory.st-andrews.ac.uk/Biographies/Al-Kashi/",
+    "names": [
+      "Jamshid al-Kashi",
+      "贾姆希德·卡西",
+      "ジャムシード・カーシー",
+      "잠시드 알카시",
+      "Jamshid al-Kashi",
+      "Dschamschid al-Kaschi",
+      "Jamshid al-Kashi",
+      "Jamshid al-Kashi",
+      "Jamshid al-Kashi",
+      "Джамшид аль-Каши",
+      "Jamshid al-Kashi"
+    ],
+    "uncertain": true
+  },
+  {
+    "year": 1394,
+    "lat": 36.435,
+    "lon": 48.795,
+    "source": "https://mathshistory.st-andrews.ac.uk/Biographies/Ulugh_Beg/",
+    "names": [
+      "Ulugh Beg",
+      "乌鲁伯格",
+      "ウルグ・ベク",
+      "울루그 베그",
+      "Ulugh Beg",
+      "Ulugh Beg",
+      "Ulugh Beg",
+      "Ulugh Beg",
+      "Ulugh Beg",
+      "Улугбек",
+      "Ulugh Beg"
+    ]
+  },
+  {
+    "year": 1473,
+    "lat": 53.01,
+    "lon": 18.605,
+    "source": "https://mathshistory.st-andrews.ac.uk/Biographies/Copernicus/",
+    "names": [
+      "Nicolaus Copernicus",
+      "尼古拉·哥白尼",
+      "ニコラウス・コペルニクス",
+      "니콜라우스 코페르니쿠스",
+      "Nicolas Copernic",
+      "Nikolaus Kopernikus",
+      "Nicolás Copérnico",
+      "Nicolau Copérnico",
+      "Niccolò Copernico",
+      "Николай Коперник",
+      "Nicolaus Copernicus"
+    ]
+  },
+  {
+    "year": 1518,
+    "lat": 30.074,
+    "lon": 115.355,
+    "source": "https://wlt.hubei.gov.cn/bmdt/ztzl/zshb/201912/t20191226_1799473.shtml",
+    "names": [
+      "Li Shizhen",
+      "李时珍",
+      "李時珍",
+      "이시진",
+      "Li Shizhen",
+      "Li Shizhen",
+      "Li Shizhen",
+      "Li Shizhen",
+      "Li Shizhen",
+      "Ли Шичжэнь",
+      "Li Shizhen"
+    ]
+  },
+  {
+    "year": 1564,
+    "lat": 43.717,
+    "lon": 10.402,
+    "source": "https://mathshistory.st-andrews.ac.uk/Biographies/Galileo/",
+    "names": [
+      "Galileo Galilei",
+      "伽利略·伽利莱",
+      "ガリレオ・ガリレイ",
+      "갈릴레오 갈릴레이",
+      "Galilée",
+      "Galileo Galilei",
+      "Galileo Galilei",
+      "Galileu Galilei",
+      "Galileo Galilei",
+      "Галилео Галилей",
+      "Galileo Galilei"
+    ]
+  },
+  {
+    "year": 1571,
+    "lat": 48.751,
+    "lon": 8.871,
+    "source": "https://mathshistory.st-andrews.ac.uk/Biographies/Kepler/",
+    "names": [
+      "Johannes Kepler",
+      "约翰内斯·开普勒",
+      "ヨハネス・ケプラー",
+      "요하네스 케플러",
+      "Johannes Kepler",
+      "Johannes Kepler",
+      "Johannes Kepler",
+      "Johannes Kepler",
+      "Johannes Kepler",
+      "Иоганн Кеплер",
+      "Johannes Kepler"
+    ]
+  },
+  {
+    "year": 1643,
+    "lat": 52.81,
+    "lon": -0.63,
+    "source": "https://mathshistory.st-andrews.ac.uk/Biographies/Newton/",
+    "names": [
+      "Isaac Newton",
+      "艾萨克·牛顿",
+      "アイザック・ニュートン",
+      "아이작 뉴턴",
+      "Isaac Newton",
+      "Isaac Newton",
+      "Isaac Newton",
+      "Isaac Newton",
+      "Isaac Newton",
+      "Исаак Ньютон",
+      "Isaac Newton"
+    ]
+  },
+  {
+    "year": 1646,
+    "lat": 51.34,
+    "lon": 12.375,
+    "source": "https://mathshistory.st-andrews.ac.uk/Biographies/Leibniz/",
+    "names": [
+      "Gottfried Wilhelm Leibniz",
+      "戈特弗里德·威廉·莱布尼茨",
+      "ゴットフリート・ヴィルヘルム・ライプニッツ",
+      "고트프리트 빌헬름 라이프니츠",
+      "Gottfried Wilhelm Leibniz",
+      "Gottfried Wilhelm Leibniz",
+      "Gottfried Wilhelm Leibniz",
+      "Gottfried Wilhelm Leibniz",
+      "Gottfried Wilhelm Leibniz",
+      "Готфрид Вильгельм Лейбниц",
+      "Gottfried Wilhelm Leibniz"
+    ]
+  },
+  {
+    "year": 1707,
+    "lat": 47.56,
+    "lon": 7.59,
+    "source": "https://mathshistory.st-andrews.ac.uk/Biographies/Euler/",
+    "names": [
+      "Leonhard Euler",
+      "莱昂哈德·欧拉",
+      "レオンハルト・オイラー",
+      "레온하르트 오일러",
+      "Leonhard Euler",
+      "Leonhard Euler",
+      "Leonhard Euler",
+      "Leonhard Euler",
+      "Leonhard Euler",
+      "Леонард Эйлер",
+      "Leonhard Euler"
+    ]
+  },
+  {
+    "year": 1776,
+    "lat": 48.86,
+    "lon": 2.35,
+    "source": "https://mathshistory.st-andrews.ac.uk/Biographies/Germain/",
+    "names": [
+      "Sophie Germain",
+      "索菲·热尔曼",
+      "ソフィ・ジェルマン",
+      "소피 제르맹",
+      "Sophie Germain",
+      "Sophie Germain",
+      "Sophie Germain",
+      "Sophie Germain",
+      "Sophie Germain",
+      "Софи Жермен",
+      "Sophie Germain"
+    ]
+  },
+  {
+    "year": 1777,
+    "lat": 52.265,
+    "lon": 10.524,
+    "source": "https://mathshistory.st-andrews.ac.uk/Biographies/Gauss/",
+    "names": [
+      "Carl Friedrich Gauss",
+      "卡尔·弗里德里希·高斯",
+      "カール・フリードリヒ・ガウス",
+      "카를 프리드리히 가우스",
+      "Carl Friedrich Gauss",
+      "Carl Friedrich Gauß",
+      "Carl Friedrich Gauss",
+      "Carl Friedrich Gauss",
+      "Carl Friedrich Gauss",
+      "Карл Фридрих Гаусс",
+      "Carl Friedrich Gauss"
+    ]
+  },
+  {
+    "year": 1791,
+    "lat": 51.495,
+    "lon": -0.101,
+    "source": "https://mathshistory.st-andrews.ac.uk/Biographies/Faraday/",
+    "names": [
+      "Michael Faraday",
+      "迈克尔·法拉第",
+      "マイケル・ファラデー",
+      "마이클 패러데이",
+      "Michael Faraday",
+      "Michael Faraday",
+      "Michael Faraday",
+      "Michael Faraday",
+      "Michael Faraday",
+      "Майкл Фарадей",
+      "Michael Faraday"
+    ]
+  },
+  {
+    "year": 1809,
+    "lat": 52.71,
+    "lon": -2.765,
+    "source": "https://www.darwinproject.ac.uk/people/about-darwin",
+    "names": [
+      "Charles Darwin",
+      "查尔斯·达尔文",
+      "チャールズ・ダーウィン",
+      "찰스 다윈",
+      "Charles Darwin",
+      "Charles Darwin",
+      "Charles Darwin",
+      "Charles Darwin",
+      "Charles Darwin",
+      "Чарлз Дарвин",
+      "Charles Darwin"
+    ]
+  },
+  {
+    "year": 1815,
+    "lat": 51.506,
+    "lon": -0.146,
+    "source": "https://mathshistory.st-andrews.ac.uk/Biographies/Lovelace/",
+    "names": [
+      "Ada Lovelace",
+      "阿达·洛夫莱斯",
+      "エイダ・ラブレス",
+      "에이다 러브레이스",
+      "Ada Lovelace",
+      "Ada Lovelace",
+      "Ada Lovelace",
+      "Ada Lovelace",
+      "Ada Lovelace",
+      "Ада Лавлейс",
+      "Ada Lovelace"
+    ]
+  },
+  {
+    "year": 1822,
+    "lat": 47.093,
+    "lon": 5.495,
+    "source": "https://www.pasteur.fr/fr/file/42659/download#page=2",
+    "names": [
+      "Louis Pasteur",
+      "路易·巴斯德",
+      "ルイ・パスツール",
+      "루이 파스퇴르",
+      "Louis Pasteur",
+      "Louis Pasteur",
+      "Louis Pasteur",
+      "Louis Pasteur",
+      "Louis Pasteur",
+      "Луи Пастер",
+      "Louis Pasteur"
+    ]
+  },
+  {
+    "year": 1843,
+    "lat": 51.804,
+    "lon": 10.334,
+    "source": "https://www.nobelprize.org/prizes/medicine/1905/koch/facts/",
+    "names": [
+      "Robert Koch",
+      "罗伯特·科赫",
+      "ロベルト・コッホ",
+      "로베르트 코흐",
+      "Robert Koch",
+      "Robert Koch",
+      "Robert Koch",
+      "Robert Koch",
+      "Robert Koch",
+      "Роберт Кох",
+      "Robert Koch"
+    ]
+  },
+  {
+    "year": 1847,
+    "lat": 55.954,
+    "lon": -3.207,
+    "source": "https://www.invent.org/inductees/alexander-graham-bell",
+    "names": [
+      "Alexander Graham Bell",
+      "亚历山大·格雷厄姆·贝尔",
+      "アレクサンダー・グラハム・ベル",
+      "알렉산더 그레이엄 벨",
+      "Alexander Graham Bell",
+      "Alexander Graham Bell",
+      "Alexander Graham Bell",
+      "Alexander Graham Bell",
+      "Alexander Graham Bell",
+      "Александр Грэм Белл",
+      "Alexander Graham Bell"
+    ]
+  },
+  {
+    "year": 1847,
+    "lat": 41.298,
+    "lon": -82.605,
+    "source": "https://www.invent.org/inductees/thomas-alva-edison",
+    "names": [
+      "Thomas Edison",
+      "托马斯·爱迪生",
+      "トーマス・エジソン",
+      "토머스 에디슨",
+      "Thomas Edison",
+      "Thomas Edison",
+      "Thomas Edison",
+      "Thomas Edison",
+      "Thomas Edison",
+      "Томас Эдисон",
+      "Thomas Edison"
+    ]
+  },
+  {
+    "year": 1850,
+    "lat": 55.755,
+    "lon": 37.618,
+    "source": "https://mathshistory.st-andrews.ac.uk/Biographies/Kovalevskaya/",
+    "names": [
+      "Sofia Kovalevskaya",
+      "索菲娅·柯瓦列夫斯卡娅",
+      "ソフィア・コワレフスカヤ",
+      "소피야 코발렙스카야",
+      "Sofia Kovalevskaïa",
+      "Sofja Kowalewskaja",
+      "Sofía Kovalévskaya",
+      "Sofia Kovalevskaya",
+      "Sof’ja Kovalevskaja",
+      "Софья Ковалевская",
+      "Sofia Kovalevskaya"
+    ]
+  },
+  {
+    "year": 1852,
+    "lat": 42.461,
+    "lon": -1.093,
+    "source": "https://www.nobelprize.org/prizes/medicine/1906/cajal/facts/",
+    "names": [
+      "Santiago Ramón y Cajal",
+      "圣地亚哥·拉蒙-卡哈尔",
+      "サンティアゴ・ラモン・イ・カハール",
+      "산티아고 라몬 이 카할",
+      "Santiago Ramón y Cajal",
+      "Santiago Ramón y Cajal",
+      "Santiago Ramón y Cajal",
+      "Santiago Ramón y Cajal",
+      "Santiago Ramón y Cajal",
+      "Сантьяго Рамон-и-Кахаль",
+      "Santiago Ramón y Cajal"
+    ]
+  },
+  {
+    "year": 1856,
+    "lat": 44.56,
+    "lon": 15.31,
+    "source": "https://www.invent.org/inductees/nikola-tesla",
+    "names": [
+      "Nikola Tesla",
+      "尼古拉·特斯拉",
+      "ニコラ・テスラ",
+      "니콜라 테슬라",
+      "Nikola Tesla",
+      "Nikola Tesla",
+      "Nikola Tesla",
+      "Nikola Tesla",
+      "Nikola Tesla",
+      "Никола Тесла",
+      "Nikola Tesla"
+    ]
+  },
+  {
+    "year": 1856,
+    "lat": 39.962,
+    "lon": -82.999,
+    "source": "https://www.invent.org/inductees/granville-woods",
+    "names": [
+      "Granville Woods",
+      "格兰维尔·伍兹",
+      "グランビル・ウッズ",
+      "그랜빌 우즈",
+      "Granville Woods",
+      "Granville Woods",
+      "Granville Woods",
+      "Granville Woods",
+      "Granville Woods",
+      "Гранвилл Вудс",
+      "Granville Woods"
+    ]
+  },
+  {
+    "year": 1867,
+    "lat": 52.252,
+    "lon": 21.008,
+    "source": "https://www.nobelprize.org/prizes/physics/1903/marie-curie/facts/",
+    "names": [
+      "Marie Curie",
+      "玛丽·居里",
+      "マリー・キュリー",
+      "마리 퀴리",
+      "Marie Curie",
+      "Marie Curie",
+      "Marie Curie",
+      "Marie Curie",
+      "Marie Curie",
+      "Мария Склодовская-Кюри",
+      "Marie Curie"
+    ]
+  },
+  {
+    "year": 1872,
+    "lat": -23.222,
+    "lon": -45.31,
+    "source": "https://pitmemoria.fiocruz.br/index.php/oswaldo-cruz",
+    "names": [
+      "Oswaldo Cruz",
+      "奥斯瓦尔多·克鲁兹",
+      "オズワルド・クルス",
+      "오스바우두 크루스",
+      "Oswaldo Cruz",
+      "Oswaldo Cruz",
+      "Oswaldo Cruz",
+      "Oswaldo Cruz",
+      "Oswaldo Cruz",
+      "Освалду Крус",
+      "Oswaldo Cruz"
+    ]
+  },
+  {
+    "year": 1879,
+    "lat": 48.399,
+    "lon": 9.99,
+    "source": "https://www.nobelprize.org/prizes/physics/1921/einstein/facts/",
+    "names": [
+      "Albert Einstein",
+      "阿尔伯特·爱因斯坦",
+      "アルベルト・アインシュタイン",
+      "알베르트 아인슈타인",
+      "Albert Einstein",
+      "Albert Einstein",
+      "Albert Einstein",
+      "Albert Einstein",
+      "Albert Einstein",
+      "Альберт Эйнштейн",
+      "Albert Einstein"
+    ]
+  },
+  {
+    "year": 1882,
+    "lat": 49.597,
+    "lon": 11.004,
+    "source": "https://mathshistory.st-andrews.ac.uk/Biographies/Noether_Emmy/",
+    "names": [
+      "Emmy Noether",
+      "埃米·诺特",
+      "エミー・ネーター",
+      "에미 뇌터",
+      "Emmy Noether",
+      "Emmy Noether",
+      "Emmy Noether",
+      "Emmy Noether",
+      "Emmy Noether",
+      "Эмми Нётер",
+      "Emmy Noether"
+    ]
+  },
+  {
+    "year": 1885,
+    "lat": 55.678,
+    "lon": 12.578,
+    "source": "https://www.nobelprize.org/prizes/physics/1922/bohr/facts/",
+    "names": [
+      "Niels Bohr",
+      "尼尔斯·玻尔",
+      "ニールス・ボーア",
+      "닐스 보어",
+      "Niels Bohr",
+      "Niels Bohr",
+      "Niels Bohr",
+      "Niels Bohr",
+      "Niels Bohr",
+      "Нильс Бор",
+      "Niels Bohr"
+    ]
+  },
+  {
+    "year": 1887,
+    "lat": 11.341,
+    "lon": 77.727,
+    "source": "https://mathshistory.st-andrews.ac.uk/Biographies/Ramanujan/",
+    "names": [
+      "Srinivasa Ramanujan",
+      "斯里尼瓦瑟·拉马努金",
+      "シュリニヴァーサ・ラマヌジャン",
+      "스리니바사 라마누잔",
+      "Srinivasa Ramanujan",
+      "Srinivasa Ramanujan",
+      "Srinivasa Ramanujan",
+      "Srinivasa Ramanujan",
+      "Srinivasa Ramanujan",
+      "Сриниваса Рамануджан",
+      "Srinivasa Ramanujan"
+    ]
+  },
+  {
+    "year": 1887,
+    "lat": -34.61,
+    "lon": -58.38,
+    "source": "https://www.nobelprize.org/prizes/medicine/1947/houssay/facts/",
+    "names": [
+      "Bernardo Houssay",
+      "贝尔纳多·奥赛",
+      "ベルナルド・ウサイ",
+      "베르나르도 우사이",
+      "Bernardo Houssay",
+      "Bernardo Houssay",
+      "Bernardo Houssay",
+      "Bernardo Houssay",
+      "Bernardo Houssay",
+      "Бернардо Усай",
+      "Bernardo Houssay"
+    ]
+  },
+  {
+    "year": 1888,
+    "lat": 10.81,
+    "lon": 78.69,
+    "source": "https://www.nobelprize.org/prizes/physics/1930/raman/facts/",
+    "names": [
+      "C. V. Raman",
+      "钱德拉塞卡拉·文卡塔·拉曼",
+      "チャンドラセカール・ラマン",
+      "찬드라세카라 벵카타 라만",
+      "C. V. Raman",
+      "C. V. Raman",
+      "C. V. Raman",
+      "C. V. Raman",
+      "C. V. Raman",
+      "Чандрасекхара Венката Раман",
+      "C. V. Raman"
+    ]
+  },
+  {
+    "year": 1897,
+    "lat": 48.855,
+    "lon": 2.34,
+    "source": "https://www.nobelprize.org/prizes/chemistry/1935/joliot-curie/facts/",
+    "names": [
+      "Irène Joliot-Curie",
+      "伊雷娜·约里奥-居里",
+      "イレーヌ・ジョリオ＝キュリー",
+      "이렌 졸리오퀴리",
+      "Irène Joliot-Curie",
+      "Irène Joliot-Curie",
+      "Irène Joliot-Curie",
+      "Irène Joliot-Curie",
+      "Irène Joliot-Curie",
+      "Ирен Жолио-Кюри",
+      "Irène Joliot-Curie"
+    ]
+  },
+  {
+    "year": 1902,
+    "lat": 41.765,
+    "lon": -72.68,
+    "source": "https://www.nobelprize.org/prizes/medicine/1983/mcclintock/facts/",
+    "names": [
+      "Barbara McClintock",
+      "芭芭拉·麦克林托克",
+      "バーバラ・マクリントック",
+      "바버라 매클린톡",
+      "Barbara McClintock",
+      "Barbara McClintock",
+      "Barbara McClintock",
+      "Barbara McClintock",
+      "Barbara McClintock",
+      "Барбара Мак-Клинток",
+      "Barbara McClintock"
+    ]
+  },
+  {
+    "year": 1906,
+    "lat": 40.78,
+    "lon": -73.97,
+    "source": "https://mathshistory.st-andrews.ac.uk/Biographies/Hopper/",
+    "names": [
+      "Grace Hopper",
+      "格蕾丝·霍珀",
+      "グレース・ホッパー",
+      "그레이스 호퍼",
+      "Grace Hopper",
+      "Grace Hopper",
+      "Grace Hopper",
+      "Grace Hopper",
+      "Grace Hopper",
+      "Грейс Хоппер",
+      "Grace Hopper"
+    ]
+  },
+  {
+    "year": 1907,
+    "lat": 35.68,
+    "lon": 139.75,
+    "source": "https://www.nobelprize.org/prizes/physics/1949/yukawa/facts/",
+    "names": [
+      "Hideki Yukawa",
+      "汤川秀树",
+      "湯川秀樹",
+      "유카와 히데키",
+      "Hideki Yukawa",
+      "Hideki Yukawa",
+      "Hideki Yukawa",
+      "Hideki Yukawa",
+      "Hideki Yukawa",
+      "Хидэки Юкава",
+      "Hideki Yukawa"
+    ]
+  },
+  {
+    "year": 1910,
+    "lat": 31.56,
+    "lon": 74.345,
+    "source": "https://www.nobelprize.org/prizes/physics/1983/chandrasekhar/facts/",
+    "names": [
+      "Subrahmanyan Chandrasekhar",
+      "苏布拉马尼扬·钱德拉塞卡",
+      "スブラマニアン・チャンドラセカール",
+      "수브라마니안 찬드라세카르",
+      "Subrahmanyan Chandrasekhar",
+      "Subrahmanyan Chandrasekhar",
+      "Subrahmanyan Chandrasekhar",
+      "Subrahmanyan Chandrasekhar",
+      "Subrahmanyan Chandrasekhar",
+      "Субраманьян Чандрасекар",
+      "Subrahmanyan Chandrasekhar"
+    ]
+  },
+  {
+    "year": 1910,
+    "lat": 30.047,
+    "lon": 31.236,
+    "source": "https://www.nobelprize.org/prizes/chemistry/1964/hodgkin/facts/",
+    "names": [
+      "Dorothy Crowfoot Hodgkin",
+      "多萝西·克劳福特·霍奇金",
+      "ドロシー・ホジキン",
+      "도로시 크로풋 호지킨",
+      "Dorothy Crowfoot Hodgkin",
+      "Dorothy Crowfoot Hodgkin",
+      "Dorothy Crowfoot Hodgkin",
+      "Dorothy Crowfoot Hodgkin",
+      "Dorothy Crowfoot Hodgkin",
+      "Дороти Кроуфут Ходжкин",
+      "Dorothy Crowfoot Hodgkin"
+    ]
+  },
+  {
+    "year": 1911,
+    "lat": 31.23,
+    "lon": 121.47,
+    "source": "https://qianxslib.sjtu.edu.cn/about",
+    "names": [
+      "Qian Xuesen",
+      "钱学森",
+      "銭学森",
+      "첸쉐썬",
+      "Qian Xuesen",
+      "Qian Xuesen",
+      "Qian Xuesen",
+      "Qian Xuesen",
+      "Qian Xuesen",
+      "Цянь Сюэсэнь",
+      "Qian Xuesen"
+    ]
+  },
+  {
+    "year": 1912,
+    "lat": 31.502,
+    "lon": 121.283,
+    "source": "https://ue.berkeley.edu/node/826",
+    "names": [
+      "Chien-Shiung Wu",
+      "吴健雄",
+      "呉健雄",
+      "우젠슝",
+      "Chien-Shiung Wu",
+      "Chien-Shiung Wu",
+      "Chien-Shiung Wu",
+      "Chien-Shiung Wu",
+      "Chien-Shiung Wu",
+      "У Цзяньсюн",
+      "Chien-Shiung Wu"
+    ]
+  },
+  {
+    "year": 1912,
+    "lat": 51.524,
+    "lon": -0.186,
+    "source": "https://mathshistory.st-andrews.ac.uk/Biographies/Turing/",
+    "names": [
+      "Alan Turing",
+      "艾伦·图灵",
+      "アラン・チューリング",
+      "앨런 튜링",
+      "Alan Turing",
+      "Alan Turing",
+      "Alan Turing",
+      "Alan Turing",
+      "Alan Turing",
+      "Алан Тьюринг",
+      "Alan Turing"
+    ]
+  },
+  {
+    "year": 1918,
+    "lat": 37.796,
+    "lon": -80.297,
+    "source": "https://science.nasa.gov/people/katherine-johnson/",
+    "names": [
+      "Katherine Johnson",
+      "凯瑟琳·约翰逊",
+      "キャサリン・ジョンソン",
+      "캐서린 존슨",
+      "Katherine Johnson",
+      "Katherine Johnson",
+      "Katherine Johnson",
+      "Katherine Johnson",
+      "Katherine Johnson",
+      "Кэтрин Джонсон",
+      "Katherine Johnson"
+    ]
+  },
+  {
+    "year": 1926,
+    "lat": 31.27,
+    "lon": 72.32,
+    "source": "https://www.nobelprize.org/prizes/physics/1979/salam/facts/",
+    "names": [
+      "Abdus Salam",
+      "阿卜杜斯·萨拉姆",
+      "アブドゥッサラーム",
+      "압두스 살람",
+      "Abdus Salam",
+      "Abdus Salam",
+      "Abdus Salam",
+      "Abdus Salam",
+      "Abdus Salam",
+      "Абдус Салам",
+      "Abdus Salam"
+    ]
+  },
+  {
+    "year": 1926,
+    "lat": 31.23,
+    "lon": 121.47,
+    "source": "https://www.nobelprize.org/prizes/physics/1957/lee/facts/",
+    "names": [
+      "Tsung-Dao Lee",
+      "李政道",
+      "李政道",
+      "리정다오",
+      "Tsung-Dao Lee",
+      "Tsung-Dao Lee",
+      "Tsung-Dao Lee",
+      "Tsung-Dao Lee",
+      "Tsung-Dao Lee",
+      "Ли Чжэндао",
+      "Tsung-Dao Lee"
+    ]
+  },
+  {
+    "year": 1943,
+    "lat": 19.433,
+    "lon": -99.133,
+    "source": "https://www.nobelprize.org/prizes/chemistry/1995/molina/facts/",
+    "names": [
+      "Mario Molina",
+      "马里奥·莫利纳",
+      "マリオ・モリーナ",
+      "마리오 몰리나",
+      "Mario Molina",
+      "Mario Molina",
+      "Mario Molina",
+      "Mario Molina",
+      "Mario Molina",
+      "Марио Молина",
+      "Mario Molina"
+    ]
+  },
+  {
+    "year": 1946,
+    "lat": 31.035,
+    "lon": 30.47,
+    "source": "https://www.nobelprize.org/prizes/chemistry/1999/zewail/facts/",
+    "names": [
+      "Ahmed Zewail",
+      "艾哈迈德·泽维尔",
+      "アハメッド・ズウェイル",
+      "아메드 즈웨일",
+      "Ahmed Zewail",
+      "Ahmed Zewail",
+      "Ahmed Zewail",
+      "Ahmed Zewail",
+      "Ahmed Zewail",
+      "Ахмед Зевейл",
+      "Ahmed Zewail"
+    ]
+  },
+  {
+    "year": 1977,
+    "lat": 35.694,
+    "lon": 51.389,
+    "source": "https://mathshistory.st-andrews.ac.uk/Biographies/Mirzakhani/",
+    "names": [
+      "Maryam Mirzakhani",
+      "玛丽安·米尔扎哈尼",
+      "マリアム・ミルザハニ",
+      "마리암 미르자하니",
+      "Maryam Mirzakhani",
+      "Maryam Mirzakhani",
+      "Maryam Mirzakhani",
+      "Maryam Mirzakhani",
+      "Maryam Mirzakhani",
+      "Мариам Мирзахани",
+      "Maryam Mirzakhani"
+    ]
+  }
+]

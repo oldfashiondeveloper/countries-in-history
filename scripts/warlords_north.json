@@ -1,0 +1,872 @@
+[
+  {
+    "start": 1911,
+    "end": 1911,
+    "lat": 37.964,
+    "lon": 113.874,
+    "en": "Battle of Niangziguan (1911)",
+    "zh": "娘子关之战（辛亥革命）",
+    "kind": "battle",
+    "source": "https://www.krzzjn.com/uploadfile/2020/0813/20200813090648602.pdf#page=42"
+  },
+  {
+    "start": 1911,
+    "end": 1911,
+    "lat": 37.54,
+    "lon": 121.39,
+    "en": "Yantai uprising",
+    "zh": "烟台起义",
+    "kind": "battle",
+    "source": "https://shandong-chorography.org/database/c61/section/1/article/164/"
+  },
+  {
+    "start": 1912,
+    "end": 1912,
+    "lat": 39.92,
+    "lon": 116.397,
+    "en": "Abdication of the Qing emperor",
+    "zh": "清帝退位",
+    "kind": "transfer",
+    "source": "https://history.state.gov/historicaldocuments/frus1912/d68"
+  },
+  {
+    "start": 1913,
+    "end": 1913,
+    "lat": 34.27,
+    "lon": 117.19,
+    "en": "Battle of Xuzhou (1913)",
+    "zh": "徐州之战（二次革命）",
+    "kind": "battle",
+    "source": "https://szzy.7lue.cn/read/e70af260bde4dcc886e5c8c249f279f0/59d874100ad5a364c282913c93197674.md"
+  },
+  {
+    "start": 1913,
+    "end": 1913,
+    "lat": 33.24,
+    "lon": 111.01,
+    "en": "Bai Lang takes Jingziguan",
+    "zh": "白朗军攻占荆紫关",
+    "kind": "capture",
+    "source": "https://720.1911museum.cn/list_30.html"
+  },
+  {
+    "start": 1916,
+    "end": 1916,
+    "lat": 34.75,
+    "lon": 109.18,
+    "en": "Fuping mutiny",
+    "zh": "富平兵变",
+    "kind": "battle",
+    "source": "https://dfz.shaanxi.gov.cn/zslm/fzzlk/xbsxsxz/xbsxz/xys_16200/201405/P020240923607800769116.pdf#page=45"
+  },
+  {
+    "start": 1916,
+    "end": 1916,
+    "lat": 36.78,
+    "lon": 118.49,
+    "en": "Shandong campaign against Yuan Shikai",
+    "zh": "山东讨袁护国之战",
+    "kind": "campaign",
+    "source": "https://shandong-chorography.org/database/a/section/17/article/402/"
+  },
+  {
+    "start": 1916,
+    "end": 1916,
+    "lat": 36.81,
+    "lon": 118.02,
+    "en": "Night raid on Zhoucun",
+    "zh": "护国军夜袭周村",
+    "kind": "capture",
+    "source": "https://shandong-chorography.org/database/b3/section/1/article/589/"
+  },
+  {
+    "start": 1916,
+    "end": 1916,
+    "lat": 36.71,
+    "lon": 119.1,
+    "en": "Assault on Weixian",
+    "zh": "中华革命军进攻潍县",
+    "kind": "battle",
+    "source": "https://shandong-chorography.org/database/a/section/17/article/403/"
+  },
+  {
+    "start": 1916,
+    "end": 1916,
+    "lat": 36.66,
+    "lon": 117,
+    "en": "National Protection Army raid on Jinan",
+    "zh": "护国军袭击济南",
+    "kind": "battle",
+    "source": "https://shandong-chorography.org/database/a/section/17/article/404/"
+  },
+  {
+    "start": 1917,
+    "end": 1917,
+    "lat": 39.88,
+    "lon": 116.41,
+    "en": "Battle at the Temple of Heaven",
+    "zh": "讨逆军进攻天坛",
+    "kind": "battle",
+    "source": "https://jg-static.eeo.com.cn/article/info?channelUuid=undefined&id=0dfd20caba6d431e92467fea221e544a"
+  },
+  {
+    "start": 1920,
+    "end": 1920,
+    "lat": 39.33,
+    "lon": 115.87,
+    "en": "Battle of Gaobeidian",
+    "zh": "高碑店之战（直皖战争）",
+    "kind": "battle",
+    "source": "https://szzy.7lue.cn/read/fcdc7f28e76bc7877e1d17f9ba4c4f7b/c569236d9a29d739be6e59206c7e641c.md"
+  },
+  {
+    "start": 1920,
+    "end": 1920,
+    "lat": 39.37,
+    "lon": 117.06,
+    "en": "Battle of Yangcun (1920)",
+    "zh": "杨村之战（直皖战争）",
+    "kind": "battle",
+    "source": "https://szzy.7lue.cn/read/fcdc7f28e76bc7877e1d17f9ba4c4f7b/c569236d9a29d739be6e59206c7e641c.md"
+  },
+  {
+    "start": 1921,
+    "end": 1921,
+    "lat": 34.26,
+    "lon": 108.94,
+    "en": "Yan Xiangwen enters Xi’an",
+    "zh": "阎相文率直军入西安",
+    "kind": "capture",
+    "source": "https://dfz.shaanxi.gov.cn/zslm/fzzlk/xbsxsxz/xbsxz/xas_16198/201405/P020240923625160882829.pdf#page=109"
+  },
+  {
+    "start": 1922,
+    "end": 1922,
+    "lat": 39.85,
+    "lon": 116.28,
+    "en": "Zhili forces take Fengtai",
+    "zh": "直军攻占丰台",
+    "kind": "capture",
+    "source": "https://szzy.7lue.cn/read/0b33f622e67c4b7333256076804367a8/49438fd41e7a127ef23340c2d0537660.md"
+  },
+  {
+    "start": 1922,
+    "end": 1922,
+    "lat": 39.91,
+    "lon": 119.64,
+    "en": "Zhili–Fengtian armistice off Qinhuangdao",
+    "zh": "直奉秦皇岛停战",
+    "kind": "transfer",
+    "source": "https://szzy.7lue.cn/read/0b33f622e67c4b7333256076804367a8/49438fd41e7a127ef23340c2d0537660.md"
+  },
+  {
+    "start": 1922,
+    "end": 1922,
+    "lat": 36.063,
+    "lon": 120.32,
+    "en": "Return of Jiaozhou Bay to China",
+    "zh": "中国收回胶州湾租借地",
+    "kind": "transfer",
+    "source": "https://history.state.gov/historicaldocuments/frus1922v01/d796"
+  },
+  {
+    "start": 1924,
+    "end": 1924,
+    "lat": 31.5,
+    "lon": 121.27,
+    "en": "Battle of Liuhe (1924)",
+    "zh": "浏河之战（江浙战争）",
+    "kind": "battle",
+    "source": "https://history.state.gov/historicaldocuments/frus1924v01/d323"
+  },
+  {
+    "start": 1924,
+    "end": 1924,
+    "lat": 31.29,
+    "lon": 121.15,
+    "en": "Battle of Huangdu",
+    "zh": "黄渡之战（江浙战争）",
+    "kind": "battle",
+    "source": "https://history.state.gov/historicaldocuments/frus1924v01/d323"
+  },
+  {
+    "start": 1924,
+    "end": 1924,
+    "lat": 31.17,
+    "lon": 121.46,
+    "en": "Jiangsu troops take Longhua Arsenal",
+    "zh": "苏军接收上海龙华兵工厂",
+    "kind": "capture",
+    "source": "https://history.state.gov/historicaldocuments/frus1924v01/d344"
+  },
+  {
+    "start": 1924,
+    "end": 1924,
+    "lat": 30.25,
+    "lon": 120.17,
+    "en": "Sun Chuanfang gains control of Zhejiang",
+    "zh": "孙传芳控制浙江",
+    "kind": "transfer",
+    "source": "https://szzy.7lue.cn/read/103ba03baace601cb5d347abbf1afea8/048e3d1e56e8263e8c9ba77d9291af85.md"
+  },
+  {
+    "start": 1924,
+    "end": 1924,
+    "lat": 34.68,
+    "lon": 112.46,
+    "en": "Wu Peifu withdraws from Luoyang",
+    "zh": "吴佩孚撤离洛阳",
+    "kind": "campaign",
+    "source": "https://history.state.gov/historicaldocuments/frus1924v01/d374"
+  },
+  {
+    "start": 1925,
+    "end": 1925,
+    "lat": 34.74,
+    "lon": 113.64,
+    "en": "Han Yukun attacks Zhengzhou",
+    "zh": "憨玉琨进攻郑州",
+    "kind": "battle",
+    "source": "https://www.marxists.org/chinese/pdf/history_of_international/china/20180830-05.pdf#page=100"
+  },
+  {
+    "start": 1925,
+    "end": 1925,
+    "lat": 31.23,
+    "lon": 121.47,
+    "en": "Zhang Zongchang enters Shanghai",
+    "zh": "张宗昌部进驻上海",
+    "kind": "capture",
+    "source": "https://history.state.gov/historicaldocuments/frus1925v01/d424"
+  },
+  {
+    "start": 1925,
+    "end": 1925,
+    "lat": 31.22,
+    "lon": 121.45,
+    "en": "Sun Chuanfang takes Shanghai",
+    "zh": "孙传芳反奉军进占上海",
+    "kind": "capture",
+    "source": "https://jxyyj.ruc.edu.cn/EN/article/downloadArticleFile.do?attachType=PDF&id=10122#page=4"
+  },
+  {
+    "start": 1925,
+    "end": 1925,
+    "lat": 32.05,
+    "lon": 118.78,
+    "en": "Sun Chuanfang takes Nanjing",
+    "zh": "孙传芳攻占南京",
+    "kind": "capture",
+    "source": "https://jxyyj.ruc.edu.cn/EN/article/downloadArticleFile.do?attachType=PDF&id=10122#page=4"
+  },
+  {
+    "start": 1925,
+    "end": 1925,
+    "lat": 34.26,
+    "lon": 117.2,
+    "en": "Sun Chuanfang takes Xuzhou",
+    "zh": "孙传芳攻占徐州",
+    "kind": "capture",
+    "source": "https://jxyyj.ruc.edu.cn/EN/article/downloadArticleFile.do?attachType=PDF&id=10122#page=4"
+  },
+  {
+    "start": 1925,
+    "end": 1925,
+    "lat": 39.14,
+    "lon": 117.19,
+    "en": "Guominjun capture Tianjin",
+    "zh": "国民军攻取天津",
+    "kind": "capture",
+    "source": "https://history.state.gov/historicaldocuments/frus1925v01/d459"
+  },
+  {
+    "start": 1926,
+    "end": 1926,
+    "lat": 39.75,
+    "lon": 118.74,
+    "en": "Fengtian troops take Luanzhou",
+    "zh": "奉军攻占滦州",
+    "kind": "capture",
+    "source": "https://history.state.gov/historicaldocuments/frus1926v01/d441"
+  },
+  {
+    "start": 1926,
+    "end": 1926,
+    "lat": 39.15,
+    "lon": 117.18,
+    "en": "Guominjun withdrawal from Tianjin",
+    "zh": "国民军撤出天津",
+    "kind": "campaign",
+    "source": "https://history.state.gov/historicaldocuments/frus1926v01/d441"
+  },
+  {
+    "start": 1926,
+    "end": 1926,
+    "lat": 39.73,
+    "lon": 116.34,
+    "en": "Battle of Huangcun",
+    "zh": "黄村之战",
+    "kind": "battle",
+    "source": "https://history.state.gov/historicaldocuments/frus1926v01/d442"
+  },
+  {
+    "start": 1926,
+    "end": 1926,
+    "lat": 40.24,
+    "lon": 116.14,
+    "en": "Battle of Nankou (1926)",
+    "zh": "国民军南口之战",
+    "kind": "battle",
+    "source": "https://edata.nlpi.edu.tw/CNH/event/event.aspx?ID=0000237"
+  },
+  {
+    "start": 1926,
+    "end": 1926,
+    "lat": 34.26,
+    "lon": 108.95,
+    "en": "Liu Zhenhua besieges Xi’an",
+    "zh": "刘镇华围攻西安",
+    "kind": "siege",
+    "source": "https://dfz.shaanxi.gov.cn/zslm/fzzlk/xbsxsxz/xbsxz/xas_16198/201405/P020240923623738451700.pdf#page=35"
+  },
+  {
+    "start": 1926,
+    "end": 1926,
+    "lat": 34.62,
+    "lon": 108.94,
+    "en": "Siege of Sanyuan",
+    "zh": "镇嵩军围攻三原",
+    "kind": "siege",
+    "source": "https://dfz.shaanxi.gov.cn/zslm/fzzlk/xbsxsxz/xbsxz/xys_16200/201405/P020240923607800769116.pdf#page=33"
+  },
+  {
+    "start": 1926,
+    "end": 1926,
+    "lat": 41.09,
+    "lon": 108.27,
+    "en": "Feng Yuxiang’s Wuyuan pledge",
+    "zh": "冯玉祥五原誓师",
+    "kind": "campaign",
+    "source": "https://dfz.shaanxi.gov.cn/zslm/fzzlk/xbsxsz/szdylpdf/201404/P020240923607552683835.pdf#page=107"
+  },
+  {
+    "start": 1926,
+    "end": 1926,
+    "lat": 34.275,
+    "lon": 108.93,
+    "en": "Guominjun relief of Xi’an",
+    "zh": "国民联军解西安之围",
+    "kind": "campaign",
+    "source": "https://dfz.shaanxi.gov.cn/zslm/fzzlk/xbsxsz/szdylpdf/201404/P020240923607552683835.pdf#page=107"
+  },
+  {
+    "start": 1927,
+    "end": 1927,
+    "lat": 34.76,
+    "lon": 113.66,
+    "en": "Zhengzhou talks on control of Henan",
+    "zh": "郑州会议议定冯玉祥主豫",
+    "kind": "transfer",
+    "source": "https://history.state.gov/historicaldocuments/frus1927v02/d9"
+  },
+  {
+    "start": 1927,
+    "end": 1927,
+    "lat": 34.49,
+    "lon": 117.37,
+    "en": "Northern Expedition takes Hanzhuang",
+    "zh": "北伐军攻克韩庄",
+    "kind": "capture",
+    "source": "https://shandong-chorography.org/database/a/section/17/article/406/"
+  },
+  {
+    "start": 1927,
+    "end": 1927,
+    "lat": 34.86,
+    "lon": 117.56,
+    "en": "Northern Expedition takes Zaozhuang",
+    "zh": "北伐军攻克枣庄",
+    "kind": "capture",
+    "source": "https://shandong-chorography.org/database/a/section/17/article/406/"
+  },
+  {
+    "start": 1927,
+    "end": 1927,
+    "lat": 34.8,
+    "lon": 117.26,
+    "en": "Northern Expedition takes Lincheng",
+    "zh": "北伐军攻克临城",
+    "kind": "capture",
+    "source": "https://shandong-chorography.org/database/a/section/17/article/406/"
+  },
+  {
+    "start": 1927,
+    "end": 1927,
+    "lat": 36.38,
+    "lon": 119.76,
+    "en": "Gaomi mutiny",
+    "zh": "高密反奉倒戈",
+    "kind": "battle",
+    "source": "https://history.state.gov/historicaldocuments/frus1927v02/d10"
+  },
+  {
+    "start": 1927,
+    "end": 1927,
+    "lat": 32.1,
+    "lon": 118.73,
+    "en": "Anguojun capture Pukou",
+    "zh": "安国军攻占浦口",
+    "kind": "capture",
+    "source": "https://history.state.gov/historicaldocuments/frus1927v02/d11"
+  },
+  {
+    "start": 1928,
+    "end": 1928,
+    "lat": 34.71,
+    "lon": 116.59,
+    "en": "Battle of Fengxian (1928)",
+    "zh": "丰县之战（北伐）",
+    "kind": "battle",
+    "source": "https://shandong-chorography.org/database/a/section/17/article/407/"
+  },
+  {
+    "start": 1928,
+    "end": 1928,
+    "lat": 35.55,
+    "lon": 116.83,
+    "en": "Northern Expedition takes Yanzhou",
+    "zh": "北伐军攻克兖州",
+    "kind": "capture",
+    "source": "https://shandong-chorography.org/database/a/section/17/article/407/"
+  },
+  {
+    "start": 1928,
+    "end": 1928,
+    "lat": 36.19,
+    "lon": 117.13,
+    "en": "Northern Expedition takes Tai’an",
+    "zh": "北伐军攻克泰安",
+    "kind": "capture",
+    "source": "https://shandong-chorography.org/database/a/section/17/article/407/"
+  },
+  {
+    "start": 1928,
+    "end": 1928,
+    "lat": 37.45,
+    "lon": 116.3,
+    "en": "Northern Expedition takes Dezhou",
+    "zh": "北伐军进占德州",
+    "kind": "capture",
+    "source": "https://shandong-chorography.org/database/a/section/17/article/407/"
+  },
+  {
+    "start": 1928,
+    "end": 1928,
+    "lat": 38.31,
+    "lon": 116.84,
+    "en": "Northern Expedition takes Cangzhou",
+    "zh": "北伐军攻占沧州",
+    "kind": "capture",
+    "source": "https://www.huangpu.org.cn/hpzz/hpzz201604/201607/t20160719_11513276.html"
+  },
+  {
+    "start": 1928,
+    "end": 1928,
+    "lat": 39.94,
+    "lon": 116.39,
+    "en": "Zhang Zuolin withdraws from Beijing",
+    "zh": "张作霖撤离北京",
+    "kind": "campaign",
+    "source": "https://history.state.gov/historicaldocuments/frus1928v02/d100"
+  },
+  {
+    "start": 1928,
+    "end": 1928,
+    "lat": 41.82,
+    "lon": 123.4,
+    "en": "Huanggutun assassination of Zhang Zuolin",
+    "zh": "皇姑屯事件",
+    "kind": "battle",
+    "source": "https://www.yantian.gov.cn/ytdayszxxw/lsjt/content/post_11736743.html"
+  },
+  {
+    "start": 1928,
+    "end": 1928,
+    "lat": 39.91,
+    "lon": 116.4,
+    "en": "Shanxi troops enter Beijing",
+    "zh": "晋军进驻北京",
+    "kind": "capture",
+    "source": "https://mg.lsxy.ruc.edu.cn/images/2020-05/b84359aa79f7465f906f5430d68f5731.pdf#page=12"
+  },
+  {
+    "start": 1928,
+    "end": 1928,
+    "lat": 39.13,
+    "lon": 117.19,
+    "en": "Northern Expedition takes Tianjin",
+    "zh": "北伐军进驻天津",
+    "kind": "capture",
+    "source": "https://www.huangpu.org.cn/hpzz/hpzz201604/201607/t20160719_11513276.html"
+  },
+  {
+    "start": 1928,
+    "end": 1928,
+    "lat": 39.74,
+    "lon": 118.75,
+    "en": "Disarmament of the Zhili–Shandong Army at Luanzhou",
+    "zh": "滦州收编直鲁联军",
+    "kind": "transfer",
+    "source": "https://shandong-chorography.org/database/a/section/17/article/410/"
+  },
+  {
+    "start": 1928,
+    "end": 1928,
+    "lat": 37.54,
+    "lon": 121.39,
+    "en": "Liu Zhennian joins the Nationalists at Yantai",
+    "zh": "刘珍年归附北伐军进驻烟台",
+    "kind": "transfer",
+    "source": "https://shandong-chorography.org/database/a/section/17/article/410/"
+  },
+  {
+    "start": 1928,
+    "end": 1928,
+    "lat": 41.795,
+    "lon": 123.46,
+    "en": "Northeast China changes flags",
+    "zh": "东北易帜",
+    "kind": "transfer",
+    "source": "https://www.zjda.gov.cn/art/2012/8/27/art_1402411_13096707.html"
+  },
+  {
+    "start": 1929,
+    "end": 1929,
+    "lat": 37.65,
+    "lon": 120.32,
+    "en": "Zhang Zongchang lands at Longkou",
+    "zh": "张宗昌在龙口登陆",
+    "kind": "campaign",
+    "source": "https://shandong-chorography.org/database/c61/section/1/article/200/"
+  },
+  {
+    "start": 1929,
+    "end": 1929,
+    "lat": 37.39,
+    "lon": 121.59,
+    "en": "Siege of Muping",
+    "zh": "牟平围城战",
+    "kind": "siege",
+    "source": "https://shandong-chorography.org/database/c65/section/1/article/187/"
+  },
+  {
+    "start": 1929,
+    "end": 1929,
+    "lat": 36.67,
+    "lon": 117.01,
+    "en": "Sino-Japanese agreement on withdrawal from Jinan",
+    "zh": "济南事件中日撤兵协议",
+    "kind": "transfer",
+    "source": "https://history.state.gov/historicaldocuments/frus1929v02/d66"
+  },
+  {
+    "start": 1929,
+    "end": 1929,
+    "lat": 45.76,
+    "lon": 126.63,
+    "en": "Chinese seizure of the Chinese Eastern Railway",
+    "zh": "东北当局接管中东铁路",
+    "kind": "capture",
+    "source": "https://history.state.gov/historicaldocuments/frus1929v02/d95"
+  },
+  {
+    "start": 1929,
+    "end": 1929,
+    "lat": 48.48,
+    "lon": 135.07,
+    "en": "Sino-Soviet Protocol of Khabarovsk",
+    "zh": "中苏伯力议定书",
+    "kind": "transfer",
+    "source": "https://history.state.gov/historicaldocuments/frus1929v02/d397"
+  },
+  {
+    "start": 1930,
+    "end": 1930,
+    "lat": 36.73,
+    "lon": 117,
+    "en": "Shanxi troops cross the Yellow River east of Luokou",
+    "zh": "晋军泺口以东强渡黄河",
+    "kind": "battle",
+    "source": "https://shandong-chorography.org/database/a/section/17/article/411/"
+  },
+  {
+    "start": 1930,
+    "end": 1930,
+    "lat": 39.91,
+    "lon": 116.39,
+    "en": "Yan Xishan establishes a rival government in Beiping",
+    "zh": "阎锡山另立北平国民政府",
+    "kind": "transfer",
+    "source": "https://history.state.gov/historicaldocuments/frus1930v02/d25"
+  },
+  {
+    "start": 1930,
+    "end": 1930,
+    "lat": 39.13,
+    "lon": 117.2,
+    "en": "Northeastern Army takes Tianjin",
+    "zh": "东北军接管天津",
+    "kind": "capture",
+    "source": "https://history.state.gov/historicaldocuments/frus1930v02/d25"
+  },
+  {
+    "start": 1930,
+    "end": 1930,
+    "lat": 39.9,
+    "lon": 116.39,
+    "en": "Northeastern Army enters Beiping",
+    "zh": "东北军进驻北平",
+    "kind": "capture",
+    "source": "https://history.state.gov/historicaldocuments/frus1930v02/d25"
+  },
+  {
+    "start": 1930,
+    "end": 1930,
+    "lat": 37.5,
+    "lon": 122.12,
+    "en": "Return of Weihaiwei to China",
+    "zh": "中国收回威海卫",
+    "kind": "transfer",
+    "source": "https://www.saac.gov.cn/daj/c100222/202610/8b29f8a0cf1f4f7cbeb268cc9b8e3318.shtml"
+  },
+  {
+    "start": 1930,
+    "end": 1930,
+    "lat": 34.8,
+    "lon": 114.35,
+    "en": "Central Army takes Kaifeng",
+    "zh": "中央军攻克开封",
+    "kind": "capture",
+    "source": "https://history.state.gov/historicaldocuments/frus1930v02/d218"
+  },
+  {
+    "start": 1930,
+    "end": 1930,
+    "lat": 34.75,
+    "lon": 113.65,
+    "en": "Feng Yuxiang withdraws from Zhengzhou",
+    "zh": "冯玉祥部撤出郑州",
+    "kind": "campaign",
+    "source": "https://history.state.gov/historicaldocuments/frus1930v02/d220"
+  },
+  {
+    "start": 1930,
+    "end": 1930,
+    "lat": 34.26,
+    "lon": 108.94,
+    "en": "Nationalist capture of Xi’an",
+    "zh": "国民政府军占领西安",
+    "kind": "capture",
+    "source": "https://history.state.gov/historicaldocuments/frus1930v02/d26"
+  },
+  {
+    "start": 1930,
+    "end": 1930,
+    "lat": 35.3,
+    "lon": 113.87,
+    "en": "Sun Lianzhong joins the central government",
+    "zh": "孙连仲部接受中央改编",
+    "kind": "transfer",
+    "source": "https://www.drnh.gov.tw/var/file/3/1003/img/10/102020863.pdf#page=15"
+  },
+  {
+    "start": 1931,
+    "end": 1931,
+    "lat": 38.04,
+    "lon": 114.49,
+    "en": "Shi Yousan advances on Shijiazhuang",
+    "zh": "石友三进军石家庄",
+    "kind": "campaign",
+    "source": "https://zh.wikisource.org/zh-hans/申报/1931/07/26"
+  },
+  {
+    "start": 1931,
+    "end": 1931,
+    "lat": 36.61,
+    "lon": 114.49,
+    "en": "Central Army takes Handan",
+    "zh": "中央军进占邯郸",
+    "kind": "capture",
+    "source": "https://zh.wikisource.org/zh-hans/申报/1931/07/26"
+  },
+  {
+    "start": 1931,
+    "end": 1931,
+    "lat": 47.35,
+    "lon": 123.92,
+    "en": "Japanese occupation of Qiqihar",
+    "zh": "日军占领齐齐哈尔",
+    "kind": "capture",
+    "source": "https://lzhbwg.mofcom.gov.cn/edi_ecms_web_front/thb/detail/e891b38f294b4af28b8ffc8ed8ed7085"
+  },
+  {
+    "start": 1932,
+    "end": 1932,
+    "lat": 41.11,
+    "lon": 121.13,
+    "en": "Fall of Jinzhou",
+    "zh": "锦州陷落",
+    "kind": "capture",
+    "source": "https://history.state.gov/historicaldocuments/frus1932v03/d3"
+  },
+  {
+    "start": 1932,
+    "end": 1932,
+    "lat": 36.86,
+    "lon": 119.4,
+    "en": "Battle of Changyi",
+    "zh": "韩刘昌邑之战",
+    "kind": "battle",
+    "source": "https://shandong-chorography.org/database/a/section/17/article/412/"
+  },
+  {
+    "start": 1932,
+    "end": 1932,
+    "lat": 37.17,
+    "lon": 119.94,
+    "en": "Han Fuju’s campaign against Liu Zhennian",
+    "zh": "韩复榘与刘珍年胶东之战",
+    "kind": "campaign",
+    "source": "https://shandong-chorography.org/database/a/section/17/article/412/"
+  },
+  {
+    "start": 1932,
+    "end": 1932,
+    "lat": 37.54,
+    "lon": 121.39,
+    "en": "Liu Zhennian evacuates Yantai",
+    "zh": "刘珍年撤离烟台",
+    "kind": "campaign",
+    "source": "https://history.state.gov/historicaldocuments/frus1932v04/d598"
+  },
+  {
+    "start": 1933,
+    "end": 1933,
+    "lat": 40.97,
+    "lon": 117.94,
+    "en": "Fall of Chengde",
+    "zh": "承德陷落",
+    "kind": "capture",
+    "source": "https://www.mod.gov.cn/gfbw/gfjy_index/js_214151/4831980.html?big=fan"
+  },
+  {
+    "start": 1933,
+    "end": 1933,
+    "lat": 40.32,
+    "lon": 116.64,
+    "en": "Japanese capture of Huairou",
+    "zh": "日军攻占怀柔",
+    "kind": "capture",
+    "source": "https://www.bjhr.gov.cn/zjhr/lswh/lsyg/201910/t20191010_414328.html"
+  },
+  {
+    "start": 1933,
+    "end": 1933,
+    "lat": 40.81,
+    "lon": 114.88,
+    "en": "Formation of the Chahar Anti-Japanese Allied Army",
+    "zh": "察哈尔民众抗日同盟军成立",
+    "kind": "campaign",
+    "source": "https://cpc.people.com.cn/GB/64162/64164/4415979.html"
+  },
+  {
+    "start": 1933,
+    "end": 1933,
+    "lat": 39.02,
+    "lon": 117.65,
+    "en": "Tanggu Truce",
+    "zh": "塘沽协定",
+    "kind": "transfer",
+    "source": "https://history.state.gov/historicaldocuments/frus1931-41v01/d92"
+  },
+  {
+    "start": 1933,
+    "end": 1933,
+    "lat": 41.85,
+    "lon": 114.6,
+    "en": "Allied Army retakes Kangbao",
+    "zh": "抗日同盟军收复康保",
+    "kind": "capture",
+    "source": "https://cpc.people.com.cn/GB/64162/64164/4415979.html"
+  },
+  {
+    "start": 1933,
+    "end": 1933,
+    "lat": 41.9,
+    "lon": 115.28,
+    "en": "Allied Army retakes Baochang",
+    "zh": "抗日同盟军收复宝昌",
+    "kind": "capture",
+    "source": "https://cpc.people.com.cn/GB/64162/64164/4415979.html"
+  },
+  {
+    "start": 1935,
+    "end": 1935,
+    "lat": 39.91,
+    "lon": 116.38,
+    "en": "Qin–Doihara Agreement",
+    "zh": "秦土协定",
+    "kind": "transfer",
+    "source": "https://edata.nlpi.edu.tw/CNH/event/event.aspx?ID=0001864"
+  },
+  {
+    "start": 1935,
+    "end": 1935,
+    "lat": 39.91,
+    "lon": 116.4,
+    "en": "He–Umezu Agreement",
+    "zh": "何梅协定",
+    "kind": "transfer",
+    "source": "https://www.yantian.gov.cn/ytdayszxxw/lsjt/content/post_11736499.html"
+  },
+  {
+    "start": 1935,
+    "end": 1935,
+    "lat": 39.91,
+    "lon": 116.66,
+    "en": "Establishment of the East Hebei Autonomous Government",
+    "zh": "冀东防共自治政府成立",
+    "kind": "transfer",
+    "source": "https://www.bjhr.gov.cn/zjhr/lswh/lsyg/201910/t20191010_414328.html"
+  },
+  {
+    "start": 1936,
+    "end": 1936,
+    "lat": 41.5,
+    "lon": 113.2,
+    "en": "Battle of Hongge’ertu",
+    "zh": "红格尔图战斗",
+    "kind": "battle",
+    "source": "https://www.hebzx.gov.cn/system/2021/03/29/030084909.shtml"
+  },
+  {
+    "start": 1937,
+    "end": 1937,
+    "lat": 39.89,
+    "lon": 116.34,
+    "en": "Guang’anmen incident",
+    "zh": "广安门事件",
+    "kind": "battle",
+    "source": "https://www.yantian.gov.cn/ytdayszxxw/lsjt/content/post_11735532.html"
+  },
+  {
+    "start": 1937,
+    "end": 1937,
+    "lat": 39.79,
+    "lon": 116.39,
+    "en": "Defense of Tuanhe and Nanyuan",
+    "zh": "团河、南苑保卫战",
+    "kind": "battle",
+    "source": "https://www.bjdx.gov.cn/bjsdxqrmzf/zjdx/2050197/lsgc/602316/index.html"
+  }
+]

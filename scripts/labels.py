@@ -65,8 +65,13 @@ def build():
     featured = read(DATA/'highlights.json')
     override = read(ROOT/'scripts/label-overrides.json')
     extra = [e['id'] for e in events if e.get('collection') and e['id'].startswith('Q')]
-    extended = labels([*polities.values(), *wars.values(), *featured.keys(), *extra])
+    needed = [qid for name,qid in polities.items() if not all(name in override[k] for k in LANGS)]
+    extended = labels([*needed, *wars.values(), *featured.keys(), *extra])
     active = {e['id'] for e in events}
+    milestones = {}
+    for collection in {e['collection'] for e in events if e.get('kind') in ('milestone', 'birth')} - {'china_modern'}:
+        for entry in read(ROOT / 'scripts' / (collection + '.json')):
+            milestones[entry['names'][0]] = dict(zip('en zh ja ko fr de es pt it ru id'.split(),entry['names']))
     # This query already contains labels in every language for the event classes.
     for line in (ROOT/'.cache/battles/names.tsv').open():
         match = re.search(r'/(Q\d+)>\t"(.+)"@([a-z]+)$', line)
@@ -86,6 +91,8 @@ def build():
         titles = localized({k: k for k in active})
         titles.update({k: v for k, v in read(path).items() if k in active})
         titles.update({k: v for k, v in override[lang].items() if k in active})
+        titles.update({e['id']: milestones[e['name']][lang] for e in events
+                       if e['name'] in milestones and e.get('kind') in ('milestone', 'birth')})
         save_titles(path, titles, active)
     save_titles(out / 'en.json', {e['id']: e['name'] for e in events}, active)
     chinese = read(out / 'zh.json')

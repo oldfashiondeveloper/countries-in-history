@@ -1,12 +1,15 @@
 import { geoOrthographic, geoPath, geoContains } from 'd3-geo'
+import { alternativeAnchors } from './anchors'
 import { isClaim, type Claim } from './claim'
 import { renderer, rad, type View } from './renderer'
-import { clamp, wrap, type Battle, type Border, type Point } from './model'
+import { clamp, colorOf, wrap, type Battle, type Border, type Point } from './model'
 
 type Item = Battle | Border
 type Hit = { x: number; y: number; r: number; item: Item }
-type Layer = 'political' | 'claims' | 'labels' | 'battles' | 'grid'
+type Layer = 'political' | 'disputes' | 'births' | 'claims' | 'labels' | 'battles' | 'milestones' | 'grid'
 const home = { lon: 73, lat: 28, zoom: 1 }
+const person = new Path2D('M17 8a5 5 0 1 1-10 0 5 5 0 1 1 10 0M4 22v-2a5 5 0 0 1 5-5h6a5 5 0 0 1 5 5v2')
+const star = new Path2D('M12 1.8l3.2 6.7 7.3 1-5.3 5.2 1.3 7.1-6.5-3.4-6.5 3.4 1.3-7.1-5.3-5.2 7.3-1Z')
 const book = new Path2D('M2 4q5-2 10 1q5-3 10-1v15q-5-2-10 1q-5-3-10-1ZM12 5v15')
 const flag = new Path2D('M5 22V3q3-2 7 0t8 0v11q-4 2-8 0t-7 0')
 const swords = new Path2D(
@@ -24,6 +27,20 @@ export async function createGlobe(
   const overlay = el.querySelector<HTMLCanvasElement>('#map')!
   const glow = el.querySelector<HTMLElement>('#glow')!
   const ctx = overlay.getContext('2d')!
+  const tile = document.createElement('canvas')
+  tile.width = tile.height = 14
+  const ink = tile.getContext('2d')!
+  ink.fillStyle = '#6b579938'
+  ink.fillRect(0, 0, 14, 14)
+  ink.lineWidth = 3
+  for (const offset of [0, 7, 14, 21, 28]) {
+    ink.strokeStyle = offset % 14 === 0 ? '#fff0c0c9' : '#533980ad'
+    ink.beginPath()
+    ink.moveTo(offset, 0)
+    ink.lineTo(0, offset)
+    ink.stroke()
+  }
+  const hatch = ctx.createPattern(tile, 'repeat')!
   const engine = await renderer(base)
   const v: View = {
     ...home,
@@ -48,7 +65,16 @@ export async function createGlobe(
     settled = 0
   let hits: Hit[] = [],
     claims: Claim[] = []
-  const layers = { political: true, claims: true, labels: true, battles: true, grid: true }
+  const layers = {
+    political: true,
+    claims: true,
+    disputes: true,
+    births: true,
+    labels: true,
+    battles: true,
+    milestones: true,
+    grid: true,
+  }
   const coordLabel = el.querySelector<HTMLElement>('#coordinates')!
   const occupied: number[][] = []
   function position(pt: Point) {
@@ -64,12 +90,16 @@ export async function createGlobe(
   function collides(x: number, y: number, w: number, h: number) {
     return occupied.some(([ox, oy, ow, oh]) => Math.abs(x - ox) < w + ow && Math.abs(y - oy) < h + oh)
   }
+  const showClaim = (entry: Claim) => (entry.parties ? layers.disputes : layers.claims)
   function markers() {
-    if (!layers.battles) return
+    if (!layers.battles && !layers.milestones && !layers.births) return
     const mobile = v.width < 700
     const maxMarkers = Math.max(7, Math.min(45, Math.round((size / 21) * zoom ** 0.75)))
     let count = 0
     for (const item of selected && 'year' in selected ? [selected, ...events] : events) {
+      const milestone = item.kind === 'milestone'
+      const birth = item.kind === 'birth'
+      if (!(birth ? layers.births : milestone ? layers.milestones : layers.battles)) continue
       const point = position(item)
       if (!point) continue
       const { x, y, z } = point
@@ -90,20 +120,42 @@ export async function createGlobe(
       ctx.translate(x, y)
       ctx.beginPath()
       ctx.arc(0, 0, r + 4, 0, Math.PI * 2)
-      ctx.fillStyle = legend
-        ? 'rgba(218,160,62,.4)'
-        : transfer
-          ? 'rgba(83,180,222,.4)'
-          : 'rgba(229,81,52,.33)'
+      ctx.fillStyle = birth
+        ? '#c299fe77'
+        : milestone
+          ? 'rgba(60,227,191,.42)'
+          : legend
+            ? 'rgba(218,160,62,.4)'
+            : transfer
+              ? 'rgba(83,180,222,.4)'
+              : 'rgba(229,81,52,.33)'
       ctx.fill()
       ctx.beginPath()
       ctx.arc(0, 0, r, 0, Math.PI * 2)
-      ctx.fillStyle = legend ? '#885311' : transfer ? '#12628c' : focused ? '#ed532c' : '#ad3729'
+      ctx.fillStyle = birth
+        ? '#654393'
+        : milestone
+          ? '#096558'
+          : legend
+            ? '#885311'
+            : transfer
+              ? '#12628c'
+              : focused
+                ? '#ed532c'
+                : '#ad3729'
       ctx.shadowColor = '#411600aa'
       ctx.shadowBlur = 5
       ctx.fill()
       ctx.shadowBlur = 0
-      ctx.strokeStyle = focused ? '#ffffff' : transfer ? '#97dbff' : '#ffb487'
+      ctx.strokeStyle = focused
+        ? '#ffffff'
+        : birth
+          ? '#ead0ff'
+          : milestone
+            ? '#a3ffe7'
+            : transfer
+              ? '#97dbff'
+              : '#ffb487'
       ctx.lineWidth = focused ? 2 : 1.2
       ctx.stroke()
       ctx.scale(r / 17, r / 17)
@@ -112,32 +164,108 @@ export async function createGlobe(
       ctx.lineWidth = 1.85
       ctx.lineCap = 'round'
       ctx.lineJoin = 'round'
-      ctx.stroke(legend ? book : transfer ? flag : swords)
+      ctx.stroke(birth ? person : milestone ? star : legend ? book : transfer ? flag : swords)
       ctx.restore()
     }
   }
+  // A colonial claim can cover a differently dated base polygon. Cache
+  // containment by anchor and overlay so panning never repeats the query.
+  const covers = new WeakMap<Point, Map<Claim, boolean>>()
+  function underOverlay(anchor: Point, overlays: Claim[]) {
+    let known = covers.get(anchor)
+    if (!known) covers.set(anchor, (known = new Map()))
+    return overlays.some((overlay) => {
+      if (!known.has(overlay)) known.set(overlay, geoContains(shape(overlay), [anchor.lon, anchor.lat]))
+      return known.get(overlay)
+    })
+  }
+  const obstacles = Array.from(el.querySelectorAll<HTMLElement>('header,#summary,#panel,#bottom,#tools'))
   function labels() {
     if (!layers.labels) return
+    const origin = el.getBoundingClientRect()
+    for (const obstacle of obstacles) {
+      if (obstacle.hidden || (obstacle.id === 'summary' && selected && v.width > 740)) continue
+      const rect = obstacle.getBoundingClientRect()
+      if (rect.width && rect.height)
+        occupied.push([
+          rect.left - origin.left + rect.width / 2,
+          rect.top - origin.top + rect.height / 2,
+          rect.width / 2,
+          rect.height / 2,
+        ])
+    }
     ctx.textBaseline = 'middle'
     ctx.textAlign = 'center'
     ctx.lineJoin = 'round'
-    for (const item of layers.claims ? [...claims, ...borders] : borders) {
-      const point = position(item)
-      if (!point || point.z < 0.31) continue
-      const { x, y, z } = point
-      const extent = ((Math.sqrt(item.area) * v.radius) / 6371) * Math.sqrt(z)
-      const text = getLabel(item, zoom < 2.1)
-      const font = clamp(11.5 + extent / 31, 12, v.width < 600 ? 14 : 18)
+    const overlays = (layers.political ? claims.filter(showClaim) : []).sort((a, b) => b.area - a.area)
+    const places = [...overlays, ...borders]
+    if (selected && 'from' in selected) {
+      const i = places.indexOf(selected)
+      if (i > 0) places.unshift(...places.splice(i, 1))
+    }
+    for (const item of places) {
+      const extent = (Math.sqrt(item.area) * v.radius) / 6371
+      const focused = selected === item
+      if (!focused && extent < (zoom < 1.4 ? 12 : 6)) continue
+      const text = getLabel(item, zoom < 2.1 || extent < 52 || item.region === 'warlord')
+      const font = clamp(11 + extent / 30, 11.5, v.width < 600 ? 14 : 17)
       ctx.font = '500 ' + font + 'px "Songti SC","Times New Roman","Noto Serif CJK SC",serif'
-      ctx.letterSpacing = extent > 90 ? '2.4px' : '.6px'
+      ctx.letterSpacing = extent > 100 && v.width > 600 ? '1.5px' : '.3px'
       const width = ctx.measureText(text).width
-      if (extent < Math.max(24, width * 0.69) || collides(x, y, width / 2 + 5, font * 0.65)) continue
-      if (Math.hypot(Math.abs(x - v.x) + width / 2, y - v.y) >= v.radius - 6) continue
-      occupied.push([x, y, width / 2 + 4, font * 0.85])
-      ctx.shadowBlur = 4
+      const threshold = focused ? 0 : width * (zoom < 1.4 ? 0.32 : zoom < 2.8 ? 0.22 : 0.14)
+      if (extent < threshold) continue
+      const half = width / 2 + 3,
+        height = font * 0.62
+      function fits(x: number, y: number) {
+        return (
+          x >= half &&
+          x <= v.width - half &&
+          y >= height &&
+          y <= v.height - height &&
+          Math.hypot(Math.abs(x - v.x) + half, Math.abs(y - v.y) + height) < v.radius - 1 &&
+          !collides(x, y, half, height)
+        )
+      }
+      const exposed = (anchor: Point) =>
+        focused || isClaim(item) || item.region || !overlays.length || !underOverlay(anchor, overlays)
+      const primary = position(item)
+      let point =
+        primary && extent * Math.sqrt(primary.z) >= threshold && fits(primary.x, primary.y) && exposed(item)
+          ? primary
+          : null
+      if (!point && (extent > 22 || focused || item.area > 45000)) {
+        for (const anchor of alternativeAnchors(item)) {
+          if (anchor.span * rad * v.radius < Math.min(12, threshold)) continue
+          const alt = position(anchor)
+          if (alt && extent * Math.sqrt(alt.z) >= threshold && fits(alt.x, alt.y) && exposed(anchor)) {
+            point = alt
+            break
+          }
+        }
+      }
+      // Show a small territory's name beside a marker occupying its center.
+      if (
+        !point &&
+        primary &&
+        (zoom >= 2.5 || focused) &&
+        extent * Math.sqrt(primary.z) >= threshold &&
+        exposed(item) &&
+        hits.some((h) => Math.hypot(h.x - primary.x, h.y - primary.y) < h.r + 3)
+      ) {
+        for (const dy of [-26, 26]) {
+          if (fits(primary.x, primary.y + dy)) {
+            point = { ...primary, y: primary.y + dy }
+            break
+          }
+        }
+      }
+      if (!point) continue
+      const { x, y } = point
+      occupied.push([x, y, half, height + 2])
+      ctx.shadowBlur = 3
       ctx.shadowColor = '#1a1615'
-      ctx.lineWidth = 2
-      ctx.strokeStyle = 'rgba(33,27,23,.42)'
+      ctx.lineWidth = 2.3
+      ctx.strokeStyle = 'rgba(33,27,23,.56)'
       ctx.strokeText(text, x, y)
       ctx.fillStyle = '#fff8e5'
       ctx.fillText(text, x, y)
@@ -175,34 +303,45 @@ export async function createGlobe(
     ctx.lineJoin = 'round'
     if (layers.political) {
       ctx.beginPath()
-      for (const row of borders) path(shape(row))
+      for (const row of borders) if (!row.region) path(shape(row))
       ctx.strokeStyle = 'rgba(36,28,26,.76)'
       ctx.lineWidth = zoom < 1.5 ? 1.65 : 2.3
       ctx.stroke()
       ctx.strokeStyle = 'rgba(255,232,183,.8)'
       ctx.lineWidth = zoom < 1.5 ? 0.74 : 1.2
       ctx.stroke()
-      if (layers.claims)
-        for (const claim of claims) {
-          ctx.save()
-          ctx.beginPath()
-          path(shape(claim))
-          ctx.fillStyle = claim.color + '99'
-          ctx.fill()
-          ctx.setLineDash([5, 3])
-          ctx.lineWidth = 1.6
-          ctx.strokeStyle = '#ffe3a6'
-          ctx.stroke()
-          ctx.restore()
-        }
-      if (selected && 'from' in selected) {
+      ctx.save()
+      ctx.beginPath()
+      for (const row of borders) if (row.region) path(shape(row))
+      ctx.setLineDash([2.5, 3])
+      ctx.strokeStyle = 'rgba(35,25,21,.85)'
+      ctx.lineWidth = 2.2
+      ctx.stroke()
+      ctx.strokeStyle = '#ffe7b5'
+      ctx.lineWidth = 1
+      ctx.stroke()
+      ctx.restore()
+      for (const claim of claims) {
+        if (!showClaim(claim)) continue
+        ctx.save()
+        ctx.beginPath()
+        path(shape(claim))
+        ctx.fillStyle = claim.parties ? hatch : colorOf(claim.name) + 'bb'
+        ctx.fill()
+        ctx.setLineDash([5, 3])
+        ctx.lineWidth = 1.6
+        ctx.strokeStyle = claim.parties ? '#392a50' : '#ffe3a6'
+        ctx.stroke()
+        ctx.restore()
+      }
+      if (selected && 'from' in selected && (!isClaim(selected) || showClaim(selected))) {
         ctx.beginPath()
         path(shape(selected))
         ctx.fillStyle = '#ffdf8044'
         ctx.fill('evenodd')
         ctx.strokeStyle = '#fff2b0'
         ctx.lineWidth = 2.25
-        if (isClaim(selected)) ctx.setLineDash([5, 3])
+        if (selected.region || isClaim(selected)) ctx.setLineDash([5, 3])
         ctx.stroke()
         ctx.setLineDash([])
       }
@@ -300,8 +439,12 @@ export async function createGlobe(
     if (hit) return hit.item
     if (!v.political || Math.hypot(x - v.x, y - v.y) > v.radius) return null
     const ll = projection.invert!([x, y])
-    if (ll && layers.claims) {
-      const claim = claims.find((c) => geoContains(shape(c), ll))
+    if (ll && claims.length) {
+      const dispute = claims.find((c) => c.parties && layers.disputes && geoContains(shape(c), ll))
+      if (dispute) return dispute
+      const local = borders.find((b) => b.region && geoContains(shape(b), ll))
+      if (local) return local
+      const claim = claims.find((c) => !c.parties && layers.claims && geoContains(shape(c), ll))
       if (claim) return claim
     }
     return ll ? (borders.find((b) => geoContains(shape(b), ll)) ?? null) : null

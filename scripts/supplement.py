@@ -15,6 +15,9 @@ SOURCES = [
     'alexander', 'europe_west', 'europe_central', 'europe_east', 'transitions',
     'rome_punic', 'rome_gaul', 'rome_republic', 'rome_empire', 'islam_expansion',
     'greece_epic', 'greece_classical', 'greece_hellenistic', 'greece_modern',
+    'warlords_north', 'warlords_south', 'warlords_west',
+    'births_arts', 'births_leaders', 'births_science',
+    'milestones', 'milestones_prophet', 'milestones_islam', 'milestones_extra', 'milestones_political', 'treaties',
 ]
 
 
@@ -27,6 +30,14 @@ def normalized(value):
 
 
 def convert(event):
+    if 'names' in event:
+        names = event['names']
+        assert len(names) == 11 and all(names)
+        item = convert(dict(start=event['year'], end=event.get('end'), en=names[0], zh=names[1],
+                            kind=event.get('kind', 'milestone'), source=event['source'], lat=event['lat'], lon=event['lon']))
+        if event.get('uncertain'):
+            item['uncertain'] = True
+        return item
     if 'id' in event:
         return event.copy()
     key = str(event['start']) + '/' + event['en'] + '/' + event['zh']
@@ -36,7 +47,7 @@ def convert(event):
     assert source.startswith('https://'), source
     item = dict(id=identifier, year=event['start'], name=event['en'], zh=event['zh'],
                 lat=event['lat'], lon=event['lon'], kind=event['kind'], approx=True,
-                source=source, war='', warZh='', rank={'war': 25, 'campaign': 10, 'siege': 7}.get(event['kind'], 5))
+                source=source, war='', warZh='', rank={'birth': 82, 'milestone': 90, 'war': 25, 'campaign': 10, 'siege': 7}.get(event['kind'], 5))
     if event['end'] and event['end'] != event['start']:
         item['end'] = event['end']
     return item
@@ -90,7 +101,7 @@ def merge(base):
         batch = read(key)
         n = 0
         for raw in batch:
-            e = convert(raw)
+            e = convert(dict(raw, kind='birth') if key.startswith('births_') else raw)
             if e['id'] in index or register(e):
                 continue
             e['collection'] = key

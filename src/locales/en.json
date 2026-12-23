@@ -11,9 +11,9 @@
     "campaign": "Campaign",
     "warNote": "This marker represents one site of a wider conflict. Fighting took place at multiple locations.",
     "claimNote": "The dashed line shows a broad US claim after the 1803 purchase, before the treaties of 1818 and 1819. The limits were contested and Indigenous nations retained sovereignty across much of this territory.",
-    "title": "ChronoAtlas",
+    "title": "Country History",
     "help": "Help & sources",
-    "search": "Search places, battles, years…",
+    "search": "Search places, events, years…",
     "layers": "Layers",
     "language": "English",
     "home": "Reset view",
@@ -22,7 +22,7 @@
     "fullscreen": "Full screen",
     "exit": "Exit full screen",
     "countries": "Polities",
-    "battles": "Conflicts",
+    "battles": "Events",
     "featured": "Key events",
     "allBattles": "View all events",
     "time": "Timeline",
@@ -54,7 +54,7 @@
     "pinch": "Scroll or pinch to zoom",
     "mobile": "Drag to rotate · Pinch to zoom",
     "globe": "Interactive historical globe. Drag or use arrow keys to rotate. Use plus and minus to zoom.",
-    "noBattles": "No battles recorded for this year.",
+    "noBattles": "No events recorded for this year.",
     "noResults": "No matches found.",
     "suggest": "Explore history",
     "more": "Show more",
@@ -104,21 +104,91 @@
       "Republic of Brazil": "Brazil",
       "Argentine Republic": "Argentina",
       "Republic of Indonesia": "Indonesia",
-      "Kingdom of Spain": "Spain"
+      "Kingdom of Spain": "Spain",
+      "29th Army (Song Zheyuan)": "Song Zheyuan",
+      "36th Division (Ma Zhongying)": "Ma Zhongying",
+      "Anhui clique (Duan Qirui)": "Duan Qirui",
+      "Fengtian clique (Zhang Zuolin)": "Zhang Zuolin",
+      "Five Provinces (Sun Chuanfang)": "Sun Chuanfang",
+      "Fujian (Li Houji)": "Li Houji",
+      "Guangdong (Chen Jitang)": "Chen Jitang",
+      "Guangdong (Long Jiguang)": "Long Jiguang",
+      "Guangdong army (Chen Jiongming)": "Chen Jiongming",
+      "Guizhou army (Wang Wenhua)": "Wang Wenhua",
+      "Guizhou army (Yuan Zuming)": "Yuan Zuming",
+      "Guominjun (Feng Yuxiang)": "Feng Yuxiang",
+      "Hexi Corridor (Ma Buqing)": "Ma Buqing",
+      "Hunan (Tan Yankai)": "Tan Yankai",
+      "Hunan (Tang Shengzhi)": "Tang Shengzhi",
+      "Hunan (Zhang Jingyao)": "Zhang Jingyao",
+      "Hunan (Zhao Hengti)": "Zhao Hengti",
+      "Jiaodong (Liu Zhennian)": "Liu Zhennian",
+      "Khotan (Ma Hushan)": "Ma Hushan",
+      "New Guangxi clique (Li Zongren and Bai Chongxi)": "New Guangxi",
+      "Ninghai Army (Ma Qi)": "Ma Qi",
+      "Ningxia (Ma Fuxiang)": "Ma Fuxiang",
+      "Ningxia (Ma Hongbin)": "Ma Hongbin",
+      "Ningxia (Ma Hongkui)": "Ma Hongkui",
+      "Northeastern Army (Zhang Xueliang)": "Zhang Xueliang",
+      "Old Guangxi clique (Lu Rongting)": "Lu Rongting",
+      "Qinghai (Ma Bufang)": "Ma Bufang",
+      "Qinghai (Ma Lin)": "Ma Lin",
+      "Shandong (Han Fuju)": "Han Fuju",
+      "Shandong (Zhang Zongchang)": "Zhang Zongchang",
+      "Shanxi clique (Yan Xishan)": "Yan Xishan",
+      "Sichuan (Deng Xihou)": "Deng Xihou",
+      "Sichuan (Liu Chengxun)": "Liu Chengxun",
+      "Sichuan (Liu Wenhui)": "Liu Wenhui",
+      "Sichuan (Liu Xiang)": "Liu Xiang",
+      "Sichuan (Tian Songyao)": "Tian Songyao",
+      "Sichuan (Xiong Kewu)": "Xiong Kewu",
+      "Sichuan (Yang Sen)": "Yang Sen",
+      "Suiyuan (Fu Zuoyi)": "Fu Zuoyi",
+      "Tongzi clique (Mao Guangxiang)": "Mao Guangxiang",
+      "Tongzi clique (Wang Jialie)": "Wang Jialie",
+      "Tongzi clique (You Guocai)": "You Guocai",
+      "Tongzi clique (Zhou Xicheng)": "Zhou Xicheng",
+      "Xikang (Liu Wenhui)": "Liu Wenhui",
+      "Xingyi clique (Liu Xianshi)": "Liu Xianshi",
+      "Xinjiang (Jin Shuren)": "Jin Shuren",
+      "Xinjiang (Sheng Shicai)": "Sheng Shicai",
+      "Xinjiang (Yang Zengxin)": "Yang Zengxin",
+      "Yunnan clique (Gu Pinzhen)": "Gu Pinzhen",
+      "Yunnan clique (Long Yun)": "Long Yun",
+      "Yunnan clique (Lu Han)": "Lu Han",
+      "Yunnan clique (Tang Jiyao)": "Tang Jiyao",
+      "Zhejiang (Lu Yongxiang)": "Lu Yongxiang",
+      "Zhili clique (Cao Kun and Wu Peifu)": "Zhili"
     },
-    "changes": "Territorial changes"
+    "changes": "Territorial changes",
+    "milestone": "Historical milestone",
+    "uncertain": "Estimated date",
+    "estimateNote": "The date is uncertain. The marker shows the traditional location. The range represents possible dates for one event.",
+    "astronomy": "Astronomical years",
+    "calendarNote": "Historical dating goes directly from 1 BC to AD 1. In astronomical years, 1 BC is 0 and 2 BC is −1.",
+    "warlord": "Warlord sphere of influence",
+    "warlordNote": "Approximate regional military control within China. Garrisons, alliances and civil administration often differed.",
+    "core": "Approximate core area",
+    "culture": "Cultural region",
+    "coreNote": "This reconstruction locates a documented center and its surrounding region. Exact frontiers and dates are uncertain. Communities may persist outside this area or period.",
+    "disputed": "Disputed areas",
+    "parties": "Parties to the dispute",
+    "administrator": "Administration",
+    "disputeNote": "Hatching shows overlapping claims. The base map and party order imply no judgment on sovereignty. Administration may vary within the area.",
+    "birth": "Notable births",
+    "birthTitle": "Birth of {name}"
   },
   "info": {
-    "title": "ChronoAtlas — Interactive World History Map & Battle Timeline",
-    "heading": "Interactive world history map",
+    "title": "Country History Map & Interactive Timeline | ChronoAtlas",
+    "heading": "Country History on an Interactive World Map",
     "faq": "FAQ & sources",
     "explore": "Explore key battles",
     "top": "Back to globe",
-    "desc": "Explore changing borders from 3400 BC to AD 2024 on a 3D globe. Browse {polities} historical polity names and {count} mapped battles, or play the timeline.",
+    "desc": "Explore country history from 3400 BC to 2024 on a 3D globe. Follow changing borders across {polities} polities and regions, with {count} battles and historical events.",
     "items": [
       [
         "How do I navigate the globe and timeline?",
-        "Drag to rotate. Use the mouse wheel or pinch with two fingers on a touchscreen or Mac trackpad to zoom. Select the year to jump directly. The timeline runs from 1 BC to AD 1 without a year zero. At 1×, one year takes 0.4 seconds. All time uses uneven intervals to give recent centuries more space. Shorter ranges use a linear scale."
+        "Drag to rotate. Use the mouse wheel or pinch with two fingers on a touchscreen or Mac trackpad to zoom. Select the year to jump directly. At 1×, one year takes 0.4 seconds. All time uses uneven intervals to give recent centuries more space. Shorter ranges use a linear scale. Historical dating goes directly from 1 BC to AD 1. In astronomical years, 1 BC is 0 and 2 BC is −1."
       ],
       [
         "Where do the historical borders come from?",
@@ -126,7 +196,7 @@
       ],
       [
         "How accurate are the dates and boundaries?",
-        "The timeline moves year by year. The interval for a reconstructed border can span decades and can differ from the lifetime of a state. Polities include colonies, political groups and areas of control. Uncolored areas may lack records. Ancient frontiers, small islands and disputed borders are especially uncertain. The map makes no claims about sovereignty."
+        "The timeline moves year by year. The interval for a reconstructed border can span decades and can differ from the lifetime of a state. Polities include colonies, political groups and areas of control. Uncolored areas may lack records. Ancient frontiers, small islands and disputed borders are especially uncertain. The map makes no claims about sovereignty. Dotted outlines indicate approximate regional control or cultural centers. See the {regional} and compare the historical maps at {atlas}."
       ],
       [
         "How does this map compare to GeaCron?",
@@ -138,7 +208,7 @@
       ],
       [
         "Why are some battles missing from the globe?",
-        "Red swords mark conflicts. A gold book marks a story from epic tradition. Blue flags indicate handovers, treaties or unions. Zoom in for more sites, or browse by year or polity. Where available, the event panel compares mapped territories at the site before and after the event. Boundaries also change through treaties or succession. Proximity alone cannot establish cause."
+        "Red swords mark conflicts. A gold book marks a story from epic tradition. Blue flags indicate handovers, treaties or unions. Zoom in for more sites, or browse by year or polity. Where available, the event panel compares mapped territories at the site before and after the event. Boundaries also change through treaties or succession. Proximity alone cannot establish cause. Teal stars mark milestones in politics, religion, science and culture. The layers menu lets you hide these separately from battles. Violet portraits mark the birthplaces of notable figures. Hatching indicates disputed areas. Select one to see the parties and sources."
       ],
       [
         "Where can I find the source code and license?",
@@ -147,12 +217,17 @@
       [
         "Who created the terrain and star field?",
         "The terrain and ocean relief use recolored public domain rasters from {land}. The sky was rendered from Deep Star Maps 2020 by Ernie Wright, {sky}."
+      ],
+      [
+        "What if I find inaccurate information?",
+        "We welcome corrections. Edit the data or code in {repo} on GitHub and submit a pull request (PR). Include the year, place and a reliable source so others can verify the change."
       ]
     ],
     "study": "research paper",
     "method": "methodology",
     "dependencies": "third-party components",
-    "more": "More battles"
+    "more": "More battles",
+    "regional": "regional sources"
   },
   "summaries": {
     "Q38789": "In summer 1942, German forces advanced on Stalingrad on the Volga. Soviet troops held on in street fighting before encircling the attackers. The last German units in the pocket surrendered in February 1943.",

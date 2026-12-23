@@ -21,6 +21,13 @@ import correct_alexander
 import correct_northeast
 import correct_greece
 import correct_expansion
+import correct_warlords
+import correct_africa
+import correct_north_america
+import correct_mesoamerica
+import correct_south_america
+import correct_arabia
+import correct_south_arabia
 from shapely.affinity import scale
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -73,6 +80,10 @@ def label_point(geom):
 def encode(geom):
     # Preserve the original vertices and holes. Quantize coordinates only. This avoids
     # the gaps that arise when adjacent countries are simplified independently.
+    # The raster follows straight lines in longitude/latitude. Bound the
+    # spherical error when d3 interpolates long segments as great circles.
+    # A single coast-to-coast arc would bow north of the 49th parallel.
+    geom = geom.segmentize(.5)
     polys = []
     for polygon in shapely.get_parts(shapely.orient_polygons(geom, exterior_cw=True)):
         left, bottom, right, top = polygon.bounds
@@ -101,7 +112,15 @@ def collect():
     corrected, extra = correct_america.correct(sorted(corrected, key=by_start))
     reviewed = correct_unification.correct(corrected + extra)
     reviewed = correct_northeast.correct(correct_alexander.correct(reviewed))
-    for p, source in correct_expansion.correct(correct_greece.correct(reviewed)):
+    atlas = correct_expansion.Atlas(correct_expansion.correct(correct_greece.correct(reviewed)))
+    correct_warlords.correct(atlas)
+    correct_africa.correct(atlas)
+    correct_north_america.correct(atlas)
+    correct_mesoamerica.correct(atlas)
+    correct_south_america.correct(atlas)
+    correct_south_arabia.correct(atlas)
+    correct_arabia.correct(atlas)
+    for p, source in atlas.finish():
         assert source.is_valid and not source.is_empty
         # Keep every vertex except where grid rounding causes a self-intersection.
         geom = shapely.set_precision(source, 1 / SCALE, mode="pointwise")
@@ -119,8 +138,10 @@ def collect():
             memberOf=p["MemberOf"].replace("(", "").replace(")", ""),
             area=round(shapely.transform(source, project.transform, interleaved=False).area / 1e6), lon=lon, lat=lat, **{"from": start, "to": end},
         ))
+        if p.get('region'):
+            index[-1].update(region=p['region'], reference=p['reference'])
         coordinates.append(encode(geom))
-        sizes.append(shapely.get_num_coordinates(geom))
+        sizes.append(sum(len(ring) // 2 for poly in coordinates[-1] for ring in poly))
     return index, coordinates, sizes
 
 
@@ -129,8 +150,9 @@ def partition(index, sizes):
     # boundary so any year takes just one network request beyond the index.
     starts = sorted({p["from"] for p in index})
     print("Snapshots",len(starts))
-    assert len(starts) == 612 and len({p["name"] for p in index}) == 1563
-    assert all(p["to"] == 2024 or (1 if p["to"] == -1 else p["to"] + 1) in starts for p in index)
+    assert len(starts) == 695 and len({p["name"] for p in index}) == 1822
+    # An observation window may close without a successor. No new shapes
+    # need loading on those dates. The surviving rows still share a pack.
     packs = []
     current = set()
     for year in starts:

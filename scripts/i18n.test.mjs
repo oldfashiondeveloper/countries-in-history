@@ -66,3 +66,22 @@ for (const code of languages) {
     }
   })
 }
+
+test('Every regional label and dispute party has a translation', () => {
+  const borders = json('public/data/borders/index.json')
+  const claims = json('public/data/claims.json')
+  const labels = json('scripts/claim-labels.json')
+  const context = json('public/data/label-context.json')
+  context.zh = json('public/data/names.json')
+  const regions = new Set(borders.filter((b) => b.region).map((b) => b.name))
+  for (const code of languages) {
+    if (code !== 'en') for (const name of regions) assert.ok(context[code][name], code + ' ' + name)
+    for (const claim of claims.filter((c) => c.parties))
+      for (const name of [claim.name, ...claim.parties]) {
+        assert.ok(labels[code]['_dispute:' + name], code + ' ' + name)
+      }
+    const locale = json('src/locales/' + code + '.json')
+    assert.ok(locale.info.items.at(-1)[1].includes('{repo}'))
+    assert.ok(locale.dict.birthTitle.includes('{name}'))
+  }
+})

@@ -1,0 +1,1163 @@
+[
+  {
+    "year": -65,
+    "lat": 40.96,
+    "lon": 15.813,
+    "source": "https://exhibits.lib.usu.edu/exhibits/show/horace-through-the-ages/who-is-horace-",
+    "names": [
+      "Horace",
+      "贺拉斯",
+      "ホラティウス",
+      "호라티우스",
+      "Horace",
+      "Horaz",
+      "Horacio",
+      "Horácio",
+      "Orazio",
+      "Гораций",
+      "Horatius"
+    ]
+  },
+  {
+    "year": -43,
+    "lat": 42.05,
+    "lon": 13.925,
+    "source": "https://poets.org/poet/ovid",
+    "names": [
+      "Ovid",
+      "奥维德",
+      "オウィディウス",
+      "오비디우스",
+      "Ovide",
+      "Ovid",
+      "Ovidio",
+      "Ovídio",
+      "Ovidio",
+      "Овидий",
+      "Ovidius"
+    ]
+  },
+  {
+    "year": 712,
+    "lat": 34.79,
+    "lon": 113.06,
+    "source": "https://www.zhengzhou.gov.cn/view42203/6632286.jhtml",
+    "names": [
+      "Du Fu",
+      "杜甫",
+      "杜甫",
+      "두보",
+      "Du Fu",
+      "Du Fu",
+      "Du Fu",
+      "Du Fu",
+      "Du Fu",
+      "Ду Фу",
+      "Du Fu"
+    ]
+  },
+  {
+    "year": 772,
+    "lat": 34.395,
+    "lon": 113.741,
+    "source": "https://changge.gov.cn/BigFileUpLoadStorage/temp/2023-06-15/ce88f055-ea8c-4dcb-944c-40efca451b9a/%E9%95%BF%E8%91%9B%E5%8F%B2%E5%BF%97%E8%B5%84%E6%96%99%E5%8F%8A%E7%A0%94%E7%A9%B6_274-312%E9%A1%B5.pdf#page=10",
+    "names": [
+      "Bai Juyi",
+      "白居易",
+      "白居易",
+      "백거이",
+      "Bai Juyi",
+      "Bai Juyi",
+      "Bai Juyi",
+      "Bai Juyi",
+      "Bai Juyi",
+      "Бо Цзюйи",
+      "Bai Juyi"
+    ]
+  },
+  {
+    "year": 940,
+    "lat": 36.475,
+    "lon": 59.672,
+    "source": "https://www.iranicaonline.org/articles/ferdowsi-i/",
+    "names": [
+      "Ferdowsi",
+      "菲尔多西",
+      "フェルドウスィー",
+      "페르도우시",
+      "Ferdowsi",
+      "Firdausi",
+      "Ferdousí",
+      "Ferdusi",
+      "Ferdowsi",
+      "Фирдоуси",
+      "Ferdowsi"
+    ],
+    "uncertain": true
+  },
+  {
+    "year": 1037,
+    "lat": 30.045,
+    "lon": 103.829,
+    "source": "https://xian.qinfeng.gov.cn/info/1048/16103.htm",
+    "names": [
+      "Su Shi",
+      "苏轼",
+      "蘇軾",
+      "소식",
+      "Su Shi",
+      "Su Shi",
+      "Su Shi",
+      "Su Shi",
+      "Su Shi",
+      "Су Ши",
+      "Su Shi"
+    ]
+  },
+  {
+    "year": 1265,
+    "lat": 43.771,
+    "lon": 11.257,
+    "source": "https://poets.org/poet/dante-alighieri",
+    "names": [
+      "Dante Alighieri",
+      "但丁·阿利吉耶里",
+      "ダンテ・アリギエーリ",
+      "단테 알리기에리",
+      "Dante Alighieri",
+      "Dante Alighieri",
+      "Dante Alighieri",
+      "Dante Alighieri",
+      "Dante Alighieri",
+      "Данте Алигьери",
+      "Dante Alighieri"
+    ]
+  },
+  {
+    "year": 1317,
+    "lat": 29.61,
+    "lon": 52.538,
+    "source": "https://www.iranicaonline.org/articles/hafez-ii/",
+    "names": [
+      "Hafez",
+      "哈菲兹",
+      "ハーフェズ",
+      "하페즈",
+      "Hafez",
+      "Hafis",
+      "Hafez",
+      "Hafez",
+      "Hafez",
+      "Хафиз Ширази",
+      "Hafez"
+    ],
+    "uncertain": true
+  },
+  {
+    "year": 1332,
+    "lat": 36.797,
+    "lon": 10.171,
+    "source": "https://plato.stanford.edu/entries/medieval-political/",
+    "names": [
+      "Ibn Khaldun",
+      "伊本·赫勒敦",
+      "イブン・ハルドゥーン",
+      "이븐 할둔",
+      "Ibn Khaldoun",
+      "Ibn Chaldūn",
+      "Ibn Jaldún",
+      "Ibn Khaldun",
+      "Ibn Khaldun",
+      "Ибн Хальдун",
+      "Ibnu Khaldun"
+    ]
+  },
+  {
+    "year": 1452,
+    "lat": 43.787,
+    "lon": 10.926,
+    "source": "https://museoleonardiano.it/en/leonardo-in-vinci/biografia/",
+    "names": [
+      "Leonardo da Vinci",
+      "列奥纳多·达·芬奇",
+      "レオナルド・ダ・ヴィンチ",
+      "레오나르도 다빈치",
+      "Léonard de Vinci",
+      "Leonardo da Vinci",
+      "Leonardo da Vinci",
+      "Leonardo da Vinci",
+      "Leonardo da Vinci",
+      "Леонардо да Винчи",
+      "Leonardo da Vinci"
+    ]
+  },
+  {
+    "year": 1475,
+    "lat": 43.64,
+    "lon": 11.985,
+    "source": "https://capodimonte.cultura.gov.it/oggi-compleanno-michelangelo/",
+    "names": [
+      "Michelangelo",
+      "米开朗琪罗",
+      "ミケランジェロ",
+      "미켈란젤로",
+      "Michel-Ange",
+      "Michelangelo",
+      "Miguel Ángel",
+      "Michelangelo",
+      "Michelangelo",
+      "Микеланджело",
+      "Michelangelo"
+    ]
+  },
+  {
+    "year": 1547,
+    "lat": 40.482,
+    "lon": -3.366,
+    "source": "https://museocasanataldecervantes.org/conoce-a-cervantes/",
+    "names": [
+      "Miguel de Cervantes",
+      "米格尔·德·塞万提斯",
+      "ミゲル・デ・セルバンテス",
+      "미겔 데 세르반테스",
+      "Miguel de Cervantes",
+      "Miguel de Cervantes",
+      "Miguel de Cervantes",
+      "Miguel de Cervantes",
+      "Miguel de Cervantes",
+      "Мигель де Сервантес",
+      "Miguel de Cervantes"
+    ]
+  },
+  {
+    "year": 1564,
+    "lat": 52.193,
+    "lon": -1.708,
+    "source": "https://www.shakespeare.org.uk/explore-shakespeare/shakespedia/william-shakespeare/when-was-shakespeare-born/",
+    "names": [
+      "William Shakespeare",
+      "威廉·莎士比亚",
+      "ウィリアム・シェイクスピア",
+      "윌리엄 셰익스피어",
+      "William Shakespeare",
+      "William Shakespeare",
+      "William Shakespeare",
+      "William Shakespeare",
+      "William Shakespeare",
+      "Уильям Шекспир",
+      "William Shakespeare"
+    ]
+  },
+  {
+    "year": 1593,
+    "lat": 41.9,
+    "lon": 12.49,
+    "source": "https://www.nationalgallery.org.uk/about-us/press-and-media/press-releases-archive/the-national-gallery-acquires-artemisia-gentileschi-self-portrait",
+    "names": [
+      "Artemisia Gentileschi",
+      "阿尔泰米西娅·真蒂莱斯基",
+      "アルテミジア・ジェンティレスキ",
+      "아르테미시아 젠틸레스키",
+      "Artemisia Gentileschi",
+      "Artemisia Gentileschi",
+      "Artemisia Gentileschi",
+      "Artemisia Gentileschi",
+      "Artemisia Gentileschi",
+      "Артемизия Джентилески",
+      "Artemisia Gentileschi"
+    ]
+  },
+  {
+    "year": 1606,
+    "lat": 52.16,
+    "lon": 4.49,
+    "source": "https://www.rijksmuseum.nl/nl/story/10-things-about-life-rembrandt",
+    "names": [
+      "Rembrandt",
+      "伦勃朗",
+      "レンブラント",
+      "렘브란트",
+      "Rembrandt",
+      "Rembrandt",
+      "Rembrandt",
+      "Rembrandt",
+      "Rembrandt",
+      "Рембрандт",
+      "Rembrandt"
+    ]
+  },
+  {
+    "year": 1644,
+    "lat": 34.768,
+    "lon": 136.132,
+    "source": "https://www.mlit.go.jp/tagengo-db/en/R1-01572.html",
+    "names": [
+      "Matsuo Bashō",
+      "松尾芭蕉",
+      "松尾芭蕉",
+      "마쓰오 바쇼",
+      "Matsuo Bashō",
+      "Matsuo Bashō",
+      "Matsuo Bashō",
+      "Matsuo Bashō",
+      "Matsuo Bashō",
+      "Мацуо Басё",
+      "Matsuo Bashō"
+    ]
+  },
+  {
+    "year": 1685,
+    "lat": 50.97,
+    "lon": 10.322,
+    "source": "https://www.bachhaus.de/en/",
+    "names": [
+      "Johann Sebastian Bach",
+      "约翰·塞巴斯蒂安·巴赫",
+      "ヨハン・ゼバスティアン・バッハ",
+      "요한 제바스티안 바흐",
+      "Jean-Sébastien Bach",
+      "Johann Sebastian Bach",
+      "Johann Sebastian Bach",
+      "Johann Sebastian Bach",
+      "Johann Sebastian Bach",
+      "Иоганн Себастьян Бах",
+      "Johann Sebastian Bach"
+    ]
+  },
+  {
+    "year": 1756,
+    "lat": 47.8,
+    "lon": 13.043,
+    "source": "https://mozarteum.at/mozart-museen/mozarts-geburtshaus",
+    "names": [
+      "Wolfgang Amadeus Mozart",
+      "沃尔夫冈·阿马德乌斯·莫扎特",
+      "ヴォルフガング・アマデウス・モーツァルト",
+      "볼프강 아마데우스 모차르트",
+      "Wolfgang Amadeus Mozart",
+      "Wolfgang Amadeus Mozart",
+      "Wolfgang Amadeus Mozart",
+      "Wolfgang Amadeus Mozart",
+      "Wolfgang Amadeus Mozart",
+      "Вольфганг Амадей Моцарт",
+      "Wolfgang Amadeus Mozart"
+    ]
+  },
+  {
+    "year": 1760,
+    "lat": 35.697,
+    "lon": 139.8,
+    "source": "https://hokusai-museum.jp/modules/Page/pages/view/37?lang=ja",
+    "names": [
+      "Katsushika Hokusai",
+      "葛饰北斋",
+      "葛飾北斎",
+      "가쓰시카 호쿠사이",
+      "Katsushika Hokusai",
+      "Katsushika Hokusai",
+      "Katsushika Hokusai",
+      "Katsushika Hokusai",
+      "Katsushika Hokusai",
+      "Кацусика Хокусай",
+      "Katsushika Hokusai"
+    ]
+  },
+  {
+    "year": 1770,
+    "lat": 50.737,
+    "lon": 7.101,
+    "names": [
+      "Ludwig van Beethoven",
+      "路德维希·范·贝多芬",
+      "ルートヴィヒ・ヴァン・ベートーヴェン",
+      "루트비히 판 베토벤",
+      "Ludwig van Beethoven",
+      "Ludwig van Beethoven",
+      "Ludwig van Beethoven",
+      "Ludwig van Beethoven",
+      "Ludwig van Beethoven",
+      "Людвиг ван Бетховен",
+      "Ludwig van Beethoven"
+    ],
+    "source": "https://internet.beethoven.de/en/exhibition/beethoven-on-postage-stamps/"
+  },
+  {
+    "year": 1775,
+    "lat": 51.228,
+    "lon": -1.219,
+    "source": "https://www.basingstoke.gov.uk/local-history",
+    "names": [
+      "Jane Austen",
+      "简·奥斯汀",
+      "ジェイン・オースティン",
+      "제인 오스틴",
+      "Jane Austen",
+      "Jane Austen",
+      "Jane Austen",
+      "Jane Austen",
+      "Jane Austen",
+      "Джейн Остин",
+      "Jane Austen"
+    ]
+  },
+  {
+    "year": 1810,
+    "lat": 52.258,
+    "lon": 20.311,
+    "source": "https://www.chopin.pl/np/biografia_chopina.pl.html",
+    "names": [
+      "Frédéric Chopin",
+      "弗雷德里克·肖邦",
+      "フレデリック・ショパン",
+      "프레데리크 쇼팽",
+      "Frédéric Chopin",
+      "Frédéric Chopin",
+      "Frédéric Chopin",
+      "Frédéric Chopin",
+      "Frédéric Chopin",
+      "Фредерик Шопен",
+      "Frédéric Chopin"
+    ]
+  },
+  {
+    "year": 1819,
+    "lat": 51.34,
+    "lon": 12.375,
+    "source": "https://guides.loc.gov/clara-schumann",
+    "names": [
+      "Clara Schumann",
+      "克拉拉·舒曼",
+      "クララ・シューマン",
+      "클라라 슈만",
+      "Clara Schumann",
+      "Clara Schumann",
+      "Clara Schumann",
+      "Clara Schumann",
+      "Clara Schumann",
+      "Клара Шуман",
+      "Clara Schumann"
+    ]
+  },
+  {
+    "year": 1828,
+    "lat": 54.077,
+    "lon": 37.526,
+    "source": "https://tolstoy.ru/life/biography/text.php?ID=104",
+    "names": [
+      "Leo Tolstoy",
+      "列夫·托尔斯泰",
+      "レフ・トルストイ",
+      "레프 톨스토이",
+      "Léon Tolstoï",
+      "Lew Tolstoi",
+      "León Tolstói",
+      "Liev Tolstói",
+      "Lev Tolstoj",
+      "Лев Толстой",
+      "Leo Tolstoy"
+    ]
+  },
+  {
+    "year": 1830,
+    "lat": 42.376,
+    "lon": -72.514,
+    "source": "https://poets.org/poet/emily-dickinson",
+    "names": [
+      "Emily Dickinson",
+      "艾米莉·狄金森",
+      "エミリー・ディキンソン",
+      "에밀리 디킨슨",
+      "Emily Dickinson",
+      "Emily Dickinson",
+      "Emily Dickinson",
+      "Emily Dickinson",
+      "Emily Dickinson",
+      "Эмили Дикинсон",
+      "Emily Dickinson"
+    ]
+  },
+  {
+    "year": 1840,
+    "lat": 57.052,
+    "lon": 53.991,
+    "source": "https://en.tchaikovsky-research.net/pages/Votkinsk",
+    "names": [
+      "Pyotr Ilyich Tchaikovsky",
+      "彼得·伊里奇·柴可夫斯基",
+      "ピョートル・チャイコフスキー",
+      "표트르 일리치 차이콥스키",
+      "Piotr Ilitch Tchaïkovski",
+      "Pjotr Iljitsch Tschaikowski",
+      "Piotr Ilich Chaikovski",
+      "Piotr Ilitch Tchaikovski",
+      "Pëtr Il’ič Čajkovskij",
+      "Пётр Ильич Чайковский",
+      "Pyotr Ilyich Tchaikovsky"
+    ]
+  },
+  {
+    "year": 1844,
+    "lat": 40.452,
+    "lon": -80.006,
+    "source": "https://www.nga.gov/sites/default/files/migrate_images/content/dam/ngaweb/research/publications/pdfs/mary-cassatt-1844-1926.pdf#page=130",
+    "names": [
+      "Mary Cassatt",
+      "玛丽·卡萨特",
+      "メアリー・カサット",
+      "메리 커샛",
+      "Mary Cassatt",
+      "Mary Cassatt",
+      "Mary Cassatt",
+      "Mary Cassatt",
+      "Mary Cassatt",
+      "Мэри Кассат",
+      "Mary Cassatt"
+    ]
+  },
+  {
+    "year": 1853,
+    "lat": 51.472,
+    "lon": 4.665,
+    "source": "https://www.vangoghhuis.com/wp-content/uploads/2014/07/Gogh-in-Zundert_wandelroute_press.pdf#page=2",
+    "names": [
+      "Vincent van Gogh",
+      "文森特·梵高",
+      "フィンセント・ファン・ゴッホ",
+      "빈센트 반 고흐",
+      "Vincent van Gogh",
+      "Vincent van Gogh",
+      "Vincent van Gogh",
+      "Vincent van Gogh",
+      "Vincent van Gogh",
+      "Винсент Ван Гог",
+      "Vincent van Gogh"
+    ]
+  },
+  {
+    "year": 1861,
+    "lat": 22.585,
+    "lon": 88.36,
+    "source": "https://www.nobelprize.org/laureate/583",
+    "names": [
+      "Rabindranath Tagore",
+      "拉宾德拉纳特·泰戈尔",
+      "ラビンドラナート・タゴール",
+      "라빈드라나트 타고르",
+      "Rabindranath Tagore",
+      "Rabindranath Tagore",
+      "Rabindranath Tagore",
+      "Rabindranath Tagore",
+      "Rabindranath Tagore",
+      "Рабиндранат Тагор",
+      "Rabindranath Tagore"
+    ]
+  },
+  {
+    "year": 1864,
+    "lat": 27.477,
+    "lon": 112.889,
+    "source": "https://sdaj.hunan.gov.cn/sdaj/wszt/xxsl/xxrw/200609/t20060928_1977838.html",
+    "names": [
+      "Qi Baishi",
+      "齐白石",
+      "斉白石",
+      "치바이스",
+      "Qi Baishi",
+      "Qi Baishi",
+      "Qi Baishi",
+      "Qi Baishi",
+      "Qi Baishi",
+      "Ци Байши",
+      "Qi Baishi"
+    ]
+  },
+  {
+    "year": 1881,
+    "lat": 29.994,
+    "lon": 120.585,
+    "source": "https://www.gdszx.gov.cn/zxkw/tzgj/2022/11/content/post_31682.html",
+    "names": [
+      "Lu Xun",
+      "鲁迅",
+      "魯迅",
+      "루쉰",
+      "Lu Xun",
+      "Lu Xun",
+      "Lu Xun",
+      "Lu Xun",
+      "Lu Xun",
+      "Лу Синь",
+      "Lu Xun"
+    ]
+  },
+  {
+    "year": 1881,
+    "lat": 36.724,
+    "lon": -4.418,
+    "source": "https://www.museopicassomalaga.org/prensa/picasso-s-birthplace-opens-museum",
+    "names": [
+      "Pablo Picasso",
+      "巴勃罗·毕加索",
+      "パブロ・ピカソ",
+      "파블로 피카소",
+      "Pablo Picasso",
+      "Pablo Picasso",
+      "Pablo Picasso",
+      "Pablo Picasso",
+      "Pablo Picasso",
+      "Пабло Пикассо",
+      "Pablo Picasso"
+    ]
+  },
+  {
+    "year": 1883,
+    "lat": 34.251,
+    "lon": 36.01,
+    "source": "https://poets.org/poet/kahlil-gibran",
+    "names": [
+      "Kahlil Gibran",
+      "纪伯伦",
+      "ハリール・ジブラーン",
+      "칼릴 지브란",
+      "Khalil Gibran",
+      "Khalil Gibran",
+      "Khalil Gibran",
+      "Khalil Gibran",
+      "Kahlil Gibran",
+      "Халиль Джебран",
+      "Kahlil Gibran"
+    ]
+  },
+  {
+    "year": 1886,
+    "lat": -23.044,
+    "lon": -47.542,
+    "source": "https://rafard.sp.gov.br/a-cidade/espacos-publicos-e-pontos-turisticos/fazenda-sao-bernardo/",
+    "names": [
+      "Tarsila do Amaral",
+      "塔尔西拉·多·阿马拉尔",
+      "タルシラ・ド・アマラル",
+      "타르실라 두 아마랄",
+      "Tarsila do Amaral",
+      "Tarsila do Amaral",
+      "Tarsila do Amaral",
+      "Tarsila do Amaral",
+      "Tarsila do Amaral",
+      "Тарсила ду Амарал",
+      "Tarsila do Amaral"
+    ]
+  },
+  {
+    "year": 1889,
+    "lat": -30.033,
+    "lon": -70.712,
+    "source": "https://www.nobelprize.org/laureate/615",
+    "names": [
+      "Gabriela Mistral",
+      "加夫列拉·米斯特拉尔",
+      "ガブリエラ・ミストラル",
+      "가브리엘라 미스트랄",
+      "Gabriela Mistral",
+      "Gabriela Mistral",
+      "Gabriela Mistral",
+      "Gabriela Mistral",
+      "Gabriela Mistral",
+      "Габриела Мистраль",
+      "Gabriela Mistral"
+    ]
+  },
+  {
+    "year": 1899,
+    "lat": 34.694,
+    "lon": 135.5,
+    "source": "https://www.nobelprize.org/laureate/642",
+    "names": [
+      "Yasunari Kawabata",
+      "川端康成",
+      "川端康成",
+      "가와바타 야스나리",
+      "Yasunari Kawabata",
+      "Yasunari Kawabata",
+      "Yasunari Kawabata",
+      "Yasunari Kawabata",
+      "Yasunari Kawabata",
+      "Ясунари Кавабата",
+      "Yasunari Kawabata"
+    ]
+  },
+  {
+    "year": 1899,
+    "lat": -34.603,
+    "lon": -58.375,
+    "source": "https://poets.org/poet/jorge-luis-borges",
+    "names": [
+      "Jorge Luis Borges",
+      "豪尔赫·路易斯·博尔赫斯",
+      "ホルヘ・ルイス・ボルヘス",
+      "호르헤 루이스 보르헤스",
+      "Jorge Luis Borges",
+      "Jorge Luis Borges",
+      "Jorge Luis Borges",
+      "Jorge Luis Borges",
+      "Jorge Luis Borges",
+      "Хорхе Луис Борхес",
+      "Jorge Luis Borges"
+    ]
+  },
+  {
+    "year": 1900,
+    "lat": 31.2,
+    "lon": 29.9,
+    "source": "https://archeyes.com/architects/hassan-fathy-biography-bibliography/",
+    "names": [
+      "Hassan Fathy",
+      "哈桑·法西",
+      "ハッサン・ファトヒー",
+      "하산 파티",
+      "Hassan Fathy",
+      "Hassan Fathy",
+      "Hassan Fathy",
+      "Hassan Fathy",
+      "Hassan Fathy",
+      "Хасан Фатхи",
+      "Hassan Fathy"
+    ]
+  },
+  {
+    "year": 1901,
+    "lat": 29.955,
+    "lon": -90.082,
+    "source": "https://www.louisarmstronghouse.org/biography/",
+    "names": [
+      "Louis Armstrong",
+      "路易斯·阿姆斯特朗",
+      "ルイ・アームストロング",
+      "루이 암스트롱",
+      "Louis Armstrong",
+      "Louis Armstrong",
+      "Louis Armstrong",
+      "Louis Armstrong",
+      "Louis Armstrong",
+      "Луи Армстронг",
+      "Louis Armstrong"
+    ]
+  },
+  {
+    "year": 1902,
+    "lat": 20.677,
+    "lon": -103.35,
+    "source": "https://www.pritzkerprize.com/biography-luis-barragan",
+    "names": [
+      "Luis Barragán",
+      "路易斯·巴拉甘",
+      "ルイス・バラガン",
+      "루이스 바라간",
+      "Luis Barragán",
+      "Luis Barragán",
+      "Luis Barragán",
+      "Luis Barragán",
+      "Luis Barragán",
+      "Луис Барраган",
+      "Luis Barragán"
+    ]
+  },
+  {
+    "year": 1904,
+    "lat": -36.142,
+    "lon": -71.827,
+    "source": "https://www.nobelprize.org/laureate/645",
+    "names": [
+      "Pablo Neruda",
+      "巴勃罗·聂鲁达",
+      "パブロ・ネルーダ",
+      "파블로 네루다",
+      "Pablo Neruda",
+      "Pablo Neruda",
+      "Pablo Neruda",
+      "Pablo Neruda",
+      "Pablo Neruda",
+      "Пабло Неруда",
+      "Pablo Neruda"
+    ]
+  },
+  {
+    "year": 1907,
+    "lat": 19.355,
+    "lon": -99.163,
+    "source": "https://www.museofridakahlo.org.mx/wp/wp-content/uploads/2022/08/Biografias-Frida-Kahlo.pdf#page=4",
+    "names": [
+      "Frida Kahlo",
+      "弗里达·卡罗",
+      "フリーダ・カーロ",
+      "프리다 칼로",
+      "Frida Kahlo",
+      "Frida Kahlo",
+      "Frida Kahlo",
+      "Frida Kahlo",
+      "Frida Kahlo",
+      "Фрида Кало",
+      "Frida Kahlo"
+    ]
+  },
+  {
+    "year": 1907,
+    "lat": -22.93,
+    "lon": -43.186,
+    "source": "https://www.pritzkerprize.com/biography-oscar-niemeyer",
+    "names": [
+      "Oscar Niemeyer",
+      "奥斯卡·尼迈耶",
+      "オスカー・ニーマイヤー",
+      "오스카르 니에메예르",
+      "Oscar Niemeyer",
+      "Oscar Niemeyer",
+      "Oscar Niemeyer",
+      "Oscar Niemeyer",
+      "Oscar Niemeyer",
+      "Оскар Нимейер",
+      "Oscar Niemeyer"
+    ]
+  },
+  {
+    "year": 1911,
+    "lat": 30.047,
+    "lon": 31.259,
+    "source": "https://www.nobelprize.org/laureate/665",
+    "names": [
+      "Naguib Mahfouz",
+      "纳吉布·马哈福兹",
+      "ナギーブ・マフフーズ",
+      "나기브 마흐푸즈",
+      "Naguib Mahfouz",
+      "Nagib Mahfuz",
+      "Naguib Mahfuz",
+      "Naguib Mahfuz",
+      "Nagib Mahfuz",
+      "Нагиб Махфуз",
+      "Naguib Mahfouz"
+    ]
+  },
+  {
+    "year": 1913,
+    "lat": 34.694,
+    "lon": 135.5,
+    "source": "https://www.pritzkerprize.com/biography-kenzo-tange",
+    "names": [
+      "Kenzō Tange",
+      "丹下健三",
+      "丹下健三",
+      "단게 겐조",
+      "Kenzō Tange",
+      "Kenzō Tange",
+      "Kenzō Tange",
+      "Kenzō Tange",
+      "Kenzō Tange",
+      "Кэндзо Тангэ",
+      "Kenzō Tange"
+    ]
+  },
+  {
+    "year": 1913,
+    "lat": 47.499,
+    "lon": 19.045,
+    "source": "https://ngmaindia.gov.in/ngma_mumbai_vg-amritasher-gil.asp",
+    "names": [
+      "Amrita Sher-Gil",
+      "阿姆丽塔·谢尔-吉尔",
+      "アムリタ・シェール＝ギル",
+      "암리타 셰르길",
+      "Amrita Sher-Gil",
+      "Amrita Sher-Gil",
+      "Amrita Sher-Gil",
+      "Amrita Sher-Gil",
+      "Amrita Sher-Gil",
+      "Амрита Шер-Гил",
+      "Amrita Sher-Gil"
+    ]
+  },
+  {
+    "year": 1917,
+    "lat": 23.125,
+    "lon": 113.265,
+    "source": "https://www.pritzkerprize.com/biography-im-pei",
+    "names": [
+      "I. M. Pei",
+      "贝聿铭",
+      "イオ・ミン・ペイ",
+      "이오 밍 페이",
+      "Ieoh Ming Pei",
+      "I. M. Pei",
+      "I. M. Pei",
+      "I. M. Pei",
+      "I. M. Pei",
+      "Бэй Юймин",
+      "I. M. Pei"
+    ]
+  },
+  {
+    "year": 1920,
+    "lat": 25.31,
+    "lon": 83.01,
+    "source": "https://www.sangeetnatak.gov.in/public/uploads/awardees/docs/1740735753_Ravi%20Shankar.pdf#page=1",
+    "names": [
+      "Ravi Shankar",
+      "拉维·香卡",
+      "ラヴィ・シャンカル",
+      "라비 샹카르",
+      "Ravi Shankar",
+      "Ravi Shankar",
+      "Ravi Shankar",
+      "Ravi Shankar",
+      "Ravi Shankar",
+      "Рави Шанкар",
+      "Ravi Shankar"
+    ]
+  },
+  {
+    "year": 1921,
+    "lat": 22.567,
+    "lon": 88.355,
+    "source": "https://satyajitray.org/growing-up/",
+    "names": [
+      "Satyajit Ray",
+      "萨蒂亚吉特·雷伊",
+      "サタジット・レイ",
+      "사티아지트 레이",
+      "Satyajit Ray",
+      "Satyajit Ray",
+      "Satyajit Ray",
+      "Satyajit Ray",
+      "Satyajit Ray",
+      "Сатьяджит Рай",
+      "Satyajit Ray"
+    ]
+  },
+  {
+    "year": 1923,
+    "lat": -26.25,
+    "lon": 28.44,
+    "source": "https://www.nobelprize.org/laureate/668",
+    "names": [
+      "Nadine Gordimer",
+      "纳丁·戈迪默",
+      "ナディン・ゴーディマー",
+      "나딘 고디머",
+      "Nadine Gordimer",
+      "Nadine Gordimer",
+      "Nadine Gordimer",
+      "Nadine Gordimer",
+      "Nadine Gordimer",
+      "Надин Гордимер",
+      "Nadine Gordimer"
+    ]
+  },
+  {
+    "year": 1925,
+    "lat": 23.12,
+    "lon": -82.385,
+    "source": "https://www.grammy.com/artists/celia-cruz/1461/",
+    "names": [
+      "Celia Cruz",
+      "西莉亚·克鲁斯",
+      "セリア・クルス",
+      "셀리아 크루스",
+      "Celia Cruz",
+      "Celia Cruz",
+      "Celia Cruz",
+      "Celia Cruz",
+      "Celia Cruz",
+      "Селия Крус",
+      "Celia Cruz"
+    ]
+  },
+  {
+    "year": 1927,
+    "lat": 18.52,
+    "lon": 73.856,
+    "source": "https://www.pritzkerprize.com/biography-balkrishna-doshi",
+    "names": [
+      "Balkrishna Doshi",
+      "巴克里希纳·多西",
+      "バルクリシュナ・ドーシ",
+      "발크리슈나 도시",
+      "Balkrishna Doshi",
+      "Balkrishna Doshi",
+      "Balkrishna Doshi",
+      "Balkrishna Doshi",
+      "Balkrishna Doshi",
+      "Балкришна Доши",
+      "Balkrishna Doshi"
+    ]
+  },
+  {
+    "year": 1927,
+    "lat": 10.591,
+    "lon": -74.185,
+    "source": "https://www.nobelprize.org/laureate/659",
+    "names": [
+      "Gabriel García Márquez",
+      "加夫列尔·加西亚·马尔克斯",
+      "ガブリエル・ガルシア＝マルケス",
+      "가브리엘 가르시아 마르케스",
+      "Gabriel García Márquez",
+      "Gabriel García Márquez",
+      "Gabriel García Márquez",
+      "Gabriel García Márquez",
+      "Gabriel García Márquez",
+      "Габриэль Гарсиа Маркес",
+      "Gabriel García Márquez"
+    ]
+  },
+  {
+    "year": 1930,
+    "lat": 6.158,
+    "lon": 6.868,
+    "source": "https://archive2.news.brown.edu/2007-2015/articles/2009/09/achebe.html",
+    "names": [
+      "Chinua Achebe",
+      "奇努阿·阿契贝",
+      "チヌア・アチェベ",
+      "치누아 아체베",
+      "Chinua Achebe",
+      "Chinua Achebe",
+      "Chinua Achebe",
+      "Chinua Achebe",
+      "Chinua Achebe",
+      "Чинуа Ачебе",
+      "Chinua Achebe"
+    ]
+  },
+  {
+    "year": 1930,
+    "lat": 14.011,
+    "lon": -60.99,
+    "source": "https://www.nobelprize.org/laureate/669",
+    "names": [
+      "Derek Walcott",
+      "德里克·沃尔科特",
+      "デレック・ウォルコット",
+      "데릭 월컷",
+      "Derek Walcott",
+      "Derek Walcott",
+      "Derek Walcott",
+      "Derek Walcott",
+      "Derek Walcott",
+      "Дерек Уолкотт",
+      "Derek Walcott"
+    ]
+  },
+  {
+    "year": 1931,
+    "lat": 41.452,
+    "lon": -82.182,
+    "source": "https://www.nobelprize.org/laureate/670",
+    "names": [
+      "Toni Morrison",
+      "托妮·莫里森",
+      "トニ・モリスン",
+      "토니 모리슨",
+      "Toni Morrison",
+      "Toni Morrison",
+      "Toni Morrison",
+      "Toni Morrison",
+      "Toni Morrison",
+      "Тони Моррисон",
+      "Toni Morrison"
+    ]
+  },
+  {
+    "year": 1932,
+    "lat": -26.219,
+    "lon": 28.065,
+    "source": "https://sahistory.org.za/people/miriam-makeba",
+    "names": [
+      "Miriam Makeba",
+      "米丽娅姆·马凯巴",
+      "ミリアム・マケバ",
+      "미리엄 마케바",
+      "Miriam Makeba",
+      "Miriam Makeba",
+      "Miriam Makeba",
+      "Miriam Makeba",
+      "Miriam Makeba",
+      "Мириам Макеба",
+      "Miriam Makeba"
+    ]
+  },
+  {
+    "year": 1932,
+    "lat": 37.566,
+    "lon": 126.978,
+    "source": "https://americanart.si.edu/research/paik/biography",
+    "names": [
+      "Nam June Paik",
+      "白南准",
+      "ナム・ジュン・パイク",
+      "백남준",
+      "Nam June Paik",
+      "Nam June Paik",
+      "Nam June Paik",
+      "Nam June Paik",
+      "Nam June Paik",
+      "Нам Джун Пайк",
+      "Nam June Paik"
+    ]
+  },
+  {
+    "year": 1938,
+    "lat": 7.155,
+    "lon": 3.35,
+    "source": "https://felakuti.com/about",
+    "names": [
+      "Fela Kuti",
+      "费拉·库蒂",
+      "フェラ・クティ",
+      "펠라 쿠티",
+      "Fela Kuti",
+      "Fela Kuti",
+      "Fela Kuti",
+      "Fela Kuti",
+      "Fela Kuti",
+      "Фела Кути",
+      "Fela Kuti"
+    ]
+  },
+  {
+    "year": 1941,
+    "lat": 32.905,
+    "lon": 35.18,
+    "source": "https://poets.org/poet/mahmoud-darwish",
+    "names": [
+      "Mahmoud Darwish",
+      "马哈茂德·达尔维什",
+      "マフムード・ダルウィーシュ",
+      "마흐무드 다르위시",
+      "Mahmoud Darwich",
+      "Mahmud Darwisch",
+      "Mahmud Darwish",
+      "Mahmoud Darwish",
+      "Mahmoud Darwish",
+      "Махмуд Дарвиш",
+      "Mahmoud Darwish"
+    ]
+  },
+  {
+    "year": 1950,
+    "lat": 33.32,
+    "lon": 44.4,
+    "source": "https://www.pritzkerprize.com/biography-zaha-hadid",
+    "names": [
+      "Zaha Hadid",
+      "扎哈·哈迪德",
+      "ザハ・ハディッド",
+      "자하 하디드",
+      "Zaha Hadid",
+      "Zaha Hadid",
+      "Zaha Hadid",
+      "Zaha Hadid",
+      "Zaha Hadid",
+      "Заха Хадид",
+      "Zaha Hadid"
+    ]
+  }
+]

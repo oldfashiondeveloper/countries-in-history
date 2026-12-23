@@ -698,6 +698,11 @@ h3 {
 .war {
   color: var(--muted);
 }
+#panel dt {
+  flex: 0 0 auto;
+  max-width: 40%;
+  overflow-wrap: anywhere;
+}
 #panel dd {
   text-align: right;
 }
@@ -1710,4 +1715,61 @@ input {
 }
 .related time {
   color: var(--muted);
+}
+.pin.milestone,
+[data-layer='milestones'] svg {
+  color: #88f3dd;
+  border-color: #72d8b982;
+  background: #09655875;
+}
+[data-layer='battles'] svg {
+  color: #fd9380;
+}
+.calendar-mode {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--gold);
+  cursor: pointer;
+}
+#astro {
+  accent-color: var(--gold);
+  width: 18px;
+  height: 18px;
+}
+#typed {
+  flex: 1;
+  min-width: 0;
+}
+.pin.birth,
+[data-layer='births'] svg {
+  color: #e7d3ff;
+  border-color: #c3a0ff82;
+  background: #7347a575;
+}
+#menu[data-kind='layers'] {
+  width: min(280px, 92vw);
+  max-height: calc(100dvh - 95px);
+  overflow-y: auto;
+}
+#menu [data-layer] {
+  gap: 8px;
+  justify-content: flex-start;
+  text-align: left;
+}
+#menu [data-layer] b {
+  margin-left: auto;
+  flex-shrink: 0;
+}
+.hatch {
+  display: inline-block;
+  width: 15px;
+  height: 15px;
+  background: repeating-linear-gradient(
+    135deg,
+    #ffebb9 0 2px,
+    transparent 2px 5px,
+    #ad9df3 5px 7px,
+    transparent 7px 10px
+  );
 }

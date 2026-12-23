@@ -20,10 +20,14 @@ class Atlas:
                 return s.set_precision(g, 1e-5)
         return s.Polygon()
 
-    def add(self, name, start, end, geom, wiki='', qid=''):
+    def add(self, name, start, end, geom, wiki='', qid='', *, region=None, notes=None):
         assert not geom.is_empty and start <= end
         profile = dict(Name=name, FromYear=start, ToYear=end, Wikipedia=wiki,
                        Wikidata=qid, MemberOf='', SeshatID='')
+        if region:
+            assert region in ('core','culture','warlord') and notes
+            profile.update(region=region, reference=(
+                'https://github.com/oldfashiondeveloper/countries-in-history/blob/main/docs/' + notes + '.md'))
         self.rows.append((None, profile, polygons(geom)))
 
     def edit(self, name, start, end, fn):

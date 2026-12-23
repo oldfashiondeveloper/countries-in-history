@@ -13,7 +13,7 @@
     "claimNote": "虚线表示 1803 年购地后、1818 年与 1819 年条约签订前美国主张的范围。边界存在争议，广大地区仍由原住民族治理。",
     "title": "寰宇史图",
     "help": "帮助与来源",
-    "search": "搜索政权、战役或年份…",
+    "search": "搜索地点、事件、年份…",
     "layers": "图层",
     "language": "简体中文",
     "home": "重置视角",
@@ -22,9 +22,9 @@
     "fullscreen": "全屏",
     "exit": "退出全屏",
     "countries": "政权",
-    "battles": "战役",
-    "featured": "关键战役",
-    "allBattles": "查看全部战役",
+    "battles": "事件",
+    "featured": "历史大事",
+    "allBattles": "查看全部事件",
     "time": "时间轴",
     "year": "跳转年份",
     "prev": "上一年",
@@ -54,7 +54,7 @@
     "pinch": "滚轮或双指缩放",
     "mobile": "拖动旋转 · 双指缩放",
     "globe": "交互式历史地球，拖动或使用方向键旋转，使用加减键缩放。",
-    "noBattles": "该年暂无战役记录。",
+    "noBattles": "本年暂无事件记录。",
     "noResults": "未找到匹配结果。",
     "suggest": "探索历史",
     "more": "显示更多",
@@ -104,21 +104,91 @@
       "Republic of Brazil": "巴西",
       "Argentine Republic": "阿根廷",
       "Republic of Indonesia": "印度尼西亚",
-      "Kingdom of Spain": "西班牙"
+      "Kingdom of Spain": "西班牙",
+      "29th Army (Song Zheyuan)": "宋哲元",
+      "36th Division (Ma Zhongying)": "马仲英",
+      "Anhui clique (Duan Qirui)": "皖系",
+      "Fengtian clique (Zhang Zuolin)": "奉系",
+      "Five Provinces (Sun Chuanfang)": "孙传芳",
+      "Fujian (Li Houji)": "李厚基",
+      "Guangdong (Chen Jitang)": "陈济棠",
+      "Guangdong (Long Jiguang)": "龙济光",
+      "Guangdong army (Chen Jiongming)": "陈炯明",
+      "Guizhou army (Wang Wenhua)": "王文华",
+      "Guizhou army (Yuan Zuming)": "袁祖铭",
+      "Guominjun (Feng Yuxiang)": "冯玉祥",
+      "Hexi Corridor (Ma Buqing)": "马步青",
+      "Hunan (Tan Yankai)": "谭延闿",
+      "Hunan (Tang Shengzhi)": "唐生智",
+      "Hunan (Zhang Jingyao)": "张敬尧",
+      "Hunan (Zhao Hengti)": "赵恒惕",
+      "Jiaodong (Liu Zhennian)": "刘珍年",
+      "Khotan (Ma Hushan)": "马虎山",
+      "New Guangxi clique (Li Zongren and Bai Chongxi)": "新桂系",
+      "Ninghai Army (Ma Qi)": "马麒",
+      "Ningxia (Ma Fuxiang)": "马福祥",
+      "Ningxia (Ma Hongbin)": "马鸿宾",
+      "Ningxia (Ma Hongkui)": "马鸿逵",
+      "Northeastern Army (Zhang Xueliang)": "张学良",
+      "Old Guangxi clique (Lu Rongting)": "旧桂系",
+      "Qinghai (Ma Bufang)": "马步芳",
+      "Qinghai (Ma Lin)": "马麟",
+      "Shandong (Han Fuju)": "韩复榘",
+      "Shandong (Zhang Zongchang)": "张宗昌",
+      "Shanxi clique (Yan Xishan)": "晋系",
+      "Sichuan (Deng Xihou)": "邓锡侯",
+      "Sichuan (Liu Chengxun)": "刘成勋",
+      "Sichuan (Liu Wenhui)": "刘文辉",
+      "Sichuan (Liu Xiang)": "刘湘",
+      "Sichuan (Tian Songyao)": "田颂尧",
+      "Sichuan (Xiong Kewu)": "熊克武",
+      "Sichuan (Yang Sen)": "杨森",
+      "Suiyuan (Fu Zuoyi)": "傅作义",
+      "Tongzi clique (Mao Guangxiang)": "毛光翔",
+      "Tongzi clique (Wang Jialie)": "王家烈",
+      "Tongzi clique (You Guocai)": "犹国才",
+      "Tongzi clique (Zhou Xicheng)": "周西成",
+      "Xikang (Liu Wenhui)": "刘文辉",
+      "Xingyi clique (Liu Xianshi)": "兴义系",
+      "Xinjiang (Jin Shuren)": "金树仁",
+      "Xinjiang (Sheng Shicai)": "盛世才",
+      "Xinjiang (Yang Zengxin)": "杨增新",
+      "Yunnan clique (Gu Pinzhen)": "顾品珍",
+      "Yunnan clique (Long Yun)": "龙云",
+      "Yunnan clique (Lu Han)": "卢汉",
+      "Yunnan clique (Tang Jiyao)": "唐继尧",
+      "Zhejiang (Lu Yongxiang)": "卢永祥",
+      "Zhili clique (Cao Kun and Wu Peifu)": "直系"
     },
-    "changes": "领土变迁"
+    "changes": "领土变迁",
+    "milestone": "历史大事",
+    "uncertain": "推测年代",
+    "estimateNote": "确切年代未定。图标位于传统记载的地点，时间范围表示这件事可能发生的年份。",
+    "astronomy": "天文纪年",
+    "calendarNote": "公元前 1 年后是公元 1 年。天文纪年中，公元前 1 年为 0 年，公元前 2 年为 −1 年。",
+    "warlord": "军阀势力范围",
+    "warlordNote": "中国境内地方军阀的大致控制区。驻军、派系联盟与行政管辖范围常有差异。",
+    "core": "大致核心区",
+    "culture": "文化区",
+    "coreNote": "按史料标示中心及周边区域，边缘和起止年份均为估计。该群体也可能存在于所示范围或年代之外。",
+    "disputed": "争议地区",
+    "parties": "争议相关方",
+    "administrator": "实际管理方",
+    "disputeNote": "斜线表示存在重叠主张。底图和相关方的排列顺序不代表对主权归属的判断。地区内部的实际管理情况可能有所不同。",
+    "birth": "人物出生",
+    "birthTitle": "{name}出生"
   },
   "info": {
-    "title": "寰宇史图 · 交互式世界历史地图与战役年表 | ChronoAtlas",
-    "heading": "交互式世界历史地图",
+    "title": "各国历史地图与疆域变迁时间轴 | 寰宇史图 ChronoAtlas",
+    "heading": "各国历史与疆域变迁地图",
     "faq": "常见问题与资料来源",
     "explore": "精选战役",
     "top": "返回地球",
-    "desc": "在三维地球上探索公元前 3400 年至公元 2024 年的疆域变化，检索 {polities} 个历史政权名称与 {count} 条战事与历史事件记录，拖动时间轴或自动播放。",
+    "desc": "在 3D 地球上探索公元前 3400 年至公元 2024 年的各国历史，查看 {polities} 个政权和区域的疆域变迁，以及 {count} 条战役与历史事件。",
     "items": [
       [
         "如何操作地球和时间轴？",
-        "拖动地球旋转，滚动鼠标或在手机和 Mac 触控板上双指捏合缩放。点击年份可直接跳转，公元前 1 年后是公元 1 年。1× 速度下每 0.4 秒前进一年。全时段刻度按历史时期分段排列，近代更密。选择较短的时间范围可按等间隔浏览。"
+        "拖动地球旋转，滚动鼠标或在手机和 Mac 触控板上双指捏合缩放。点击年份可直接跳转，公元前 1 年后是公元 1 年。1× 速度下每 0.4 秒前进一年。全时段刻度按历史时期分段排列，近代更密。选择较短的时间范围可按等间隔浏览。 公元前 1 年后是公元 1 年。天文纪年中，公元前 1 年为 0 年，公元前 2 年为 −1 年。"
       ],
       [
         "政权和疆域数据来自哪里？",
@@ -126,7 +196,7 @@
       ],
       [
         "为什么有些边界不变或缺失？",
-        "时间轴可逐年浏览，地图按各地史料的适用期呈现。同一版疆域可能持续数十年。政权包括殖民地、政治集团和实际控制区，名称和起止年可能与政权的法定存续期不同。无色地区可能缺少史料。古代边界、小岛与争议地区尤其不确定，地图不表达主权立场。"
+        "时间轴可逐年浏览，地图按各地史料的适用期呈现。同一版疆域可能持续数十年。政权包括殖民地、政治集团和实际控制区，名称和起止年可能与政权的法定存续期不同。无色地区可能缺少史料。古代边界、小岛与争议地区尤其不确定，地图不表达主权立场。 点状边线表示地方势力或文化核心区的估计范围。详见{regional}，也可对照 {atlas} 的历史地图。"
       ],
       [
         "与 GeaCron 的地图有哪些差异？",
@@ -138,7 +208,7 @@
       ],
       [
         "为什么地图只显示部分战役？",
-        "红色交叉剑表示战事，蓝旗表示接管、条约等事件。放大可查看更多标记，按年份或点击政权可查看相应列表。事件详情有时会对照地点在前后两年的地图归属。边界变化也可能源于婚姻、继承或条约，不能仅凭时间和地点判断因果。 金色书本代表史诗传说。"
+        "红色交叉剑表示战事，蓝旗表示接管、条约等事件。放大可查看更多标记，按年份或点击政权可查看相应列表。事件详情有时会对照地点在前后两年的地图归属。边界变化也可能源于婚姻、继承或条约，不能仅凭时间和地点判断因果。 金色书本代表史诗传说。 绿色星标表示政治、宗教、科学与文化等历史大事，可在图层菜单中与战役分开控制。紫色人像标记重要人物的出生地。斜纹表示争议地区，点击可查看相关方和资料来源。"
       ],
       [
         "在哪里查看源代码和许可协议？",
@@ -147,12 +217,17 @@
       [
         "地形和星空来自哪里？",
         "地形与海底阴影基于 {land} 公有领域栅格数据重新配色。星空根据 {sky} 的 Deep Star Maps 2020 渲染，制作人员为 Ernie Wright。"
+      ],
+      [
+        "如果有不准确的信息怎么办？",
+        "欢迎到 GitHub 上的 {repo} 修正数据或代码并提交拉取请求（PR）。请注明涉及的年份、地点和可靠来源，方便大家核实。"
       ]
     ],
     "study": "研究方法",
     "method": "制图方法",
     "dependencies": "第三方组件",
-    "more": "更多战役"
+    "more": "更多战役",
+    "regional": "分区史料"
   },
   "summaries": {
     "Q38789": "1942年夏，德军进攻伏尔加河畔的斯大林格勒。苏军在巷战中坚守，随后从两翼合围。1943年2月，包围圈内的德军停止抵抗。",

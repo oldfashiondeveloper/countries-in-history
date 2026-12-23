@@ -9,6 +9,10 @@ import shapely as geo
 
 CACHE = Path(__file__).resolve().parents[1]/'.cache/louisiana'
 SOURCES = {
+    'states10': ('https://naturalearth.s3.amazonaws.com/10m_cultural/ne_10m_admin_1_states_provinces.zip',
+                 'efc59726337323058f9446210adc96673179cd344e053666ee3d28cb58ba2b05'),
+    'claims10': ('https://naturalearth.s3.amazonaws.com/10m_cultural/ne_10m_admin_0_disputed_areas.zip',
+                 'a250c1cf8ab68898399928a1fa1d5c242eb4de6335cb51a7f7a7f12a9f3c8438'),
     'states': ('https://publications.newberry.org/ahcb/downloads/gis/US_AtlasHCB_StateTerr_Gen01.zip',
                'db6f124d913bdda718fbf4153d5b1abe569cb9b60cb2a4d73b25afb5a258c457'),
     'ne_50m_land': ('https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_land.zip',
@@ -66,6 +70,14 @@ def correct(rows):
     for p, g in rows:
         first, last = p['FromYear'], p['ToYear']
         name = p['Name']
+        # A stray French polygon survives in Wisconsin through 1829, east
+        # of the Mississippi ceded in 1763. It overlaps US records after 1783.
+        if 1763 <= first <= 1829 and ('French' in name or 'France' in name):
+            wisconsin = geo.box(-91.20, 43.20, -90.98, 43.35)
+            parts = list(geo.get_parts(g))
+            kept = [part for part in parts if not wisconsin.contains(part)]
+            if len(kept) < len(parts):
+                g = geo.MultiPolygon(kept)
         # Florida and the Gadsden strip change hands within a source interval.
         if (name, first) in {('Spanish Empire', 1820), ('Second Federal Republic of Mexico', 1853)}:
             next_year = first + 1

@@ -13,7 +13,7 @@
     "claimNote": "Garis putus-putus menunjukkan perkiraan wilayah yang diklaim AS setelah Pembelian Louisiana pada 1803 hingga sebelum perjanjian 1818 dan 1819. Batas wilayah ini disengketakan dan masyarakat adat tetap berdaulat di sebagian besar wilayah tersebut.",
     "title": "ChronoAtlas",
     "help": "Bantuan & sumber",
-    "search": "Cari tempat, pertempuran, tahun…",
+    "search": "Cari tempat, peristiwa, tahun…",
     "layers": "Lapisan",
     "language": "Bahasa Indonesia",
     "home": "Tampilan awal",
@@ -22,9 +22,9 @@
     "fullscreen": "Layar penuh",
     "exit": "Keluar dari layar penuh",
     "countries": "Entitas politik",
-    "battles": "Konflik",
-    "featured": "Peristiwa penting",
-    "allBattles": "Lihat semua peristiwa",
+    "battles": "Peristiwa",
+    "featured": "Peristiwa utama",
+    "allBattles": "Semua peristiwa",
     "time": "Linimasa",
     "year": "Pilih tahun",
     "prev": "Tahun sebelumnya",
@@ -54,7 +54,7 @@
     "pinch": "Gulir atau cubit untuk mengatur zoom",
     "mobile": "Seret untuk memutar · Cubit untuk zoom",
     "globe": "Globe sejarah interaktif. Seret atau gunakan tombol panah untuk memutar. Gunakan tombol plus dan minus untuk memperbesar dan memperkecil.",
-    "noBattles": "Tidak ada peristiwa militer yang tercatat pada tahun ini.",
+    "noBattles": "Tidak ada peristiwa tercatat tahun ini.",
     "noResults": "Tidak ada hasil yang cocok.",
     "suggest": "Jelajahi sejarah",
     "more": "Lihat lainnya",
@@ -104,21 +104,91 @@
       "Republic of Brazil": "Brasil",
       "Argentine Republic": "Argentina",
       "Republic of Indonesia": "Indonesia",
-      "Kingdom of Spain": "Spanyol"
+      "Kingdom of Spain": "Spanyol",
+      "29th Army (Song Zheyuan)": "Song Zheyuan",
+      "36th Division (Ma Zhongying)": "Ma Zhongying",
+      "Anhui clique (Duan Qirui)": "Klik Anhui",
+      "Fengtian clique (Zhang Zuolin)": "Klik Fengtian",
+      "Five Provinces (Sun Chuanfang)": "Sun Chuanfang",
+      "Fujian (Li Houji)": "Li Houji",
+      "Guangdong (Chen Jitang)": "Chen Jitang",
+      "Guangdong (Long Jiguang)": "Long Jiguang",
+      "Guangdong army (Chen Jiongming)": "Chen Jiongming",
+      "Guizhou army (Wang Wenhua)": "Wang Wenhua",
+      "Guizhou army (Yuan Zuming)": "Yuan Zuming",
+      "Guominjun (Feng Yuxiang)": "Feng Yuxiang",
+      "Hexi Corridor (Ma Buqing)": "Ma Buqing",
+      "Hunan (Tan Yankai)": "Tan Yankai",
+      "Hunan (Tang Shengzhi)": "Tang Shengzhi",
+      "Hunan (Zhang Jingyao)": "Zhang Jingyao",
+      "Hunan (Zhao Hengti)": "Zhao Hengti",
+      "Jiaodong (Liu Zhennian)": "Liu Zhennian",
+      "Khotan (Ma Hushan)": "Ma Hushan",
+      "New Guangxi clique (Li Zongren and Bai Chongxi)": "Klik Guangxi Baru",
+      "Ninghai Army (Ma Qi)": "Ma Qi",
+      "Ningxia (Ma Fuxiang)": "Ma Fuxiang",
+      "Ningxia (Ma Hongbin)": "Ma Hongbin",
+      "Ningxia (Ma Hongkui)": "Ma Hongkui",
+      "Northeastern Army (Zhang Xueliang)": "Zhang Xueliang",
+      "Old Guangxi clique (Lu Rongting)": "Klik Guangxi Lama",
+      "Qinghai (Ma Bufang)": "Ma Bufang",
+      "Qinghai (Ma Lin)": "Ma Lin",
+      "Shandong (Han Fuju)": "Han Fuju",
+      "Shandong (Zhang Zongchang)": "Zhang Zongchang",
+      "Shanxi clique (Yan Xishan)": "Klik Shanxi",
+      "Sichuan (Deng Xihou)": "Deng Xihou",
+      "Sichuan (Liu Chengxun)": "Liu Chengxun",
+      "Sichuan (Liu Wenhui)": "Liu Wenhui",
+      "Sichuan (Liu Xiang)": "Liu Xiang",
+      "Sichuan (Tian Songyao)": "Tian Songyao",
+      "Sichuan (Xiong Kewu)": "Xiong Kewu",
+      "Sichuan (Yang Sen)": "Yang Sen",
+      "Suiyuan (Fu Zuoyi)": "Fu Zuoyi",
+      "Tongzi clique (Mao Guangxiang)": "Mao Guangxiang",
+      "Tongzi clique (Wang Jialie)": "Wang Jialie",
+      "Tongzi clique (You Guocai)": "You Guocai",
+      "Tongzi clique (Zhou Xicheng)": "Zhou Xicheng",
+      "Xikang (Liu Wenhui)": "Liu Wenhui",
+      "Xingyi clique (Liu Xianshi)": "Klik Xingyi",
+      "Xinjiang (Jin Shuren)": "Jin Shuren",
+      "Xinjiang (Sheng Shicai)": "Sheng Shicai",
+      "Xinjiang (Yang Zengxin)": "Yang Zengxin",
+      "Yunnan clique (Gu Pinzhen)": "Gu Pinzhen",
+      "Yunnan clique (Long Yun)": "Long Yun",
+      "Yunnan clique (Lu Han)": "Lu Han",
+      "Yunnan clique (Tang Jiyao)": "Tang Jiyao",
+      "Zhejiang (Lu Yongxiang)": "Lu Yongxiang",
+      "Zhili clique (Cao Kun and Wu Peifu)": "Klik Zhili"
     },
-    "changes": "Perubahan wilayah"
+    "changes": "Perubahan wilayah",
+    "milestone": "Tonggak sejarah",
+    "uncertain": "Perkiraan waktu",
+    "estimateNote": "Lokasi menurut tradisi. Rentang tahun menunjukkan kemungkinan waktu terjadinya satu peristiwa.",
+    "astronomy": "Tahun astronomis",
+    "calendarNote": "Tahun 1 SM langsung diikuti 1 M. Dalam astronomi, 1 SM adalah 0 dan 2 SM adalah −1.",
+    "warlord": "Wilayah pengaruh panglima perang",
+    "warlordNote": "Perkiraan wilayah kekuasaan militer di Tiongkok. Garnisun, aliansi, dan pemerintahan sipil sering berbeda.",
+    "core": "Perkiraan wilayah inti",
+    "culture": "Kawasan budaya",
+    "coreNote": "Pusat yang tercatat dan sekitarnya. Batas dan tahun diperkirakan. Komunitas bisa tetap ada di luar wilayah atau masa ini.",
+    "disputed": "Wilayah sengketa",
+    "parties": "Pihak yang bersengketa",
+    "administrator": "Administrasi",
+    "disputeNote": "Arsiran menunjukkan klaim yang tumpang tindih. Peta dasar dan urutan pihak tidak menyatakan sikap atas kedaulatan. Administrasi dapat berbeda di dalam kawasan.",
+    "birth": "Kelahiran tokoh",
+    "birthTitle": "Kelahiran {name}"
   },
   "info": {
-    "title": "ChronoAtlas — Peta interaktif sejarah dunia",
-    "heading": "Peta interaktif sejarah dunia",
+    "title": "Sejarah negara di peta interaktif | ChronoAtlas",
+    "heading": "Sejarah negara di peta interaktif",
     "faq": "Tanya jawab & sumber",
     "explore": "Jelajahi pertempuran penting",
     "top": "Kembali ke globe",
-    "desc": "Telusuri perubahan batas wilayah dari 3400 SM hingga 2024 M di globe 3D. Cari {polities} nama entitas politik dalam sejarah serta {count} perang, kampanye militer, dan pertempuran.",
+    "desc": "Jelajahi sejarah negara dari 3400 SM hingga 2024 pada globe 3D dengan {polities} entitas dan wilayah serta {count} pertempuran dan peristiwa.",
     "items": [
       [
         "Bagaimana cara menggunakan globe dan linimasa?",
-        "Seret untuk memutar globe. Untuk memperbesar atau memperkecil tampilan, gunakan dua jari pada layar sentuh atau trackpad Mac, atau putar roda tetikus. Pilih tahun untuk langsung menuju ke sana. Pada kecepatan 1×, setiap tahun berlangsung 0,4 detik. Linimasa melewati tahun nol. Pada rentang waktu yang lebih pendek, jarak antartahun seragam."
+        "Seret untuk memutar globe. Untuk memperbesar atau memperkecil tampilan, gunakan dua jari pada layar sentuh atau trackpad Mac, atau putar roda tetikus. Pilih tahun untuk langsung menuju ke sana. Pada kecepatan 1×, setiap tahun berlangsung 0,4 detik. Linimasa melewati tahun nol. Pada rentang waktu yang lebih pendek, jarak antartahun seragam. Tahun 1 SM langsung diikuti 1 M. Dalam astronomi, 1 SM adalah 0 dan 2 SM adalah −1."
       ],
       [
         "Dari mana data batas wilayah berasal?",
@@ -126,7 +196,7 @@
       ],
       [
         "Seberapa akurat batas wilayahnya?",
-        "Beberapa batas wilayah berlaku selama puluhan tahun. Bagian yang kosong menunjukkan keterbatasan sumber. Perbatasan kuno, zona pendudukan, dan wilayah yang diklaim bersifat perkiraan. Peta ini tidak memihak dalam persoalan kedaulatan."
+        "Beberapa batas wilayah berlaku selama puluhan tahun. Bagian yang kosong menunjukkan keterbatasan sumber. Perbatasan kuno, zona pendudukan, dan wilayah yang diklaim bersifat perkiraan. Peta ini tidak memihak dalam persoalan kedaulatan. Garis titik menandai perkiraan wilayah kekuasaan atau pusat budaya. Lihat {regional} dan peta lama di {atlas}."
       ],
       [
         "Apa perbedaan peta ini dengan GeaCron?",
@@ -138,7 +208,7 @@
       ],
       [
         "Mengapa beberapa penanda tersembunyi?",
-        "Pedang merah bersilang menandai lokasi konflik. Perbesar peta untuk memisahkan penanda yang berdekatan, atau buka daftar untuk melihat semua peristiwa pada tahun yang dipilih. Bendera biru menandai penyerahan, perjanjian dan persatuan. Buku emas menandai kisah epik."
+        "Pedang merah bersilang menandai lokasi konflik. Perbesar peta untuk memisahkan penanda yang berdekatan, atau buka daftar untuk melihat semua peristiwa pada tahun yang dipilih. Bendera biru menandai penyerahan, perjanjian dan persatuan. Buku emas menandai kisah epik. Bintang hijau kebiruan menandai peristiwa politik, agama, sains, dan budaya. Lapisannya terpisah dari pertempuran. Potret ungu menandai tempat kelahiran tokoh terkenal. Pilih wilayah berarsir untuk melihat pihak yang bersengketa dan sumbernya."
       ],
       [
         "Di mana saya bisa melihat kode dan lisensinya?",
@@ -147,12 +217,17 @@
       [
         "Siapa yang membuat relief permukaan bumi dan bintang?",
         "Relief menggunakan data domain publik dari {land} dengan warna yang disesuaikan. Tampilan bintang menggunakan Deep Star Maps 2020 karya Ernie Wright dari {sky}."
+      ],
+      [
+        "Bagaimana jika ada informasi yang keliru?",
+        "Kami menyambut koreksi. Perbaiki data atau kode di {repo} di GitHub dan kirim pull request (PR). Cantumkan tahun, tempat, dan sumber tepercaya untuk membantu verifikasi."
       ]
     ],
     "study": "makalah penelitian",
     "method": "metodologi",
     "dependencies": "komponen pihak ketiga",
-    "more": "Pertempuran lainnya"
+    "more": "Pertempuran lainnya",
+    "regional": "sumber daerah"
   },
   "summaries": {
     "Q38789": "Pada musim panas 1942, Jerman menyerang Stalingrad di tepi Volga. Pasukan Soviet bertahan dalam pertempuran kota lalu mengepung musuh, hingga unit terakhir Jerman di dalam kepungan menyerah pada Februari 1943.",

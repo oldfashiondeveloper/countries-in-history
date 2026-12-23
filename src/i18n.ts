@@ -1,3 +1,4 @@
+import { calendar, serial } from './model'
 import english from './locales/en.json'
 import type { Battle, BorderEntry } from './model'
 import { locales, tag, dateLabel, yearSuffix } from './languages'
@@ -11,12 +12,21 @@ export function setNames(value: Record<string, string>) {
   names = value
 }
 export const label = (entry: BorderEntry, short = false) =>
+  (entry.id < 0 && names['_dispute:' + entry.name]) ||
   (short && (t.short as Record<string, string>)[entry.name]) ||
   ((lang !== 'en' || entry.id < 0) && names[entry.name]) ||
   entry.name
-export const eventName = (e: Battle) => (zh && e.zh) || names[e.id] || e.name
+export const eventName = (e: Battle) => {
+  const name = (zh && e.zh) || names[e.id] || e.name
+  return e.kind === 'birth' ? t.birthTitle.replace('{name}', name) : name
+}
 export const warName = (e: Battle) => (zh && e.warZh) || names[e.war] || e.war
-export const yearText = (year: number) => dateLabel(lang, year, t.bce)
+export let astronomical = new URLSearchParams(location.search).get('calendar') === 'astro'
+export function setAstronomical(value: boolean) {
+  astronomical = value
+}
+export const displayYear = (year: number) => (astronomical ? serial(year) : year)
+export const yearText = (year: number) => (astronomical ? String(serial(year)) : dateLabel(lang, year, t.bce))
 export const range = (a: number, b?: number) =>
   b && b !== a ? yearText(a) + ' – ' + yearText(b) : yearText(a)
 export const era = (y: number) =>
@@ -30,6 +40,7 @@ export const parseDate = (input: string) => {
     .replace(yearSuffix(lang), '')
     .replace(/\s+/g, '')
     .toLowerCase()
+  if (astronomical && /^[-−]?\d{1,4}$/.test(value)) return calendar(Number(value.replace('−', '-')))
   if (!/^(ad|bc|bce|ce|-)?\d{1,4}(bc|bce|ad|ce)?$/.test(value)) return 0
   const n = Number(value.match(/\d+/)![0])
   return /bc|-/.test(value) ? -n : n

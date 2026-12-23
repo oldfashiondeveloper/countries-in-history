@@ -13,7 +13,7 @@
     "claimNote": "破線は1803年のルイジアナ購入後、1818年と1819年の条約締結前に米国が領有を主張したおおよその範囲です。境界には争いがあり、この地域の多くで先住民族が主権を保っていました。",
     "title": "ChronoAtlas",
     "help": "ヘルプと出典",
-    "search": "地名・戦い・年代を検索…",
+    "search": "地名・出来事・年を検索…",
     "layers": "レイヤー",
     "language": "日本語",
     "home": "初期表示に戻す",
@@ -22,9 +22,9 @@
     "fullscreen": "全画面表示",
     "exit": "全画面表示を終了",
     "countries": "国・政権",
-    "battles": "戦争・戦闘",
+    "battles": "出来事",
     "featured": "主な出来事",
-    "allBattles": "すべての出来事を表示",
+    "allBattles": "すべての出来事",
     "time": "年表",
     "year": "年を指定",
     "prev": "前年",
@@ -54,7 +54,7 @@
     "pinch": "スクロールまたはピンチで拡大・縮小",
     "mobile": "ドラッグで回転・ピンチで拡大縮小",
     "globe": "操作できる歴史地球儀です。ドラッグまたは矢印キーで回転し、プラスとマイナスのキーで拡大・縮小できます。",
-    "noBattles": "この年の戦争・戦闘の記録はありません。",
+    "noBattles": "この年の記録はありません。",
     "noResults": "該当する項目がありません。",
     "suggest": "歴史をたどる",
     "more": "もっと見る",
@@ -104,21 +104,91 @@
       "Republic of Brazil": "ブラジル",
       "Argentine Republic": "アルゼンチン",
       "Republic of Indonesia": "インドネシア",
-      "Kingdom of Spain": "スペイン"
+      "Kingdom of Spain": "スペイン",
+      "29th Army (Song Zheyuan)": "宋哲元",
+      "36th Division (Ma Zhongying)": "馬仲英",
+      "Anhui clique (Duan Qirui)": "安徽派",
+      "Fengtian clique (Zhang Zuolin)": "奉天派",
+      "Five Provinces (Sun Chuanfang)": "孫伝芳",
+      "Fujian (Li Houji)": "李厚基",
+      "Guangdong (Chen Jitang)": "陳済棠",
+      "Guangdong (Long Jiguang)": "竜済光",
+      "Guangdong army (Chen Jiongming)": "陳炯明",
+      "Guizhou army (Wang Wenhua)": "王文華",
+      "Guizhou army (Yuan Zuming)": "袁祖銘",
+      "Guominjun (Feng Yuxiang)": "馮玉祥",
+      "Hexi Corridor (Ma Buqing)": "馬歩青",
+      "Hunan (Tan Yankai)": "譚延闓",
+      "Hunan (Tang Shengzhi)": "唐生智",
+      "Hunan (Zhang Jingyao)": "張敬尭",
+      "Hunan (Zhao Hengti)": "趙恒惕",
+      "Jiaodong (Liu Zhennian)": "劉珍年",
+      "Khotan (Ma Hushan)": "馬虎山",
+      "New Guangxi clique (Li Zongren and Bai Chongxi)": "新広西派",
+      "Ninghai Army (Ma Qi)": "馬麒",
+      "Ningxia (Ma Fuxiang)": "馬福祥",
+      "Ningxia (Ma Hongbin)": "馬鴻賓",
+      "Ningxia (Ma Hongkui)": "馬鴻逵",
+      "Northeastern Army (Zhang Xueliang)": "張学良",
+      "Old Guangxi clique (Lu Rongting)": "旧広西派",
+      "Qinghai (Ma Bufang)": "馬歩芳",
+      "Qinghai (Ma Lin)": "馬麟",
+      "Shandong (Han Fuju)": "韓復榘",
+      "Shandong (Zhang Zongchang)": "張宗昌",
+      "Shanxi clique (Yan Xishan)": "山西派",
+      "Sichuan (Deng Xihou)": "鄧錫侯",
+      "Sichuan (Liu Chengxun)": "劉成勲",
+      "Sichuan (Liu Wenhui)": "劉文輝",
+      "Sichuan (Liu Xiang)": "劉湘",
+      "Sichuan (Tian Songyao)": "田頌堯",
+      "Sichuan (Xiong Kewu)": "熊克武",
+      "Sichuan (Yang Sen)": "楊森",
+      "Suiyuan (Fu Zuoyi)": "傅作義",
+      "Tongzi clique (Mao Guangxiang)": "毛光翔",
+      "Tongzi clique (Wang Jialie)": "王家烈",
+      "Tongzi clique (You Guocai)": "猶国才",
+      "Tongzi clique (Zhou Xicheng)": "周西成",
+      "Xikang (Liu Wenhui)": "劉文輝",
+      "Xingyi clique (Liu Xianshi)": "興義派",
+      "Xinjiang (Jin Shuren)": "金樹仁",
+      "Xinjiang (Sheng Shicai)": "盛世才",
+      "Xinjiang (Yang Zengxin)": "楊増新",
+      "Yunnan clique (Gu Pinzhen)": "顧品珍",
+      "Yunnan clique (Long Yun)": "竜雲",
+      "Yunnan clique (Lu Han)": "盧漢",
+      "Yunnan clique (Tang Jiyao)": "唐継尭",
+      "Zhejiang (Lu Yongxiang)": "盧永祥",
+      "Zhili clique (Cao Kun and Wu Peifu)": "直隷派"
     },
-    "changes": "領土の変遷"
+    "changes": "領土の変遷",
+    "milestone": "歴史上の出来事",
+    "uncertain": "推定年代",
+    "estimateNote": "年代は推定です。場所は伝承に基づき、期間は一つの出来事が起きた可能性のある年代を示します。",
+    "astronomy": "天文学的年番号",
+    "calendarNote": "紀元前1年の次は西暦1年です。天文学では紀元前1年が0年、紀元前2年が−1年です。",
+    "warlord": "軍閥の勢力圏",
+    "warlordNote": "中国の軍閥の支配域の概略です。駐屯地、同盟関係、行政区域は一致しない場合があります。",
+    "core": "推定中心域",
+    "culture": "文化圏",
+    "coreNote": "史料に基づく中心と周辺の概略です。境界と年代は推定で、集団は領域や期間の外にも存在し得ます。",
+    "disputed": "係争地域",
+    "parties": "係争の当事者",
+    "administrator": "実効支配",
+    "disputeNote": "斜線は主張が重なる地域です。地図の色や表示順は主権に関する判断を示しません。実際の統治状況は地域内でも異なります。",
+    "birth": "人物の誕生",
+    "birthTitle": "{name}の誕生"
   },
   "info": {
-    "title": "ChronoAtlas — 世界の歴史をたどる地図",
-    "heading": "世界の歴史をたどる地図",
+    "title": "地図でたどる世界各国の歴史 | ChronoAtlas",
+    "heading": "地図でたどる世界各国の歴史",
     "faq": "よくある質問と出典",
     "explore": "主な戦いを調べる",
     "top": "地球儀に戻る",
-    "desc": "紀元前3400年から西暦2024年までの国境の移り変わりを3D地球儀でたどれます。歴史上の{polities}の国・政権の名称と、{count}件の戦争・戦役・戦闘を検索できます。",
+    "desc": "紀元前3400年から2024年までの世界各国の歴史を3D地球儀でたどります。{polities}の政体と地域の変遷、{count}件の戦いや歴史上の出来事を探せます。",
     "items": [
       [
         "地球儀や年表はどう操作しますか？",
-        "ドラッグで地球儀を回転できます。拡大・縮小には、タッチ画面やMacのトラックパッドでのピンチ操作、またはマウスホイールを使います。年を選ぶとその年に移動します。等速再生では0.4秒で1年進み、0年は飛ばします。表示期間を短くすると、年表の各年が等間隔に並びます。"
+        "ドラッグで地球儀を回転できます。拡大・縮小には、タッチ画面やMacのトラックパッドでのピンチ操作、またはマウスホイールを使います。年を選ぶとその年に移動します。等速再生では0.4秒で1年進み、0年は飛ばします。表示期間を短くすると、年表の各年が等間隔に並びます。 紀元前1年の次は西暦1年です。天文学では紀元前1年が0年、紀元前2年が−1年です。"
       ],
       [
         "国境のデータはどこから来ていますか？",
@@ -126,7 +196,7 @@
       ],
       [
         "境界はどの程度正確ですか？",
-        "同じ境界を数十年にわたって表示する場合があります。空白は資料の不足によるものです。古代の国境、占領地域、領有権を主張した範囲は概略です。この地図は主権について特定の立場を取りません。"
+        "同じ境界を数十年にわたって表示する場合があります。空白は資料の不足によるものです。古代の国境、占領地域、領有権を主張した範囲は概略です。この地図は主権について特定の立場を取りません。 点線は推定の支配域や文化の中心地です。{regional} と {atlas} の古地図を参照してください。"
       ],
       [
         "GeaCronとの違いは何ですか？",
@@ -138,7 +208,7 @@
       ],
       [
         "一部のマーカーが表示されないのはなぜですか？",
-        "戦いの場所は赤い交差した剣で示しています。近接したマーカーは拡大すると分かれて表示されます。一覧を開くとその年のすべての出来事を確認できます。 青い旗は引き渡し、条約、同盟などを示します。 金色の本は叙事詩の伝承を表します。"
+        "戦いの場所は赤い交差した剣で示しています。近接したマーカーは拡大すると分かれて表示されます。一覧を開くとその年のすべての出来事を確認できます。 青い旗は引き渡し、条約、同盟などを示します。 金色の本は叙事詩の伝承を表します。 青緑の星は政治・宗教・科学・文化などの出来事です。戦闘とは別に表示を切り替えられます。紫色の人物は著名人の出生地、斜線は係争地域です。地域を選ぶと当事者と出典を確認できます。"
       ],
       [
         "コードやライセンスはどこで確認できますか？",
@@ -147,12 +217,17 @@
       [
         "地形と星空の出典は何ですか？",
         "地形には、{land}のパブリックドメインのデータを再配色して使用しています。星空には{sky}のErnie Wrightによる「Deep Star Maps 2020」を使用しています。"
+      ],
+      [
+        "情報に誤りを見つけたら？",
+        "GitHub の {repo} でデータやコードを修正し、プルリクエスト（PR）をお送りください。確認のため、年代、場所、信頼できる出典を添えてください。"
       ]
     ],
     "study": "研究論文",
     "method": "作成方法",
     "dependencies": "第三者製コンポーネント",
-    "more": "ほかの戦い"
+    "more": "ほかの戦い",
+    "regional": "地域別資料"
   },
   "summaries": {
     "Q38789": "1942年夏、ドイツ軍はボルガ川沿いのスターリングラードに進撃した。市街戦を耐え抜いたソ連軍が逆に包囲し、1943年2月に包囲下の最後のドイツ軍部隊が降伏した。",

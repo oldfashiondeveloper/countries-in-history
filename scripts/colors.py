@@ -28,6 +28,10 @@ def boundaries(rows):
     for i, row in enumerate(rows):
         by_chunk[row["chunk"]].append((i, row))
     pieces, owners = [], []
+    for i, row in by_chunk.pop(-1, []):
+        for shell, *holes in row['coordinates']:
+            pieces.append(geo.Polygon(shell, holes))
+            owners.append(i)
     for number, records in sorted(by_chunk.items()):
         # Later chunks can repeat an earlier polygon. Read only its own chunk.
         with gzip.open(BORDERS / f"{number}.bin") as fp:
@@ -109,6 +113,9 @@ PREFERRED = {
     "Nazi Germany": "#8493ae",
     "Han Dynasty": "#c18061",
     "United States of America": "#60969a",
+    "Northern New Spain": "#9b78c6",
+    "Spanish Louisiana": "#f5b546",
+    "French Louisiana": "#5597e0",
     "Empire of Japan": "#e6a7ba",
     "British Raj": "#669d81",
     "British Africa": "#87a285",
@@ -153,8 +160,8 @@ def palette():
     # Bound chroma and lightness to leave room for the renderer's terrain tint.
     candidates = []
     for light in [.545, .595, .645, .695, .745, .795, .486, .846]:
-        for chroma in [.080, .101, .120]:
-            for h in np.deg2rad(np.arange(0, 360, 12)):
+        for chroma in [.076, .098, .121, .143]:
+            for h in np.deg2rad(np.arange(0, 360, 8)):
                 candidates.append([light, chroma * np.cos(h), chroma * np.sin(h)])
     linear = (np.array(candidates) @ np.linalg.inv(LAB).T) ** 3 @ np.linalg.inv(LMS).T
     srgb = np.where(linear <= .0031308, 12.92 * linear,
@@ -316,9 +323,13 @@ def audit(rows, names, pairs, colors, shapes, owners):
 
 def main():
     rows = sorted(json.loads((BORDERS / "index.json").read_text()), key=lambda x: x["id"])
+    # Colonial areas need separate colors even when the parent is the same.
+    claims = json.loads((BORDERS.parent / 'claims.json').read_text())
+    rows.extend(row for row in claims if 'parties' not in row)
     shapes, owners = boundaries(rows)
     names, neighbors, pairs = build_graph(rows, shapes, owners)
     swatches = palette()
+    print(len(swatches), 'candidate colors')
     best = None
     quality = -1
     # Alternate tie breaks are useful when a map revision adds crowded regions.
@@ -330,6 +341,7 @@ def main():
         if quality >= .120:
             break
     audit(rows, names, pairs, best, shapes, owners)
+    assert best["Spanish Louisiana"] != best["Northern New Spain"]
     OUT.write_text(json.dumps(best, ensure_ascii=False, indent=2) + "\n")
 
 

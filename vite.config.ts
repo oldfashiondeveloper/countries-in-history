@@ -18,12 +18,17 @@ const translations = new Map<Language, Translation>()
 const borderIndex: { name: string; from: number }[] = load('public/data/borders/index.json')
 const polityCount = new Set(borderIndex.map((row) => row.name)).size
 const snapshotCount = new Set(borderIndex.map((row) => row.from)).size
+const regionalAliases = Object.fromEntries(
+  borderIndex.filter((row) => 'region' in row).map((row) => [row.name, '']),
+)
+const chineseNames = load('public/data/names.json')
+for (const name in regionalAliases) regionalAliases[name] = chineseNames[name]
 const claimLabels = load('scripts/claim-labels.json')
 const context = load('public/data/label-context.json')
 const dictionaries = new Map<Language, Record<string, string>>()
 for (const code of locales) {
   translations.set(code, load('src/locales/' + code + '.json'))
-  const names = code === 'zh' ? load('public/data/names.json') : context[code]
+  const names = code === 'zh' ? chineseNames : context[code]
   // Keep English and existing Chinese titles in the shared event pack only.
   const titles = code === 'en' ? {} : load('public/data/labels/' + code + '.json')
   if (code === 'zh') for (const e of battles) if (e.zh) delete titles[e.id]
@@ -106,7 +111,7 @@ export default defineConfig(({ mode }) => {
     const heading = entry
       ? name(entry) + caution + ' · ' + date(entry.year) + (entry.end ? ' – ' + date(entry.end) : '')
       : copy.heading
-    const title = entry ? heading + ' | ChronoAtlas' : copy.title
+    const title = entry ? heading + ' | Country History' : copy.title
     const desc = entry ? summary(code, entry.id) : copy.desc
     const jsonld = {
       '@context': 'https://schema.org',
@@ -122,7 +127,8 @@ export default defineConfig(({ mode }) => {
             }
           : {
               '@type': 'WebApplication',
-              name: 'ChronoAtlas',
+              name: 'Country History',
+              alternateName: 'ChronoAtlas',
               url,
               description: desc,
               applicationCategory: 'EducationalApplication',
@@ -137,12 +143,22 @@ export default defineConfig(({ mode }) => {
             acceptedAnswer: { '@type': 'Answer', text: plain(answer) },
           })),
         },
+        ...(!entry && code === 'en'
+          ? [
+              {
+                '@type': 'WebSite',
+                name: 'Country History',
+                alternateName: 'ChronoAtlas',
+                url: en,
+              },
+            ]
+          : []),
       ],
     }
     const meta = `<title>${title}</title><meta name="description" content="${escape(desc)}">
       <link rel="canonical" href="${url}">${alternates(suffix)}
       ${code !== 'en' ? '<script type="application/json" id="translation">' + JSON.stringify(translation.dict).replaceAll('<', '\\u003c') + '</script>' : ''}
-      <meta property="og:type" content="${entry ? 'article' : 'website'}"><meta property="og:url" content="${url}">
+      <meta property="og:site_name" content="Country History"><meta property="og:type" content="${entry ? 'article' : 'website'}"><meta property="og:url" content="${url}">
       <meta property="og:title" content="${title}"><meta property="og:description" content="${escape(desc)}">
       <script type="application/ld+json">${JSON.stringify(jsonld).replaceAll('<', '\\u003c')}</script>`
     const years = [-1194, -490, -216, 208, 1066, 1279, 1600, 1815, 1942]
@@ -151,17 +167,32 @@ export default defineConfig(({ mode }) => {
       .filter((b): b is Battle => !!b)
     const links = (entries: Battle[]) =>
       entries.map((e) => `<a href="${home + slug(e)}">${name(e)}</a>`).join('')
+    const moments = entry
+      ? ''
+      : '<nav><h2>' +
+        translation.dict.milestone +
+        '</h2><div>' +
+        battles
+          .filter(
+            (e) =>
+              e.kind === 'milestone' &&
+              [-221, -6, 570, 622, 1494, 1803, 1912, 1949, 1957, 1989].includes(e.year),
+          )
+          .map((e) => `<a href="${home}?event=${e.id}">${name(e)}</a>`)
+          .join('') +
+        '</div></nav>'
     const info = `<article id="faq"><h1>${heading}</h1><p>${escape(desc)}</p>
       ${entry ? `<p><a href="${escape(highlights[entry.id].url)}" rel="noopener" target="_blank">${translation?.dict.source || 'Reference'} ↗</a> · <a href="${home}">${copy.heading}</a></p>` : ''}
       <nav><h2>${copy.explore}</h2><div>${links(picks)}</div>
       <details><summary>${translation?.info.more || 'More battles'}</summary><div>${links(featured.filter((e) => !picks.includes(e) && e !== entry))}</div></details></nav>
-      <h2>${copy.faq}</h2>${copy.items.map(([q, a]) => `<details><summary>${q}</summary><p>${a}</p></details>`).join('')}
-      <footer><span>ChronoAtlas</span>${locales.map((c) => `<a href="${base + prefix(c) + suffix}" lang="${tag(c)}">${languages[c]}</a>`).join('')}<a href="#atlas">${copy.top} ↑</a></footer></article>`
+      ${moments}<h2>${copy.faq}</h2>${copy.items.map(([q, a]) => `<details><summary>${q}</summary><p>${a}</p></details>`).join('')}
+      <footer><span>Country History · ChronoAtlas</span>${locales.map((c) => `<a href="${base + prefix(c) + suffix}" lang="${tag(c)}">${languages[c]}</a>`).join('')}<a href="#atlas">${copy.top} ↑</a></footer></article>`
     return { meta, info }
   }
   return {
     base,
     define: {
+      __REGIONAL_ALIASES__: JSON.stringify(regionalAliases),
       __ASSET_BYTES__: JSON.stringify({
         ...Object.fromEntries(
           [

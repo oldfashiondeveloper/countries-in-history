@@ -1,0 +1,1145 @@
+[
+  {
+    "year": -356,
+    "lat": 40.756,
+    "lon": 22.52,
+    "source": "https://visit-centralmacedonia.gr/en/culture/great-men/alexander-the-great",
+    "names": [
+      "Alexander the Great",
+      "亚历山大大帝",
+      "アレクサンドロス大王",
+      "알렉산드로스 대왕",
+      "Alexandre le Grand",
+      "Alexander der Große",
+      "Alejandro Magno",
+      "Alexandre, o Grande",
+      "Alessandro Magno",
+      "Александр Македонский",
+      "Aleksander Agung"
+    ]
+  },
+  {
+    "year": -259,
+    "lat": 36.61,
+    "lon": 114.49,
+    "source": "https://dfz.shaanxi.gov.cn/zslm/fzzlk/dqcs/201803/P020250630548327427771.pdf#page=94",
+    "names": [
+      "Qin Shi Huang",
+      "秦始皇",
+      "秦の始皇帝",
+      "진시황",
+      "Qin Shi Huangdi",
+      "Qin Shihuangdi",
+      "Qin Shi Huang",
+      "Qin Shi Huang",
+      "Qin Shi Huang",
+      "Цинь Шихуанди",
+      "Qin Shi Huang"
+    ]
+  },
+  {
+    "year": -63,
+    "lat": 41.889,
+    "lon": 12.488,
+    "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Suetonius/12Caesars/Augustus%2A.html",
+    "names": [
+      "Augustus",
+      "奥古斯都",
+      "アウグストゥス",
+      "아우구스투스",
+      "Auguste",
+      "Augustus",
+      "Augusto",
+      "Augusto",
+      "Augusto",
+      "Октавиан Август",
+      "Augustus"
+    ]
+  },
+  {
+    "year": 121,
+    "lat": 41.89,
+    "lon": 12.49,
+    "source": "https://yalebooks.yale.edu/2024/02/06/who-was-marcus-aurelius/",
+    "names": [
+      "Marcus Aurelius",
+      "马可·奥勒留",
+      "マルクス・アウレリウス",
+      "마르쿠스 아우렐리우스",
+      "Marc Aurèle",
+      "Mark Aurel",
+      "Marco Aurelio",
+      "Marco Aurélio",
+      "Marco Aurelio",
+      "Марк Аврелий",
+      "Markus Aurelius"
+    ]
+  },
+  {
+    "year": 354,
+    "lat": 36.287,
+    "lon": 7.951,
+    "source": "https://plato.stanford.edu/entries/augustine/index.html",
+    "names": [
+      "Augustine of Hippo",
+      "希波的奥古斯丁",
+      "アウグスティヌス",
+      "히포의 아우구스티누스",
+      "Augustin d’Hippone",
+      "Augustinus von Hippo",
+      "Agustín de Hipona",
+      "Agostinho de Hipona",
+      "Agostino d’Ippona",
+      "Аврелий Августин",
+      "Agustinus dari Hippo"
+    ]
+  },
+  {
+    "year": 1126,
+    "lat": 37.88,
+    "lon": -4.779,
+    "source": "https://iep.utm.edu/ibn-rushd-averroes/",
+    "names": [
+      "Averroes",
+      "伊本·鲁世德",
+      "イブン・ルシュド",
+      "이븐 루시드",
+      "Averroès",
+      "Averroes",
+      "Averroes",
+      "Averróis",
+      "Averroè",
+      "Ибн Рушд",
+      "Ibnu Rusyd"
+    ]
+  },
+  {
+    "year": 1130,
+    "lat": 26.17,
+    "lon": 118.19,
+    "source": "https://www.fjyx.gov.cn/zjyx/yxgk/zzgl/201204/t20120409_976432.htm",
+    "names": [
+      "Zhu Xi",
+      "朱熹",
+      "朱熹",
+      "주희",
+      "Zhu Xi",
+      "Zhu Xi",
+      "Zhu Xi",
+      "Zhu Xi",
+      "Zhu Xi",
+      "Чжу Си",
+      "Zhu Xi"
+    ]
+  },
+  {
+    "year": 1137,
+    "lat": 34.61,
+    "lon": 43.68,
+    "source": "https://www.history.com/articles/saladin",
+    "names": [
+      "Saladin",
+      "萨拉丁",
+      "サラディン",
+      "살라딘",
+      "Saladin",
+      "Saladin",
+      "Saladino",
+      "Saladino",
+      "Saladino",
+      "Салах ад-Дин",
+      "Salahuddin al-Ayyubi"
+    ],
+    "uncertain": true
+  },
+  {
+    "year": 1138,
+    "lat": 37.88,
+    "lon": -4.779,
+    "source": "https://plato.stanford.edu/entries/maimonides/index.html",
+    "names": [
+      "Maimonides",
+      "迈蒙尼德",
+      "マイモニデス",
+      "마이모니데스",
+      "Maïmonide",
+      "Maimonides",
+      "Maimónides",
+      "Maimônides",
+      "Maimonide",
+      "Маймонид",
+      "Maimonides"
+    ],
+    "uncertain": true
+  },
+  {
+    "year": 1397,
+    "lat": 37.58,
+    "lon": 126.971,
+    "source": "https://www.sejongpac.or.kr/eng/main/contents.do?menuNo=700060",
+    "names": [
+      "Sejong the Great",
+      "朝鲜世宗",
+      "世宗大王",
+      "세종대왕",
+      "Sejong le Grand",
+      "Sejong der Große",
+      "Sejong el Grande",
+      "Sejong, o Grande",
+      "Sejong il Grande",
+      "Седжон Великий",
+      "Sejong yang Agung"
+    ]
+  },
+  {
+    "year": 1533,
+    "lat": 51.483,
+    "lon": 0.006,
+    "source": "https://www.royal.uk/elizabeth-i",
+    "names": [
+      "Elizabeth I",
+      "伊丽莎白一世",
+      "エリザベス1世",
+      "엘리자베스 1세",
+      "Élisabeth Ire",
+      "Elisabeth I.",
+      "Isabel I",
+      "Isabel I",
+      "Elisabetta I",
+      "Елизавета I",
+      "Elizabeth I"
+    ]
+  },
+  {
+    "year": 1543,
+    "lat": 34.957,
+    "lon": 137.159,
+    "source": "https://www.mlit.go.jp/tagengo-db/en/R3-00687.html",
+    "names": [
+      "Tokugawa Ieyasu",
+      "德川家康",
+      "徳川家康",
+      "도쿠가와 이에야스",
+      "Tokugawa Ieyasu",
+      "Tokugawa Ieyasu",
+      "Tokugawa Ieyasu",
+      "Tokugawa Ieyasu",
+      "Tokugawa Ieyasu",
+      "Токугава Иэясу",
+      "Tokugawa Ieyasu"
+    ]
+  },
+  {
+    "year": 1712,
+    "lat": 46.201,
+    "lon": 6.147,
+    "source": "https://plato.stanford.edu/entries/rousseau/",
+    "names": [
+      "Jean-Jacques Rousseau",
+      "让-雅克·卢梭",
+      "ジャン＝ジャック・ルソー",
+      "장자크 루소",
+      "Jean-Jacques Rousseau",
+      "Jean-Jacques Rousseau",
+      "Jean-Jacques Rousseau",
+      "Jean-Jacques Rousseau",
+      "Jean-Jacques Rousseau",
+      "Жан-Жак Руссо",
+      "Jean-Jacques Rousseau"
+    ]
+  },
+  {
+    "year": 1724,
+    "lat": 54.71,
+    "lon": 20.51,
+    "source": "https://plato.stanford.edu/entries/kant/",
+    "names": [
+      "Immanuel Kant",
+      "伊曼努尔·康德",
+      "イマヌエル・カント",
+      "이마누엘 칸트",
+      "Emmanuel Kant",
+      "Immanuel Kant",
+      "Immanuel Kant",
+      "Immanuel Kant",
+      "Immanuel Kant",
+      "Иммануил Кант",
+      "Immanuel Kant"
+    ]
+  },
+  {
+    "year": 1732,
+    "lat": 38.183,
+    "lon": -76.918,
+    "source": "https://www.nps.gov/articles/000/george-washington-s-birthday.htm",
+    "names": [
+      "George Washington",
+      "乔治·华盛顿",
+      "ジョージ・ワシントン",
+      "조지 워싱턴",
+      "George Washington",
+      "George Washington",
+      "George Washington",
+      "George Washington",
+      "George Washington",
+      "Джордж Вашингтон",
+      "George Washington"
+    ]
+  },
+  {
+    "year": 1759,
+    "lat": 51.519,
+    "lon": -0.074,
+    "source": "https://plato.stanford.edu/entries/wollstonecraft/",
+    "names": [
+      "Mary Wollstonecraft",
+      "玛丽·沃斯通克拉夫特",
+      "メアリ・ウルストンクラフト",
+      "메리 울스턴크래프트",
+      "Mary Wollstonecraft",
+      "Mary Wollstonecraft",
+      "Mary Wollstonecraft",
+      "Mary Wollstonecraft",
+      "Mary Wollstonecraft",
+      "Мэри Уолстонкрафт",
+      "Mary Wollstonecraft"
+    ]
+  },
+  {
+    "year": 1769,
+    "lat": 41.918,
+    "lon": 8.739,
+    "source": "https://www.napoleon.org/histoire-des-2-empires/biographies/napoleon-ier-1769-1821-empereur",
+    "names": [
+      "Napoleon Bonaparte",
+      "拿破仑·波拿巴",
+      "ナポレオン・ボナパルト",
+      "나폴레옹 보나파르트",
+      "Napoléon Bonaparte",
+      "Napoleon Bonaparte",
+      "Napoleón Bonaparte",
+      "Napoleão Bonaparte",
+      "Napoleone Bonaparte",
+      "Наполеон Бонапарт",
+      "Napoleon Bonaparte"
+    ]
+  },
+  {
+    "year": 1778,
+    "lat": -29.469,
+    "lon": -56.818,
+    "source": "https://www.argentina.gob.ar/node/434606",
+    "names": [
+      "José de San Martín",
+      "何塞·德·圣马丁",
+      "ホセ・デ・サン＝マルティン",
+      "호세 데 산마르틴",
+      "José de San Martín",
+      "José de San Martín",
+      "José de San Martín",
+      "José de San Martín",
+      "José de San Martín",
+      "Хосе де Сан-Мартин",
+      "José de San Martín"
+    ]
+  },
+  {
+    "year": 1783,
+    "lat": 10.505,
+    "lon": -66.914,
+    "source": "https://www.miamibeachfl.gov/miami-beach-celebrates-simon-bolivar-y-las-americas-day/",
+    "names": [
+      "Simón Bolívar",
+      "西蒙·玻利瓦尔",
+      "シモン・ボリバル",
+      "시몬 볼리바르",
+      "Simón Bolívar",
+      "Simón Bolívar",
+      "Simón Bolívar",
+      "Simón Bolívar",
+      "Simón Bolívar",
+      "Симон Боливар",
+      "Simón Bolívar"
+    ]
+  },
+  {
+    "year": 1806,
+    "lat": 17.317,
+    "lon": -96.493,
+    "source": "https://www.gob.mx/inafed/es/articulos/213-aniversario-del-natalicio-de-benito-juarez-194861",
+    "names": [
+      "Benito Juárez",
+      "贝尼托·胡亚雷斯",
+      "ベニート・フアレス",
+      "베니토 후아레스",
+      "Benito Juárez",
+      "Benito Juárez",
+      "Benito Juárez",
+      "Benito Juárez",
+      "Benito Juárez",
+      "Бенито Хуарес",
+      "Benito Juárez"
+    ]
+  },
+  {
+    "year": 1809,
+    "lat": 37.531,
+    "lon": -85.737,
+    "source": "https://www.nps.gov/people/abraham-lincoln.htm",
+    "names": [
+      "Abraham Lincoln",
+      "亚伯拉罕·林肯",
+      "エイブラハム・リンカーン",
+      "에이브러햄 링컨",
+      "Abraham Lincoln",
+      "Abraham Lincoln",
+      "Abraham Lincoln",
+      "Abraham Lincoln",
+      "Abraham Lincoln",
+      "Авраам Линкольн",
+      "Abraham Lincoln"
+    ]
+  },
+  {
+    "year": 1817,
+    "lat": 28.652,
+    "lon": 77.23,
+    "source": "https://www.ssuet.edu.pk/about-us/sir-syed-ahmed-khan/",
+    "names": [
+      "Syed Ahmad Khan",
+      "赛义德·艾哈迈德·汗",
+      "サイイド・アフマド・ハーン",
+      "사이드 아흐마드 칸",
+      "Syed Ahmad Khan",
+      "Syed Ahmad Khan",
+      "Syed Ahmad Khan",
+      "Syed Ahmad Khan",
+      "Syed Ahmad Khan",
+      "Саид Ахмад-хан",
+      "Syed Ahmad Khan"
+    ]
+  },
+  {
+    "year": 1818,
+    "lat": 49.753,
+    "lon": 6.636,
+    "source": "https://www.trier.de/leben-in-trier/stadtportrait/geschichte/trierer-persoenlichkeiten/karl-marx/8471.Karl-Marx---Biografische-Stationen.html",
+    "names": [
+      "Karl Marx",
+      "卡尔·马克思",
+      "カール・マルクス",
+      "카를 마르크스",
+      "Karl Marx",
+      "Karl Marx",
+      "Karl Marx",
+      "Karl Marx",
+      "Karl Marx",
+      "Карл Маркс",
+      "Karl Marx"
+    ]
+  },
+  {
+    "year": 1820,
+    "lat": 43.77,
+    "lon": 11.255,
+    "source": "https://www.florence-nightingale.co.uk/spotlight-on-embley-park/",
+    "names": [
+      "Florence Nightingale",
+      "弗洛伦斯·南丁格尔",
+      "フローレンス・ナイチンゲール",
+      "플로렌스 나이팅게일",
+      "Florence Nightingale",
+      "Florence Nightingale",
+      "Florence Nightingale",
+      "Florence Nightingale",
+      "Florence Nightingale",
+      "Флоренс Найтингейл",
+      "Florence Nightingale"
+    ]
+  },
+  {
+    "year": 1828,
+    "lat": 46.204,
+    "lon": 6.146,
+    "source": "https://www.icrc.org/sites/default/files/external/doc/en/assets/files/other/icrc_002_0939.pdf#page=11",
+    "names": [
+      "Henry Dunant",
+      "亨利·杜南",
+      "アンリ・デュナン",
+      "앙리 뒤낭",
+      "Henry Dunant",
+      "Henry Dunant",
+      "Henry Dunant",
+      "Henry Dunant",
+      "Henry Dunant",
+      "Анри Дюнан",
+      "Henry Dunant"
+    ]
+  },
+  {
+    "year": 1831,
+    "lat": 18.109,
+    "lon": 73.963,
+    "source": "https://cdnbbsr.s3waas.gov.in/s33837a451cd0abc5ce4069304c5442c87/uploads/2024/11/20241126690139104.pdf#page=21",
+    "names": [
+      "Savitribai Phule",
+      "萨维特里拜·普勒",
+      "サヴィトリバイ・プレー",
+      "사비트리바이 풀레",
+      "Savitribai Phule",
+      "Savitribai Phule",
+      "Savitribai Phule",
+      "Savitribai Phule",
+      "Savitribai Phule",
+      "Савитрибай Пхуле",
+      "Savitribai Phule"
+    ]
+  },
+  {
+    "year": 1835,
+    "lat": 34.694,
+    "lon": 135.488,
+    "source": "https://www.keio.ac.jp/en/about/public-relations/stainedglass-1995-2010/195/",
+    "names": [
+      "Fukuzawa Yukichi",
+      "福泽谕吉",
+      "福澤諭吉",
+      "후쿠자와 유키치",
+      "Fukuzawa Yukichi",
+      "Fukuzawa Yukichi",
+      "Fukuzawa Yukichi",
+      "Fukuzawa Yukichi",
+      "Fukuzawa Yukichi",
+      "Фукудзава Юкити",
+      "Fukuzawa Yukichi"
+    ]
+  },
+  {
+    "year": 1853,
+    "lat": 23.13,
+    "lon": -82.354,
+    "source": "https://americanart.si.edu/exhibitions/chicano-graphics/online/changemakers/jose-marti",
+    "names": [
+      "José Martí",
+      "何塞·马蒂",
+      "ホセ・マルティ",
+      "호세 마르티",
+      "José Martí",
+      "José Martí",
+      "José Martí",
+      "José Martí",
+      "José Martí",
+      "Хосе Марти",
+      "José Martí"
+    ]
+  },
+  {
+    "year": 1858,
+    "lat": 53.46,
+    "lon": -2.25,
+    "source": "https://www.parliament.uk/globalassets/documents/commons-committees/works-of-art/Reports-and-associated-documents/Donald-Insall-Planning-Report-on-Memorial-to-Emmeline-and-Christabel-Pankhurst-2018.pdf#page=9",
+    "names": [
+      "Emmeline Pankhurst",
+      "埃米琳·潘克赫斯特",
+      "エメリン・パンクハースト",
+      "에멀린 팽크허스트",
+      "Emmeline Pankhurst",
+      "Emmeline Pankhurst",
+      "Emmeline Pankhurst",
+      "Emmeline Pankhurst",
+      "Emmeline Pankhurst",
+      "Эммелин Панкхёрст",
+      "Emmeline Pankhurst"
+    ]
+  },
+  {
+    "year": 1860,
+    "lat": 42.375,
+    "lon": -89.634,
+    "source": "https://www.nps.gov/people/jane-addams.htm",
+    "names": [
+      "Jane Addams",
+      "简·亚当斯",
+      "ジェーン・アダムズ",
+      "제인 애덤스",
+      "Jane Addams",
+      "Jane Addams",
+      "Jane Addams",
+      "Jane Addams",
+      "Jane Addams",
+      "Джейн Аддамс",
+      "Jane Addams"
+    ]
+  },
+  {
+    "year": 1861,
+    "lat": 14.214,
+    "lon": 121.167,
+    "source": "https://www.nationalmuseum.gov.ph/2021/12/27/jose-rizal-day/",
+    "names": [
+      "José Rizal",
+      "何塞·黎刹",
+      "ホセ・リサール",
+      "호세 리살",
+      "José Rizal",
+      "José Rizal",
+      "José Rizal",
+      "José Rizal",
+      "José Rizal",
+      "Хосе Рисаль",
+      "José Rizal"
+    ]
+  },
+  {
+    "year": 1866,
+    "lat": 22.445,
+    "lon": 113.537,
+    "source": "https://en.gdfao.gov.cn/2026-02/11/c_1014221.htm",
+    "names": [
+      "Sun Yat-sen",
+      "孙中山",
+      "孫文",
+      "쑨원",
+      "Sun Yat-sen",
+      "Sun Yat-sen",
+      "Sun Yat-sen",
+      "Sun Yat-sen",
+      "Sun Yat-sen",
+      "Сунь Ятсен",
+      "Sun Yat-sen"
+    ]
+  },
+  {
+    "year": 1869,
+    "lat": 21.642,
+    "lon": 69.608,
+    "source": "https://www.gandhismriti.gov.in/more/chronology-mahatma-gandhi",
+    "names": [
+      "Mahatma Gandhi",
+      "圣雄甘地",
+      "マハトマ・ガンディー",
+      "마하트마 간디",
+      "Mahatma Gandhi",
+      "Mahatma Gandhi",
+      "Mahatma Gandhi",
+      "Mahatma Gandhi",
+      "Mahatma Gandhi",
+      "Махатма Ганди",
+      "Mahatma Gandhi"
+    ]
+  },
+  {
+    "year": 1879,
+    "lat": -6.747,
+    "lon": 110.75,
+    "source": "https://esi.kemenbud.go.id/wiki/Kartini",
+    "names": [
+      "Raden Ajeng Kartini",
+      "卡蒂妮",
+      "カルティニ",
+      "카르티니",
+      "Raden Ajeng Kartini",
+      "Raden Ajeng Kartini",
+      "Raden Ajeng Kartini",
+      "Raden Ajeng Kartini",
+      "Raden Ajeng Kartini",
+      "Раден Адженг Картини",
+      "R.A. Kartini"
+    ]
+  },
+  {
+    "year": 1881,
+    "lat": 40.636,
+    "lon": 22.953,
+    "source": "https://tccb.gov.tr/en/m-kemal-ataturk",
+    "names": [
+      "Mustafa Kemal Atatürk",
+      "穆斯塔法·凯末尔·阿塔图尔克",
+      "ムスタファ・ケマル・アタテュルク",
+      "무스타파 케말 아타튀르크",
+      "Mustafa Kemal Atatürk",
+      "Mustafa Kemal Atatürk",
+      "Mustafa Kemal Atatürk",
+      "Mustafa Kemal Atatürk",
+      "Mustafa Kemal Atatürk",
+      "Мустафа Кемаль Ататюрк",
+      "Mustafa Kemal Atatürk"
+    ],
+    "uncertain": true
+  },
+  {
+    "year": 1884,
+    "lat": 40.74,
+    "lon": -73.99,
+    "source": "https://www.fdrlibrary.org/er-facts",
+    "names": [
+      "Eleanor Roosevelt",
+      "埃莉诺·罗斯福",
+      "エレノア・ルーズベルト",
+      "엘리너 루스벨트",
+      "Eleanor Roosevelt",
+      "Eleanor Roosevelt",
+      "Eleanor Roosevelt",
+      "Eleanor Roosevelt",
+      "Eleanor Roosevelt",
+      "Элеонора Рузвельт",
+      "Eleanor Roosevelt"
+    ]
+  },
+  {
+    "year": 1889,
+    "lat": 25.45,
+    "lon": 81.85,
+    "source": "https://www.pib.gov.in/newsite/erelcontent.aspx?lang=2&reg=3&relid=44825",
+    "names": [
+      "Jawaharlal Nehru",
+      "贾瓦哈拉尔·尼赫鲁",
+      "ジャワハルラール・ネルー",
+      "자와할랄 네루",
+      "Jawaharlal Nehru",
+      "Jawaharlal Nehru",
+      "Jawaharlal Nehru",
+      "Jawaharlal Nehru",
+      "Jawaharlal Nehru",
+      "Джавахарлал Неру",
+      "Jawaharlal Nehru"
+    ]
+  },
+  {
+    "year": 1890,
+    "lat": 18.683,
+    "lon": 105.567,
+    "source": "https://www.vietnam.vn/en/chu-tich-ho-chi-minh-anh-sang-dan-duong-cho-dan-toc-viet-nam",
+    "names": [
+      "Hồ Chí Minh",
+      "胡志明",
+      "ホー・チ・ミン",
+      "호찌민",
+      "Hô Chi Minh",
+      "Ho Chi Minh",
+      "Ho Chi Minh",
+      "Ho Chi Minh",
+      "Ho Chi Minh",
+      "Хо Ши Мин",
+      "Ho Chi Minh"
+    ]
+  },
+  {
+    "year": 1891,
+    "lat": 22.555,
+    "lon": 75.76,
+    "source": "https://www.sci.gov.in/centenary-of-dr-b-r-ambedkars-enrolment-as-an-advocate/",
+    "names": [
+      "B. R. Ambedkar",
+      "安贝德卡尔",
+      "アンベードカル",
+      "빔라오 람지 암베드카르",
+      "Bhimrao Ramji Ambedkar",
+      "Bhimrao Ramji Ambedkar",
+      "B. R. Ambedkar",
+      "B. R. Ambedkar",
+      "Bhimrao Ramji Ambedkar",
+      "Бхимрао Рамджи Амбедкар",
+      "B. R. Ambedkar"
+    ]
+  },
+  {
+    "year": 1893,
+    "lat": 27.91,
+    "lon": 112.495,
+    "source": "https://www.enghunan.gov.cn/hneng/Tourism/TourHunan/Xiangtan_1/TouristAttractions_2/202606/t20260624_34011116.html",
+    "names": [
+      "Mao Zedong",
+      "毛泽东",
+      "毛沢東",
+      "마오쩌둥",
+      "Mao Zedong",
+      "Mao Zedong",
+      "Mao Zedong",
+      "Mao Tsé-Tung",
+      "Mao Zedong",
+      "Мао Цзэдун",
+      "Mao Zedong"
+    ]
+  },
+  {
+    "year": 1895,
+    "lat": -35.429,
+    "lon": 173.406,
+    "source": "https://teara.govt.nz/en/biographies/5c32/cooper-whina",
+    "names": [
+      "Whina Cooper",
+      "菲娜·库珀",
+      "フィナ・クーパー",
+      "피나 쿠퍼",
+      "Whina Cooper",
+      "Whina Cooper",
+      "Whina Cooper",
+      "Whina Cooper",
+      "Whina Cooper",
+      "Фина Купер",
+      "Whina Cooper"
+    ]
+  },
+  {
+    "year": 1898,
+    "lat": 33.509,
+    "lon": 119.139,
+    "source": "https://english.huaian.gov.cn/Tourism/Scenic/Sites/content/5e38cfba61421d840161544b261f1a18.html",
+    "names": [
+      "Zhou Enlai",
+      "周恩来",
+      "周恩来",
+      "저우언라이",
+      "Zhou Enlai",
+      "Zhou Enlai",
+      "Zhou Enlai",
+      "Zhou Enlai",
+      "Zhou Enlai",
+      "Чжоу Эньлай",
+      "Zhou Enlai"
+    ]
+  },
+  {
+    "year": 1900,
+    "lat": 7.16,
+    "lon": 3.35,
+    "source": "https://udspace.udel.edu/server/api/core/bitstreams/5b09900f-d638-43c6-81bb-dd406946219e/content#page=105",
+    "names": [
+      "Funmilayo Ransome-Kuti",
+      "丰米拉约·兰索姆-库蒂",
+      "フンミラヨ・ランサム＝クティ",
+      "푼밀라요 랜섬쿠티",
+      "Funmilayo Ransome-Kuti",
+      "Funmilayo Ransome-Kuti",
+      "Funmilayo Ransome-Kuti",
+      "Funmilayo Ransome-Kuti",
+      "Funmilayo Ransome-Kuti",
+      "Фунмилайо Рэнсем-Кути",
+      "Funmilayo Ransome-Kuti"
+    ]
+  },
+  {
+    "year": 1901,
+    "lat": -7.25,
+    "lon": 112.75,
+    "source": "https://www.anri.go.id/publikasi/berita/pameran-binar-bulan-mei-angkat-tema-peringatan-hari-ulang-tahun-presiden-soekarno",
+    "names": [
+      "Sukarno",
+      "苏加诺",
+      "スカルノ",
+      "수카르노",
+      "Soekarno",
+      "Sukarno",
+      "Sukarno",
+      "Sukarno",
+      "Sukarno",
+      "Сукарно",
+      "Soekarno"
+    ]
+  },
+  {
+    "year": 1908,
+    "lat": 48.842,
+    "lon": 2.329,
+    "source": "https://iep.utm.edu/simone-de-beauvoir/",
+    "names": [
+      "Simone de Beauvoir",
+      "西蒙娜·德·波伏瓦",
+      "シモーヌ・ド・ボーヴォワール",
+      "시몬 드 보부아르",
+      "Simone de Beauvoir",
+      "Simone de Beauvoir",
+      "Simone de Beauvoir",
+      "Simone de Beauvoir",
+      "Simone de Beauvoir",
+      "Симона де Бовуар",
+      "Simone de Beauvoir"
+    ]
+  },
+  {
+    "year": 1909,
+    "lat": 4.964,
+    "lon": -2.322,
+    "source": "https://knmp.gov.gh/new/biography-of-osagyefo-dr-kwame-nkrumah/",
+    "names": [
+      "Kwame Nkrumah",
+      "夸梅·恩克鲁玛",
+      "クワメ・エンクルマ",
+      "콰메 은크루마",
+      "Kwame Nkrumah",
+      "Kwame Nkrumah",
+      "Kwame Nkrumah",
+      "Kwame Nkrumah",
+      "Kwame Nkrumah",
+      "Кваме Нкрума",
+      "Kwame Nkrumah"
+    ]
+  },
+  {
+    "year": 1910,
+    "lat": 41.996,
+    "lon": 21.432,
+    "source": "https://www.vatican.va/news_services/liturgy/libretti/2016/20160904-libretto-canonizzazione-teresa-calcutta.pdf#page=5",
+    "names": [
+      "Mother Teresa",
+      "特蕾莎修女",
+      "マザー・テレサ",
+      "테레사 수녀",
+      "Mère Teresa",
+      "Mutter Teresa",
+      "Madre Teresa de Calcuta",
+      "Madre Teresa de Calcutá",
+      "Madre Teresa di Calcutta",
+      "Мать Тереза",
+      "Bunda Teresa"
+    ]
+  },
+  {
+    "year": 1913,
+    "lat": 32.424,
+    "lon": -85.691,
+    "source": "https://www.nps.gov/people/rosa-parks.htm",
+    "names": [
+      "Rosa Parks",
+      "罗莎·帕克斯",
+      "ローザ・パークス",
+      "로자 파크스",
+      "Rosa Parks",
+      "Rosa Parks",
+      "Rosa Parks",
+      "Rosa Parks",
+      "Rosa Parks",
+      "Роза Паркс",
+      "Rosa Parks"
+    ]
+  },
+  {
+    "year": 1917,
+    "lat": 25.456,
+    "lon": 81.865,
+    "source": "https://tamilnaducareerservices.tn.gov.in/Vle/download_master_course_material/261115063#page=7",
+    "names": [
+      "Indira Gandhi",
+      "英迪拉·甘地",
+      "インディラ・ガンディー",
+      "인디라 간디",
+      "Indira Gandhi",
+      "Indira Gandhi",
+      "Indira Gandhi",
+      "Indira Gandhi",
+      "Indira Gandhi",
+      "Индира Ганди",
+      "Indira Gandhi"
+    ]
+  },
+  {
+    "year": 1918,
+    "lat": 30.637,
+    "lon": 30.915,
+    "source": "https://africa.sis.gov.eg/english/figures/politics/mohamed-anwar-sadat/",
+    "names": [
+      "Anwar Sadat",
+      "安瓦尔·萨达特",
+      "アンワル・サダト",
+      "안와르 사다트",
+      "Anouar el-Sadate",
+      "Anwar as-Sadat",
+      "Anwar el-Sadat",
+      "Anwar Sadat",
+      "Anwar al-Sadat",
+      "Анвар Садат",
+      "Anwar Sadat"
+    ]
+  },
+  {
+    "year": 1918,
+    "lat": -28.275,
+    "lon": 153.463,
+    "source": "https://pib.anu.edu.au/biography/bandler-ida-lessing-faith-15982",
+    "names": [
+      "Faith Bandler",
+      "费思·班德勒",
+      "フェイス・バンドラー",
+      "페이스 밴들러",
+      "Faith Bandler",
+      "Faith Bandler",
+      "Faith Bandler",
+      "Faith Bandler",
+      "Faith Bandler",
+      "Фейт Бэндлер",
+      "Faith Bandler"
+    ]
+  },
+  {
+    "year": 1918,
+    "lat": 31.2,
+    "lon": 29.91,
+    "source": "https://sis.gov.eg/en/egypt/egyptian-figures/gamal-abdel-nasser/",
+    "names": [
+      "Gamal Abdel Nasser",
+      "贾迈勒·阿卜杜勒·纳赛尔",
+      "ガマール・アブドゥル＝ナーセル",
+      "가말 압델 나세르",
+      "Gamal Abdel Nasser",
+      "Gamal Abdel Nasser",
+      "Gamal Abdel Nasser",
+      "Gamal Abdel Nasser",
+      "Gamal Abd el-Nasser",
+      "Гамаль Абдель Насер",
+      "Gamal Abdel Nasser"
+    ]
+  },
+  {
+    "year": 1918,
+    "lat": -31.95,
+    "lon": 28.516,
+    "source": "https://www.nelsonmandela.org/biography",
+    "names": [
+      "Nelson Mandela",
+      "纳尔逊·曼德拉",
+      "ネルソン・マンデラ",
+      "넬슨 만델라",
+      "Nelson Mandela",
+      "Nelson Mandela",
+      "Nelson Mandela",
+      "Nelson Mandela",
+      "Nelson Mandela",
+      "Нельсон Мандела",
+      "Nelson Mandela"
+    ]
+  },
+  {
+    "year": 1922,
+    "lat": -1.766,
+    "lon": 33.965,
+    "source": "https://www.ikulu.go.tz/administration/profile/4",
+    "names": [
+      "Julius Nyerere",
+      "朱利叶斯·尼雷尔",
+      "ジュリウス・ニエレレ",
+      "줄리어스 니에레레",
+      "Julius Nyerere",
+      "Julius Nyerere",
+      "Julius Nyerere",
+      "Julius Nyerere",
+      "Julius Nyerere",
+      "Джулиус Ньерере",
+      "Julius Nyerere"
+    ]
+  },
+  {
+    "year": 1925,
+    "lat": -4.076,
+    "lon": 24.551,
+    "source": "https://libguides.northwestern.edu/lumumba",
+    "names": [
+      "Patrice Lumumba",
+      "帕特里斯·卢蒙巴",
+      "パトリス・ルムンバ",
+      "파트리스 루뭄바",
+      "Patrice Lumumba",
+      "Patrice Lumumba",
+      "Patrice Lumumba",
+      "Patrice Lumumba",
+      "Patrice Lumumba",
+      "Патрис Лумумба",
+      "Patrice Lumumba"
+    ]
+  },
+  {
+    "year": 1929,
+    "lat": 33.755,
+    "lon": -84.372,
+    "source": "https://www.nobelprize.org/uploads/2019/01/SpeakersManuscript_Martin_Luther_King_NobelPrizeLessons.pdf#page=1",
+    "names": [
+      "Martin Luther King Jr.",
+      "马丁·路德·金",
+      "マーティン・ルーサー・キング・ジュニア",
+      "마틴 루서 킹 주니어",
+      "Martin Luther King",
+      "Martin Luther King",
+      "Martin Luther King Jr.",
+      "Martin Luther King Jr.",
+      "Martin Luther King",
+      "Мартин Лютер Кинг",
+      "Martin Luther King Jr."
+    ]
+  },
+  {
+    "year": 1931,
+    "lat": -26.863,
+    "lon": 26.665,
+    "source": "https://sahistory.org.za/dated-event/archbishop-mpilo-desmond-tutu-chairman-truth-and-reconciliation-commission-born",
+    "names": [
+      "Desmond Tutu",
+      "德斯蒙德·图图",
+      "デズモンド・ツツ",
+      "데즈먼드 투투",
+      "Desmond Tutu",
+      "Desmond Tutu",
+      "Desmond Tutu",
+      "Desmond Tutu",
+      "Desmond Tutu",
+      "Десмонд Туту",
+      "Desmond Tutu"
+    ]
+  },
+  {
+    "year": 1938,
+    "lat": 6.69,
+    "lon": -1.62,
+    "source": "https://www.un.org/sg/en/formersg/kofi-annan",
+    "names": [
+      "Kofi Annan",
+      "科菲·安南",
+      "コフィー・アナン",
+      "코피 아난",
+      "Kofi Annan",
+      "Kofi Annan",
+      "Kofi Annan",
+      "Kofi Annan",
+      "Kofi Annan",
+      "Кофи Аннан",
+      "Kofi Annan"
+    ]
+  },
+  {
+    "year": 1940,
+    "lat": -0.483,
+    "lon": 36.867,
+    "source": "https://ssec.si.edu/sites/default/files/other/Stories%20of%20Women%20in%20STEM%20Climate%20Health.pdf#page=22",
+    "names": [
+      "Wangari Maathai",
+      "旺加里·马塔伊",
+      "ワンガリ・マータイ",
+      "왕가리 마타이",
+      "Wangari Maathai",
+      "Wangari Maathai",
+      "Wangari Maathai",
+      "Wangari Maathai",
+      "Wangari Maathai",
+      "Вангари Маатаи",
+      "Wangari Maathai"
+    ]
+  },
+  {
+    "year": 1953,
+    "lat": 24.868,
+    "lon": 67.009,
+    "source": "https://www.pips.gov.pk/wp-content/uploads/2026/04/M.Phil-Politics-of-opposition-in-Pakistan-a-study-of-Benazir-Bhutto-by-Waseem-Sarwar.pdf#page=24",
+    "names": [
+      "Benazir Bhutto",
+      "贝娜齐尔·布托",
+      "ベーナズィール・ブットー",
+      "베나지르 부토",
+      "Benazir Bhutto",
+      "Benazir Bhutto",
+      "Benazir Bhutto",
+      "Benazir Bhutto",
+      "Benazir Bhutto",
+      "Беназир Бхутто",
+      "Benazir Bhutto"
+    ]
+  }
+]

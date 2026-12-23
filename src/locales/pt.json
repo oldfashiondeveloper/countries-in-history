@@ -13,7 +13,7 @@
     "claimNote": "A linha tracejada indica aproximadamente a área reivindicada pelos EUA após a compra de 1803 e antes dos tratados de 1818 e 1819. Os limites eram disputados e os povos indígenas mantinham a soberania sobre grande parte do território.",
     "title": "ChronoAtlas",
     "help": "Ajuda e fontes",
-    "search": "Buscar lugares, batalhas, anos…",
+    "search": "Lugar, evento, ano…",
     "layers": "Camadas",
     "language": "Português",
     "home": "Redefinir vista",
@@ -22,7 +22,7 @@
     "fullscreen": "Tela cheia",
     "exit": "Sair da tela cheia",
     "countries": "Entidades políticas",
-    "battles": "Conflitos",
+    "battles": "Eventos",
     "featured": "Eventos em destaque",
     "allBattles": "Ver todos os eventos",
     "time": "Linha do tempo",
@@ -54,7 +54,7 @@
     "pinch": "Use a roda do mouse ou dois dedos para o zoom",
     "mobile": "Arraste para girar · Use dois dedos para o zoom",
     "globe": "Globo histórico interativo. Arraste ou use as setas do teclado para girar. Use os sinais de mais e menos para ajustar o zoom.",
-    "noBattles": "Nenhum evento militar registrado neste ano.",
+    "noBattles": "Não há eventos neste ano.",
     "noResults": "Nenhum resultado encontrado.",
     "suggest": "Explore a história",
     "more": "Ver mais",
@@ -104,21 +104,91 @@
       "Republic of Brazil": "Brasil",
       "Argentine Republic": "Argentina",
       "Republic of Indonesia": "Indonésia",
-      "Kingdom of Spain": "Espanha"
+      "Kingdom of Spain": "Espanha",
+      "29th Army (Song Zheyuan)": "Song Zheyuan",
+      "36th Division (Ma Zhongying)": "Ma Zhongying",
+      "Anhui clique (Duan Qirui)": "Camarilha de Anhui",
+      "Fengtian clique (Zhang Zuolin)": "Camarilha de Fengtian",
+      "Five Provinces (Sun Chuanfang)": "Sun Chuanfang",
+      "Fujian (Li Houji)": "Li Houji",
+      "Guangdong (Chen Jitang)": "Chen Jitang",
+      "Guangdong (Long Jiguang)": "Long Jiguang",
+      "Guangdong army (Chen Jiongming)": "Chen Jiongming",
+      "Guizhou army (Wang Wenhua)": "Wang Wenhua",
+      "Guizhou army (Yuan Zuming)": "Yuan Zuming",
+      "Guominjun (Feng Yuxiang)": "Feng Yuxiang",
+      "Hexi Corridor (Ma Buqing)": "Ma Buqing",
+      "Hunan (Tan Yankai)": "Tan Yankai",
+      "Hunan (Tang Shengzhi)": "Tang Shengzhi",
+      "Hunan (Zhang Jingyao)": "Zhang Jingyao",
+      "Hunan (Zhao Hengti)": "Zhao Hengti",
+      "Jiaodong (Liu Zhennian)": "Liu Zhennian",
+      "Khotan (Ma Hushan)": "Ma Hushan",
+      "New Guangxi clique (Li Zongren and Bai Chongxi)": "Nova camarilha de Guangxi",
+      "Ninghai Army (Ma Qi)": "Ma Qi",
+      "Ningxia (Ma Fuxiang)": "Ma Fuxiang",
+      "Ningxia (Ma Hongbin)": "Ma Hongbin",
+      "Ningxia (Ma Hongkui)": "Ma Hongkui",
+      "Northeastern Army (Zhang Xueliang)": "Zhang Xueliang",
+      "Old Guangxi clique (Lu Rongting)": "Antiga camarilha de Guangxi",
+      "Qinghai (Ma Bufang)": "Ma Bufang",
+      "Qinghai (Ma Lin)": "Ma Lin",
+      "Shandong (Han Fuju)": "Han Fuju",
+      "Shandong (Zhang Zongchang)": "Zhang Zongchang",
+      "Shanxi clique (Yan Xishan)": "Camarilha de Shanxi",
+      "Sichuan (Deng Xihou)": "Deng Xihou",
+      "Sichuan (Liu Chengxun)": "Liu Chengxun",
+      "Sichuan (Liu Wenhui)": "Liu Wenhui",
+      "Sichuan (Liu Xiang)": "Liu Xiang",
+      "Sichuan (Tian Songyao)": "Tian Songyao",
+      "Sichuan (Xiong Kewu)": "Xiong Kewu",
+      "Sichuan (Yang Sen)": "Yang Sen",
+      "Suiyuan (Fu Zuoyi)": "Fu Zuoyi",
+      "Tongzi clique (Mao Guangxiang)": "Mao Guangxiang",
+      "Tongzi clique (Wang Jialie)": "Wang Jialie",
+      "Tongzi clique (You Guocai)": "You Guocai",
+      "Tongzi clique (Zhou Xicheng)": "Zhou Xicheng",
+      "Xikang (Liu Wenhui)": "Liu Wenhui",
+      "Xingyi clique (Liu Xianshi)": "Camarilha de Xingyi",
+      "Xinjiang (Jin Shuren)": "Jin Shuren",
+      "Xinjiang (Sheng Shicai)": "Sheng Shicai",
+      "Xinjiang (Yang Zengxin)": "Yang Zengxin",
+      "Yunnan clique (Gu Pinzhen)": "Gu Pinzhen",
+      "Yunnan clique (Long Yun)": "Long Yun",
+      "Yunnan clique (Lu Han)": "Lu Han",
+      "Yunnan clique (Tang Jiyao)": "Tang Jiyao",
+      "Zhejiang (Lu Yongxiang)": "Lu Yongxiang",
+      "Zhili clique (Cao Kun and Wu Peifu)": "Camarilha de Zhili"
     },
-    "changes": "Mudanças territoriais"
+    "changes": "Mudanças territoriais",
+    "milestone": "Marco histórico",
+    "uncertain": "Data estimada",
+    "estimateNote": "O local é tradicional. O intervalo indica as possíveis datas de um único evento.",
+    "astronomy": "Anos astronômicos",
+    "calendarNote": "O ano 1 a.C. precede 1 d.C. Em astronomia, 1 a.C. é 0 e 2 a.C. é −1.",
+    "warlord": "Área de influência militar",
+    "warlordNote": "Controle militar regional aproximado na China. Guarnições, alianças e administração civil podiam divergir.",
+    "core": "Núcleo aproximado",
+    "culture": "Área cultural",
+    "coreNote": "Centro documentado e arredores. Datas e limites incertos. As comunidades podem existir além desta área ou período.",
+    "disputed": "Territórios em disputa",
+    "parties": "Partes envolvidas",
+    "administrator": "Administração",
+    "disputeNote": "As hachuras mostram reivindicações sobrepostas. O mapa e a ordem das partes não expressam juízo de soberania. A administração pode variar dentro da área.",
+    "birth": "Nascimentos de destaque",
+    "birthTitle": "Nascimento de {name}"
   },
   "info": {
-    "title": "ChronoAtlas — Mapa interativo da história mundial",
-    "heading": "Mapa interativo da história mundial",
+    "title": "História dos países no mapa interativo | ChronoAtlas",
+    "heading": "História dos países no mapa interativo",
     "faq": "Perguntas frequentes e fontes",
     "explore": "Explore batalhas importantes",
     "top": "Voltar ao globo",
-    "desc": "Veja em um globo 3D como as fronteiras mudaram de 3400 a.C. a 2024 d.C. Pesquise entre {polities} nomes de entidades políticas históricas e {count} guerras, campanhas e batalhas.",
+    "desc": "Explore num globo 3D a história dos países de 3400 a.C. a 2024, com {polities} entidades e regiões e {count} batalhas e acontecimentos.",
     "items": [
       [
         "Como usar o globo e a linha do tempo?",
-        "Arraste para girar o globo. Para ajustar o zoom, junte ou afaste dois dedos na tela sensível ao toque ou no trackpad do Mac, ou use a roda do mouse. Selecione um ano para ir até ele. Na velocidade 1×, cada ano dura 0,4 segundo. A linha do tempo pula o ano zero. Em intervalos mais curtos, o espaço entre os anos é uniforme."
+        "Arraste para girar o globo. Para ajustar o zoom, junte ou afaste dois dedos na tela sensível ao toque ou no trackpad do Mac, ou use a roda do mouse. Selecione um ano para ir até ele. Na velocidade 1×, cada ano dura 0,4 segundo. A linha do tempo pula o ano zero. Em intervalos mais curtos, o espaço entre os anos é uniforme. O ano 1 a.C. precede 1 d.C. Em astronomia, 1 a.C. é 0 e 2 a.C. é −1."
       ],
       [
         "De onde vêm as fronteiras?",
@@ -126,7 +196,7 @@
       ],
       [
         "Qual é a precisão das fronteiras?",
-        "Algumas fronteiras permanecem no mapa por décadas. As lacunas refletem a falta de dados. Fronteiras antigas, zonas de ocupação e reivindicações territoriais são aproximadas. O mapa não toma partido em questões de soberania."
+        "Algumas fronteiras permanecem no mapa por décadas. As lacunas refletem a falta de dados. Fronteiras antigas, zonas de ocupação e reivindicações territoriais são aproximadas. O mapa não toma partido em questões de soberania. Os pontos indicam áreas de influência ou centros culturais aproximados. Consulte as {regional} e os mapas de {atlas}."
       ],
       [
         "Quais são as diferenças em relação ao GeaCron?",
@@ -138,7 +208,7 @@
       ],
       [
         "Por que alguns marcadores não aparecem?",
-        "As espadas vermelhas cruzadas indicam conflitos. Aproxime o mapa para separar marcadores próximos ou abra a lista para ver todos os eventos do ano. As bandeiras azuis indicam transferências, tratados e uniões. Um livro dourado indica um relato épico."
+        "As espadas vermelhas cruzadas indicam conflitos. Aproxime o mapa para separar marcadores próximos ou abra a lista para ver todos os eventos do ano. As bandeiras azuis indicam transferências, tratados e uniões. Um livro dourado indica um relato épico. Estrelas turquesa indicam marcos políticos, religiosos, científicos e culturais. A camada é independente das batalhas. Os retratos em violeta marcam os locais de nascimento de figuras importantes. Selecione uma área hachurada para ver as partes envolvidas e as fontes."
       ],
       [
         "Onde encontro o código e a licença?",
@@ -147,12 +217,17 @@
       [
         "Quem criou o relevo e as estrelas?",
         "O relevo usa dados de domínio público de {land} com cores ajustadas. As estrelas vêm de Deep Star Maps 2020, de Ernie Wright, {sky}."
+      ],
+      [
+        "O que fazer se encontrar um erro?",
+        "Agradecemos as correções. Edite os dados ou o código em {repo} no GitHub e envie um pull request (PR). Indique o ano, o local e uma fonte confiável para facilitar a verificação."
       ]
     ],
     "study": "artigo científico",
     "method": "metodologia",
     "dependencies": "componentes de terceiros",
-    "more": "Mais batalhas"
+    "more": "Mais batalhas",
+    "regional": "fontes regionais"
   },
   "summaries": {
     "Q38789": "No verão de 1942, as tropas alemãs avançaram sobre Stalingrado, às margens do Volga. Os soviéticos resistiram nas ruas e cercaram os invasores, cujas últimas unidades se renderam em fevereiro de 1943.",

@@ -9,6 +9,8 @@ import { gunzipSync, strFromU8 } from 'fflate'
 import { loadBorderIndex, loadBorders } from '../scripts/borders-loader'
 import {
   active,
+  serial,
+  calendar,
   stepYear,
   byRank,
   byArea,
@@ -33,11 +35,14 @@ import {
   range,
   yearText,
   parseDate,
+  astronomical,
+  setAstronomical,
+  displayYear,
 } from './i18n'
 import { btn, layout } from './layout'
 import { icon as i } from './icons'
-import { isClaim, type Claim } from './claim'
-import { languages, prefix, tag, locales } from './languages'
+import { isClaim, isDispute, type Claim } from './claim'
+import { dateLabel, languages, prefix, tag, locales } from './languages'
 import { timeline } from './timeline'
 import { download } from './download'
 import { createGlobe } from './globe'
@@ -54,7 +59,8 @@ const progress = $('progress'),
   menu = $('menu')
 const tip = $('tooltip')
 const params = new URLSearchParams(location.search)
-const parsed = Number(params.get('year'))
+const inputYear = params.get('year')
+const parsed = astronomical && inputYear?.trim() ? calendar(Number(inputYear)) : Number(inputYear)
 let year = Number.isInteger(parsed) && parsed >= first && parsed <= last && parsed !== 0 ? parsed : 1942
 let index: BorderEntry[] = [],
   borders: Border[] = [],
@@ -68,8 +74,17 @@ let selected: Battle | Border | null = null
 let ticket = 0
 const track = timeline(atlas, year, (y) => void setYear(y))
 const nameOf = (e: Battle | BorderEntry) => ('year' in e ? eventName(e) : label(e))
+const participant = (key: string) => names['_dispute:' + key] || key
 const eventIcon = (e: Battle) =>
-  e.kind === 'legend' ? 'BookOpen' : e.kind === 'transfer' ? 'Flag' : 'Swords'
+  e.kind === 'birth'
+    ? 'UserRound'
+    : e.kind === 'milestone'
+      ? 'Star'
+      : e.kind === 'legend'
+        ? 'BookOpen'
+        : e.kind === 'transfer'
+          ? 'Flag'
+          : 'Swords'
 const yearsOf = (e: Battle | BorderEntry) => ('year' in e ? range(e.year, e.end) : range(e.from, e.to))
 const valid = (n: number) => n !== 0 && n >= first && n <= last
 const getJson = async (path: string) => {
@@ -95,16 +110,27 @@ function syncUrl() {
   )
     return
   url.pathname = root + prefix(lang)
-  url.searchParams.set('year', String(year))
+  url.searchParams.set('year', String(displayYear(year)))
+  if (astronomical) url.searchParams.set('calendar', 'astro')
+  else url.searchParams.delete('calendar')
   url.searchParams.delete('battle')
+  url.searchParams.delete('event')
   url.searchParams.delete('polity')
-  if (selected) url.searchParams.set('year' in selected ? 'battle' : 'polity', String(selected.id))
+  if (selected)
+    url.searchParams.set(
+      'year' in selected
+        ? selected.kind === 'milestone' || selected.kind === 'birth'
+          ? 'event'
+          : 'battle'
+        : 'polity',
+      String(selected.id),
+    )
   history.replaceState(null, '', url)
 }
 function updateSummary() {
   $('era').textContent = era(year)
-  $('suffix').textContent = year < 0 ? t.bce : t.ce
-  $('year').querySelector('strong')!.textContent = String(Math.abs(year))
+  $('suffix').textContent = astronomical ? '' : year < 0 ? t.bce : t.ce
+  $('year').querySelector('strong')!.textContent = String(astronomical ? serial(year) : Math.abs(year))
   $('year').setAttribute('aria-label', t.year + ' · ' + yearText(year))
   $('total').textContent = String(borders.length + visibleClaims().length)
   $('count').textContent = String(events.length)
@@ -113,7 +139,7 @@ function updateSummary() {
       .slice(0, 3)
       .map(
         (e, j) =>
-          `<button data-pick="${j}"><span class="pin">${i(eventIcon(e), 15)}</span><span>${esc(eventName(e))}</span>${i('ChevronRight', 15)}</button>`,
+          `<button data-pick="${j}"><span class="pin ${e.kind || 'battle'}">${i(eventIcon(e), 15)}</span><span>${esc(eventName(e))}</span>${i('ChevronRight', 15)}</button>`,
       )
       .join('') || '<p>' + t.noBattles + '</p>'
   $('view-all').hidden = !events.length
@@ -140,8 +166,8 @@ async function setYear(target: number, initial = false) {
   const rows = index.filter((entry) => active(entry, year))
   const unchanged = borders.length === rows.length && borders.every((b) => active(b, year))
   if (!initial) syncUrl()
-  $('year').querySelector('strong')!.textContent = String(Math.abs(year))
-  $('suffix').textContent = year < 0 ? t.bce : t.ce
+  $('year').querySelector('strong')!.textContent = String(astronomical ? serial(year) : Math.abs(year))
+  $('suffix').textContent = astronomical ? '' : year < 0 ? t.bce : t.ce
   const disabled = ['map', 'battles', 'countries', 'key', 'mobile-events']
   let timeout = 0
   try {
@@ -189,17 +215,42 @@ function jump() {
   openDialog(`<form class="year-form"><h2>${t.year}${btn('dismiss', 'X', t.close)}</h2>
     <div><input type="number" id="typed" min="1" max="3400" value="${Math.abs(year)}" aria-label="${t.hour}" inputmode="numeric" required>
     <select id="bc" aria-label="${t.time}"><option value="1">${t.ce}</option><option value="-1" ${year < 0 ? 'selected' : ''}>${t.bce}</option></select>
-    <button class="gold">${t.go}</button></div><p id="error" role="alert">${yearText(first)} — ${yearText(last)}</p></form>`)
+    <button class="gold">${t.go}</button></div><p id="error" role="alert"></p>
+    <label class="calendar-mode"><input type="checkbox" id="astro" ${astronomical ? 'checked' : ''}> ${t.astronomy}</label>
+    <p>${t.calendarNote}</p></form>`)
   $<HTMLButtonElement>('dismiss').type = 'button'
-  $<HTMLInputElement>('typed').select()
+  const typed = $<HTMLInputElement>('typed')
+  const bc = $<HTMLSelectElement>('bc')
+  const astro = $<HTMLInputElement>('astro')
+  function refresh(value: number) {
+    const mode = astro.checked
+    typed.min = mode ? String(serial(first)) : '1'
+    typed.max = mode ? String(last) : String(-first)
+    typed.inputMode = mode ? 'text' : 'numeric'
+    typed.value = String(mode ? serial(value) : Math.abs(value))
+    bc.hidden = mode
+    bc.value = value < 0 ? '-1' : '1'
+    $('error').textContent = mode ? serial(first) + ' — ' + last : rangeLabel()
+  }
+  const rangeLabel = () => dateLabel(lang, first, t.bce) + ' — ' + dateLabel(lang, last, t.bce)
+  refresh(year)
+  astro.onchange = () => {
+    const n = typed.valueAsNumber
+    const entered = astro.checked ? n * Number(bc.value) : calendar(n)
+    refresh(valid(entered) ? entered : year)
+  }
+  typed.select()
   dialog.querySelector('form')!.onsubmit = (e) => {
     e.preventDefault()
-    const n = +$<HTMLInputElement>('typed').value * +$<HTMLSelectElement>('bc').value
+    const n = astro.checked ? calendar(typed.valueAsNumber) : typed.valueAsNumber * Number(bc.value)
     if (!Number.isInteger(n) || !valid(n)) {
       $('error').textContent = t.yearError
       return
     }
     dialog.close()
+    setAstronomical(astro.checked)
+    track.drawTicks()
+    searchFields.clear()
     void setYear(n)
   }
 }
@@ -209,9 +260,22 @@ const normalize = (s: string) =>
     .toLowerCase()
     .replace(/[\u0300-\u036f]/g, '')
     .trim()
+declare const __REGIONAL_ALIASES__: Record<string, string>
+const regionalAliases = __REGIONAL_ALIASES__
 const searchFields = new Map<Battle | BorderEntry, string>()
 function topic(e: Battle) {
   const key = e.collection ?? ''
+  if (key.startsWith('warlords_')) return topics.warlords
+  if (e.kind === 'birth') return t.birth + ' ' + ((topics as Record<string, string>)[key] || '')
+  if (e.kind === 'milestone') {
+    const prophet = key === 'milestones_prophet' || e.id === 'H07bf53128602'
+    return [
+      topics.milestones,
+      t.milestone,
+      prophet ? topics.prophet : '',
+      prophet || key === 'milestones_islam' ? topics.islam : '',
+    ].join(' ')
+  }
   if (key.startsWith('rome_') || /Punic War|Gallic War|Roman conquest|Dacian War/.test(e.war)) {
     const period = /Punic War/.test(e.war) ? 'rome_punic' : e.war === 'Gallic War' ? 'rome_gaul' : key
     return topics.rome + ' ' + ((topics as Record<string, string>)[period] || '')
@@ -252,8 +316,28 @@ function matches(e: Battle | BorderEntry, q: string) {
   if (!searchFields.has(e)) {
     const extras =
       'year' in e
-        ? [eventName(e), topic(e), warName(e), e.war, e.warZh, e.zh, e.wikiZh, e.wiki, e.id, e.year]
-        : [names[e.name], e.wiki, e.qid, label(e, true), e.memberOf]
+        ? [
+            eventName(e),
+            topic(e),
+            warName(e),
+            e.war,
+            e.warZh,
+            e.zh,
+            e.wikiZh,
+            e.wiki,
+            e.id,
+            displayYear(e.year),
+          ]
+        : [
+            ...(isDispute(e) ? [...e.parties, ...e.parties.map(participant), t.disputed] : []),
+            names[e.name],
+            regionalAliases[e.name],
+            e.wiki,
+            e.qid,
+            label(e, true),
+            e.memberOf,
+            e.region === 'warlord' ? topics.warlords : '',
+          ]
     searchFields.set(e, normalize([e.name, ...extras].join(' ')))
   }
   return searchFields.get(e)!.includes(q)
@@ -286,7 +370,17 @@ function list(kind: 'search' | 'countries' | 'battles', subset = events, place =
           const year = typeof e === 'number',
             event = !year && 'year' in e
           const title = year ? t.year : nameOf(e)
-          const sub = year ? '' : event ? warName(e) || t[e.kind || 'battle'] : e.id < 0 ? t.claim : t.flag
+          const sub = year
+            ? ''
+            : event
+              ? warName(e) || t[e.kind || 'battle']
+              : isDispute(e)
+                ? t.disputed
+                : e.id < 0
+                  ? t.claim
+                  : e.region
+                    ? t[e.region]
+                    : t.flag
           const time = year ? yearText(e) : yearsOf(e)
           return `<button data-result="${previous + j}">${i(year ? 'CalendarDays' : event ? eventIcon(e) : 'Flag')}<span>${esc(title)}<small>${esc(sub)}</small></span><time>${time}</time>${i('ChevronRight', 15)}</button>`
         })
@@ -401,7 +495,7 @@ function describe(item: Battle | Border) {
     event ? [] : changes.filter((c) => c.from === item.name || c.to === item.name).flatMap((c) => c.ids),
   )
   const northeast =
-    year >= 1946 &&
+    year >= 1945 &&
     year <= 1947 &&
     (event
       ? item.lon > 115 &&
@@ -421,10 +515,14 @@ function describe(item: Battle | Border) {
         : ''
   const detail = (key: string, value: string) => `<div><dt>${key}</dt><dd>${esc(value)}</dd></div>`
   const content = event
-    ? detail(item.kind === 'legend' ? t.traditional : t.hour, yearsOf(item)) +
+    ? detail(item.uncertain ? t.uncertain : item.kind === 'legend' ? t.traditional : t.hour, yearsOf(item)) +
       detail(item.approx ? t.near : t.location, coord(item.lat, 'lat') + ' · ' + coord(item.lon, 'lon'))
     : detail(t.period, yearsOf(item)) +
       detail(t.area, '≈ ' + item.area.toLocaleString('en-US') + ' km²') +
+      (isDispute(item)
+        ? detail(t.parties, item.parties.map(participant).join(' · ')) +
+          (item.administrator ? detail(t.administrator, participant(item.administrator)) : '')
+        : '') +
       (item.memberOf
         ? detail(
             t.part,
@@ -434,16 +532,18 @@ function describe(item: Battle | Border) {
               .join(', '),
           )
         : '')
-  panel.innerHTML = `<div class="panel-top">${i(event ? eventIcon(item) : 'Flag', 16)} ${event ? t[item.kind || 'battle'] : isClaim(item) ? t.claim : t.flag} ${btn('dismiss-panel', 'X', t.close)}</div>
+  panel.innerHTML = `<div class="panel-top">${i(event ? eventIcon(item) : 'Flag', 16)} ${event ? t[item.kind || 'battle'] : isDispute(item) ? t.disputed : isClaim(item) ? t.claim : item.region ? t[item.region] : t.flag} ${btn('dismiss-panel', 'X', t.close)}</div>
     <h2>${esc(nameOf(item))}</h2>${event && warName(item) ? '<div class="war">' + esc(warName(item)) + '</div>' : ''}
     <dl>${content}</dl>
     <div class="related" id="related">${regional.length ? `<button id="regional" type="button">${t.battles} · ${yearText(year)} (${regional.length}) ${i('ChevronRight', 15)}</button>` : ''}</div>
     ${linked.size ? `<div class="related"><button id="changes" type="button">${t.changes} (${linked.size}) ${i('ChevronRight', 15)}</button></div>` : ''}
     ${northeast ? '<p>' + t.northeast + '</p>' : ''}
     ${highlight ? '<p>' + esc(highlight.summary) + '</p>' : ''}
-    ${!event ? '<p>' + (item.id === -1 ? t.claimNote : isClaim(item) ? names._note : t.info) + '</p>' : ''}
+    ${!event ? '<p>' + (item.id === -1 ? t.claimNote : isDispute(item) ? t.disputeNote : isClaim(item) ? names._note : item.region === 'warlord' ? t.warlordNote : item.region ? t.coreNote : t.info) + '</p>' : ''}
     ${event && (item.kind === 'war' || item.kind === 'campaign') ? '<p>' + t.warNote + '</p>' : ''}
+    ${event && item.uncertain && item.end ? '<p>' + t.estimateNote + '</p>' : ''}
     <div class="links">
+    ${!event && item.reference ? link(item.reference, t.source) : ''}
     ${northeast ? link('https://history.state.gov/historicaldocuments/frus1946v09/d497', 'FRUS 1946') + link('https://history.state.gov/historicaldocuments/frus1947v07/d521', 'FRUS 1947') : ''}
     ${korea ? link('https://history.state.gov/historicaldocuments/frus1948v06/d776', 'FRUS 1948') : ''}
     ${(event || isClaim(item)) && item.source ? link(item.source, event && item.kind === 'legend' ? t.traditional : t.source) : ''}
@@ -461,7 +561,8 @@ function describe(item: Battle | Border) {
       )
   if (
     event &&
-    (changes.some((c) => c.ids.includes(item.id)) || (item.kind !== 'war' && item.kind !== 'legend'))
+    (changes.some((c) => c.ids.includes(item.id)) ||
+      (item.kind !== 'war' && item.kind !== 'legend' && item.kind !== 'milestone' && item.kind !== 'birth'))
   )
     void comparison(item, $('related')).catch(() => {})
   if (!event && regional.length) $('regional').onclick = () => list('battles', regional, label(item) + ' · ')
@@ -478,14 +579,14 @@ async function focus(entry: Battle | BorderEntry, fly = true) {
   if ('year' in entry) {
     if (year < entry.year || year > (entry.end ?? entry.year)) if (!(await setYear(entry.year))) return
     selected = entry
-    turnOn('battles')
+    turnOn(entry.kind === 'birth' ? 'births' : entry.kind === 'milestone' ? 'milestones' : 'battles')
   } else {
     if (!active(entry, year)) if (!(await setYear(clamp(year, entry.from, entry.to)))) return
     selected =
       entry.id < 0
         ? (claims.find((c) => c.id === entry.id) ?? null)
         : (borders.find((b) => b.id === entry.id) ?? null)
-    if (entry.id < 0) turnOn('claims')
+    if (entry.id < 0) turnOn(isDispute(entry) ? 'disputes' : 'claims')
     turnOn('political')
   }
   if (!selected) return
@@ -505,7 +606,16 @@ async function focus(entry: Battle | BorderEntry, fly = true) {
     )
   syncUrl()
 }
-const layers = { political: t.political, claims: t.claim, labels: t.labels, battles: t.markers, grid: t.grid }
+const layers = {
+  political: t.political,
+  claims: t.claim,
+  disputes: t.disputed,
+  births: t.birth,
+  labels: t.labels,
+  battles: t.markers,
+  milestones: t.milestone,
+  grid: t.grid,
+}
 type Layer = keyof typeof layers
 const hidden = new Set<Layer>()
 function turnOn(key: Layer) {
@@ -532,7 +642,7 @@ function openMenu(key: 'language' | 'layers') {
       ? Object.entries(layers)
           .map(
             ([k, v]) =>
-              `<button role="switch" aria-checked="${!hidden.has(k as Layer)}" data-layer="${k}">${v}<b></b></button>`,
+              `<button role="switch" aria-checked="${!hidden.has(k as Layer)}" data-layer="${k}">${k === 'births' ? i('UserRound', 15) : k === 'disputes' ? '<span class="hatch"></span>' : k === 'milestones' ? i('Star', 15) : k === 'battles' ? i('Swords', 15) : ''}${v}<b></b></button>`,
           )
           .join('')
       : locales
@@ -636,7 +746,7 @@ async function init() {
   claims = result[3]
   globe = result[4]
   const entry =
-    battles.find((e) => e.id === (params.get('battle') || atlas.dataset.battle)) ??
+    battles.find((e) => e.id === (params.get('event') || params.get('battle') || atlas.dataset.battle)) ??
     [...claims, ...index].find((b) => String(b.id) === params.get('polity'))
   if (entry && !params.has('year')) year = 'year' in entry ? entry.year : entry.from
   if (!(await setYear(year, true))) return

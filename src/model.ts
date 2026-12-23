@@ -12,7 +12,8 @@ export interface Battle {
   end?: number
   approx: boolean
   source?: string
-  kind?: 'battle' | 'siege' | 'war' | 'campaign' | 'transfer' | 'capture' | 'legend'
+  kind?: 'battle' | 'siege' | 'war' | 'campaign' | 'transfer' | 'capture' | 'legend' | 'milestone' | 'birth'
+  uncertain?: boolean
   collection?: string
   war: string
   warZh: string

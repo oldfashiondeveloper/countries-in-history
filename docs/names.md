@@ -1,6 +1,6 @@
 # Simplified Chinese polity names
 
-The [label dictionary](../public/data/names.json) uses names from the [boundary index](../public/data/borders/index.json) as keys. It covers all 1,563 distinct polity names in 11,726 records. Splitting `memberOf` on semicolons yields 45 lookup terms for political groups, alliances and periods. Nine of those terms appear only in that field, bringing the total to 1,572 keys.
+The [label dictionary](../public/data/names.json) uses names from the [boundary index](../public/data/borders/index.json) as keys. It covers all 1,822 distinct polity names in 12,291 records. Splitting `memberOf` on semicolons yields 45 lookup terms for political groups, alliances and periods. Nine of those terms appear only in that field, bringing the total to 1,831 keys.
 
 ## Sources and limitations
 

@@ -25,10 +25,10 @@ assert.deepEqual(await loadBorders(2025), [])
 assert.deepEqual(await loadBorders(-3401), [])
 const index = await loadBorderIndex()
 assert.deepEqual(index, JSON.parse(await readFile(new URL('index.json', directory), 'utf8')))
-assert.equal(index.length, 11726)
-assert.equal(new Set(index.map((r) => r.name)).size, 1563)
+assert.equal(index.length, 12291)
+assert.equal(new Set(index.map((r) => r.name)).size, 1822)
 const years = [...new Set(index.map((r) => r.from))].sort((a, b) => a - b)
-assert.equal(years.length, 612)
+assert.equal(years.length, 695)
 let vertices = 0
 const visited = new Set()
 const outside = []
@@ -57,6 +57,7 @@ for (let year = -3400; year <= 2024; year++) {
           const [x, y] = ring[i],
             [a, b] = ring[i - 1]
           assert.ok(x >= -180 && x <= 180 && y >= -90 && y <= 90 && Math.abs(x - a) < 180)
+          assert.ok(Math.hypot(x - a, y - b) < 0.50002, 'Long arc in ' + row.name)
           signedArea += (x - a) * (y + b)
         }
         assert.ok(ring === polygon[0] ? signedArea > 0 : signedArea < 0)
@@ -65,11 +66,11 @@ for (let year = -3400; year <= 2024; year++) {
   }
 }
 assert.equal(visited.size, index.length)
-assert.equal(vertices, 2920817)
+assert.equal(vertices, 3665587)
 assert.deepEqual(outside, [])
-assert.equal(requests.length, 49)
+assert.equal(requests.length, 66)
 assert.equal(new Set(requests).size, requests.length)
-console.log('Verified 5424 calendar years, 612 snapshots,', visited.size, 'records,', vertices, 'vertices.')
+console.log('Verified 5424 calendar years, 695 start dates,', visited.size, 'records,', vertices, 'vertices.')
 
 // Spot checks against the final browser packs, after all editorial changes.
 for (const [year, lon, lat, expected] of [
@@ -172,6 +173,56 @@ for (const [year, lon, lat, expected] of [
   [1856, -97.52, 35.47, 'United States of America'],
   [1856, -122.33, 47.61, 'United States of America'],
   [1863, -84.39, 33.75, 'Confederate States of America'],
+  [1918, 123.43, 41.8, 'Fengtian clique (Zhang Zuolin)'],
+  [1919, 117, 36.65, 'Anhui clique (Duan Qirui)'],
+  [1922, 117, 36.65, 'Zhili clique (Cao Kun and Wu Peifu)'],
+  [1924, 116.4, 39.9, 'Guominjun (Feng Yuxiang)'],
+  [1925, 118.78, 32.06, 'Five Provinces (Sun Chuanfang)'],
+  [1926, 116.4, 39.9, 'Fengtian clique (Zhang Zuolin)'],
+  [1928, 116.4, 39.9, 'Shanxi clique (Yan Xishan)'],
+  [1930, 112.55, 37.86, 'Shanxi clique (Yan Xishan)'],
+  [1931, 123.43, 41.8, 'Empire of Japan'],
+  [1931, 126.64, 45.75, 'Northeastern Army (Zhang Xueliang)'],
+  [1932, 126.64, 45.75, 'Manchukuo'],
+  [1932, 117.93, 40.97, 'Northeastern Army (Zhang Xueliang)'],
+  [1933, 117.93, 40.97, 'Manchukuo'],
+  [1937, 112.55, 37.86, 'Empire of Japan'],
+  [1945, 123.43, 41.8, 'Republic of China'],
+  [1948, 112.55, 37.86, 'Shanxi clique (Yan Xishan)'],
+  [1949, 112.55, 37.86, "People's Republic of China"],
+  [1949, 103.82, 36.06, "People's Republic of China"],
+  [1949, 110.34, 20.03, 'Republic of China'],
+  [1921, 102.7, 25.05, 'Yunnan clique (Gu Pinzhen)'],
+  [1922, 102.7, 25.05, 'Yunnan clique (Tang Jiyao)'],
+  [1936, 102.7, 25.05, 'Yunnan clique (Long Yun)'],
+  [1920, 113.27, 23.13, 'Guangdong army (Chen Jiongming)'],
+  [1926, 108.31, 22.82, 'New Guangxi clique (Li Zongren and Bai Chongxi)'],
+  [1934, 106.71, 26.58, 'Tongzi clique (Wang Jialie)'],
+  [1930, 106.55, 29.56, 'Sichuan (Liu Xiang)'],
+  [1930, 104.1, 30.6, 'Sichuan (Liu Wenhui)'],
+  [1921, 119.3, 26.08, 'Fujian (Li Houji)'],
+  [1934, 106.27, 38.47, 'Ningxia (Ma Hongkui)'],
+  [1947, 101.78, 36.62, 'Qinghai (Ma Bufang)'],
+  [1935, 79.92, 37.1, 'Khotan (Ma Hushan)'],
+  [1914, 87.62, 43.82, 'Xinjiang (Yang Zengxin)'],
+  [1929, 87.62, 43.82, 'Xinjiang (Jin Shuren)'],
+  [1750, 14.25, -6.27, 'Kingdom of Kongo'],
+  [1750, 22.85, -8.38, 'Kingdom of Lunda'],
+  [1800, 32.58, 0.33, 'Kingdom of Buganda'],
+  [1600, 5.62, 6.34, 'Kingdom of Benin'],
+  [1200, -90.07, 38.66, 'Cahokia'],
+  [1600, -76.7, 37.4, 'Powhatan paramount chiefdom'],
+  [1750, -101, 35, 'Comanchería'],
+  [700, -89.624, 17.222, 'Tikal'],
+  [700, -89.81, 18.105, 'Calakmul'],
+  [1500, -98.24, 19.32, 'Tlaxcala'],
+  [1500, -91.17, 15.024, 'Kʼicheʼ kingdom'],
+  [-2500, -77.52, -10.89, 'Caral–Supe civilization'],
+  [400, -78.99, -8.14, 'Moche culture'],
+  [700, -68.67, -16.55, 'Tiwanaku state'],
+  [700, -74.2, -13.06, 'Wari Empire'],
+  [1492, -74.2, 4.8, 'Bacatá chiefdom'],
+  [1492, -72.1, 19.69, 'Marién chiefdom'],
   [1917, 116.4, 39.9, 'Republic of China'],
   [1942, 87.62, 43.82, 'Xinjiang (Sheng Shicai)'],
   [1949, 21.01, 52.23, 'Republic of Poland'],
@@ -179,6 +230,23 @@ for (const [year, lon, lat, expected] of [
   [1992, 17.11, 48.15, 'Czechoslovakia'],
   [1993, 17.11, 48.15, 'Slovakia'],
   [1998, 114.17, 22.32, "People's Republic of China"],
+  [-2400, 56.75, 23.27, 'Magan (Umm an-Nar culture)'],
+  [-1700, 48.32, 29.44, 'Dilmun (Failaka)'],
+  [-750, 46.41, 14.72, 'Kingdom of Awsan'],
+  [-750, 44.75, 16.167, 'Kingdom of Nashshan'],
+  [-500, 45.76, 14.91, 'Early Qataban'],
+  [-300, 37.92, 26.64, 'Kingdom of Lihyan'],
+  [50, 54.02, 12.59, 'Socotra under Hadhramaut'],
+  [100, 48.34, 14.03, 'Qana (port of Hadhramaut)'],
+  [300, 54.43, 17.04, 'Sumhuram and the frankincense coast'],
+  [570, 39.83, 21.42, 'Quraysh of Mecca'],
+  [570, 39.61, 24.47, 'Yathrib oasis'],
+  [570, 46.71, 24.63, 'Banu Hanifa in Yamama'],
+  ...[-120, -113, -108, -104, -98].flatMap((x) => [
+    [2024, x, 48.96, 'United States of America'],
+    [2024, x, 49.04, 'Canada'],
+  ]),
+  [1795, -91.07, 43.28, 'United States of America'],
   [2024, 46.75, 39.82, 'Republic of Azerbaijan'],
 ]) {
   const entries = await loadBorders(year)

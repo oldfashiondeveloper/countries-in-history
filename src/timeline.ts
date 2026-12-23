@@ -1,5 +1,5 @@
 import { first, last, calendar, serial, stepYear, clamp } from './model'
-import { t, yearText } from './i18n'
+import { t, yearText, astronomical, displayYear } from './i18n'
 import { icon } from './icons'
 
 const globalYears = [first, -2000, -1000, 1, 500, 1000, 1300, 1500, 1700, 1800, 1900, 1950, last]
@@ -37,7 +37,7 @@ export function timeline(el: HTMLElement, year: number, change: (year: number) =
         '" style="left:' +
         (i * 100) / n +
         '%">' +
-        (label ? (value === 1 && t.ce === 'AD' ? 'AD 1' : yearText(value)) : '') +
+        (label ? (!astronomical && value === 1 && t.ce === 'AD' ? 'AD 1' : yearText(value)) : '') +
         '</span>'
       if (i < n && span !== 10)
         for (let j = 1; j < 5; j++) {
@@ -57,8 +57,8 @@ export function timeline(el: HTMLElement, year: number, change: (year: number) =
         labels[j].classList.remove('major')
       } else previous = box.right
     }
-    track.setAttribute('aria-valuemin', String(calendar(bounds[0])))
-    track.setAttribute('aria-valuemax', String(calendar(bounds[n])))
+    track.setAttribute('aria-valuemin', String(displayYear(calendar(bounds[0]))))
+    track.setAttribute('aria-valuemax', String(displayYear(calendar(bounds[n]))))
   }
   function show(next: number) {
     year = next
@@ -67,7 +67,7 @@ export function timeline(el: HTMLElement, year: number, change: (year: number) =
     const i = Math.max(0, bounds.findIndex((b) => b >= index) - 1)
     const fraction = (i + (index - bounds[i]) / (bounds[i + 1] - bounds[i])) / (bounds.length - 1)
     track.style.setProperty('--pos', fraction * 100 + '%')
-    track.setAttribute('aria-valuenow', String(year))
+    track.setAttribute('aria-valuenow', String(displayYear(year)))
     track.setAttribute('aria-valuetext', yearText(year))
     el.querySelector<HTMLButtonElement>('#prev')!.disabled = year === first
     el.querySelector<HTMLButtonElement>('#next')!.disabled = year === last
@@ -146,5 +146,5 @@ export function timeline(el: HTMLElement, year: number, change: (year: number) =
   })
   drawTicks()
   show(year)
-  return { show, pause }
+  return { show, pause, drawTicks }
 }

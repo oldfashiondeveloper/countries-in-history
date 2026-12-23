@@ -1,0 +1,441 @@
+[
+  {
+    "year": -776,
+    "lat": 37.638,
+    "lon": 21.63,
+    "names": [
+      "First recorded Olympic Games",
+      "首次有记录的古代奥运会",
+      "記録に残る最初の古代オリンピック",
+      "기록상 최초의 고대 올림픽",
+      "Premiers Jeux olympiques attestés",
+      "Erste überlieferte Olympische Spiele",
+      "Primeros Juegos Olímpicos documentados",
+      "Primeiros Jogos Olímpicos registrados",
+      "Primi Giochi olimpici documentati",
+      "Первые документированные Олимпийские игры",
+      "Olimpiade pertama yang tercatat"
+    ],
+    "source": "https://www.olympics.com/ioc/faq/history-and-origin-of-the-games/what-is-the-origin-of-the-olympic-games"
+  },
+  {
+    "year": -551,
+    "lat": 35.59,
+    "lon": 117.16,
+    "names": [
+      "Birth of Confucius (traditional date)",
+      "孔子诞生（传统纪年）",
+      "孔子誕生（伝承）",
+      "공자 탄생(전승 연대)",
+      "Naissance de Confucius (date traditionnelle)",
+      "Geburt des Konfuzius (Überlieferung)",
+      "Nacimiento de Confucio (fecha tradicional)",
+      "Nascimento de Confúcio (data tradicional)",
+      "Nascita di Confucio (data tradizionale)",
+      "Рождение Конфуция (по преданию)",
+      "Kelahiran Konfusius (menurut tradisi)"
+    ],
+    "source": "https://plato.stanford.edu/entries/confucius/"
+  },
+  {
+    "year": -196,
+    "lat": 29.85,
+    "lon": 31.25,
+    "names": [
+      "Memphis decree on the Rosetta Stone",
+      "罗塞塔石碑上的孟菲斯法令",
+      "ロゼッタ・ストーンのメンフィス勅令",
+      "로제타석에 새겨진 멤피스 칙령",
+      "Décret de Memphis sur la pierre de Rosette",
+      "Dekret von Memphis auf dem Stein von Rosette",
+      "Decreto de Menfis de la piedra de Rosetta",
+      "Decreto de Mênfis na Pedra de Roseta",
+      "Decreto di Menfi sulla stele di Rosetta",
+      "Мемфисский декрет на Розеттском камне",
+      "Dekret Memphis pada Batu Rosetta"
+    ],
+    "source": "https://www.britishmuseum.org/sites/default/files/2022-10/Hieroglyphs_unlocking_ancient_Egypt_large_print_guide_The_British_Museum.pdf#page=22"
+  },
+  {
+    "year": -6,
+    "lat": 31.704,
+    "lon": 35.207,
+    "names": [
+      "Birth of Jesus in Bethlehem (estimated)",
+      "耶稣诞生于伯利恒（约）",
+      "イエスの誕生（ベツレヘム、推定）",
+      "베들레헴에서 예수 탄생(추정)",
+      "Naissance de Jésus à Bethléem (estimation)",
+      "Geburt Jesu in Bethlehem (geschätzt)",
+      "Nacimiento de Jesús en Belén (fecha estimada)",
+      "Nascimento de Jesus em Belém (estimativa)",
+      "Nascita di Gesù a Betlemme (data stimata)",
+      "Рождение Иисуса в Вифлееме (примерно)",
+      "Kelahiran Yesus di Betlehem (perkiraan)"
+    ],
+    "source": "https://www.britannica.com/biography/Jesus",
+    "end": -4,
+    "uncertain": true
+  },
+  {
+    "year": 79,
+    "lat": 40.822,
+    "lon": 14.426,
+    "names": [
+      "Vesuvius buries Pompeii and Herculaneum",
+      "维苏威火山喷发掩埋庞贝和赫库兰尼姆",
+      "ヴェスヴィオ噴火でポンペイとヘルクラネウム埋没",
+      "베수비오 화산 폭발로 폼페이와 헤르쿨라네움 매몰",
+      "Le Vésuve ensevelit Pompéi et Herculanum",
+      "Der Vesuv verschüttet Pompeji und Herculaneum",
+      "El Vesubio sepulta Pompeya y Herculano",
+      "O Vesúvio soterra Pompeia e Herculano",
+      "Il Vesuvio seppellisce Pompei ed Ercolano",
+      "Везувий погребает Помпеи и Геркуланум",
+      "Letusan Vesuvius mengubur Pompeii dan Herculaneum"
+    ],
+    "source": "https://pompeiisites.org/en/pompeii-and-beyond-en/bound-for-disaster-pompeii-and-herculaneum-2/"
+  },
+  {
+    "year": 622,
+    "lat": 24.47,
+    "lon": 39.61,
+    "names": [
+      "Hijra of Muhammad to Medina",
+      "穆罕默德迁往麦地那",
+      "ムハンマドのメディナ移住（ヒジュラ）",
+      "무함마드의 메디나 이주(헤지라)",
+      "Hégire de Mahomet à Médine",
+      "Hidschra Mohammeds nach Medina",
+      "Hégira de Mahoma a Medina",
+      "Hégira de Maomé para Medina",
+      "Egira di Maometto a Medina",
+      "Хиджра Мухаммеда в Медину",
+      "Hijrah Nabi Muhammad ke Madinah"
+    ],
+    "source": "https://www.metmuseum.org/toah/ht/06/wap.html"
+  },
+  {
+    "year": 1215,
+    "lat": 51.444,
+    "lon": -0.566,
+    "names": [
+      "Magna Carta sealed at Runnymede",
+      "英王在兰尼米德加盖《大宪章》御玺",
+      "ラニーミードでマグナ・カルタに押印",
+      "러니미드에서 마그나 카르타에 날인",
+      "Scellement de la Magna Carta à Runnymede",
+      "Besiegelung der Magna Carta in Runnymede",
+      "Sellado de la Carta Magna en Runnymede",
+      "Aposição do selo na Magna Carta em Runnymede",
+      "Sigillo della Magna Carta a Runnymede",
+      "Скрепление Великой хартии вольностей печатью в Раннимиде",
+      "Pengesahan Magna Carta di Runnymede"
+    ],
+    "source": "https://www.runnymede.gov.uk/discover-history/magna-carta"
+  },
+  {
+    "year": 1455,
+    "lat": 50.0,
+    "lon": 8.27,
+    "names": [
+      "Gutenberg Bible printed in Mainz (c. 1455)",
+      "古腾堡《圣经》在美因茨印成（约1455年）",
+      "マインツでグーテンベルク聖書印刷（1455年頃）",
+      "마인츠에서 구텐베르크 성경 인쇄(1455년경)",
+      "Impression de la Bible de Gutenberg à Mayence (vers 1455)",
+      "Druck der Gutenberg-Bibel in Mainz (um 1455)",
+      "Impresión de la Biblia de Gutenberg en Maguncia (hacia 1455)",
+      "Impressão da Bíblia de Gutenberg em Mainz (c. 1455)",
+      "Stampa della Bibbia di Gutenberg a Magonza (circa 1455)",
+      "Печать Библии Гутенберга в Майнце (ок. 1455 г.)",
+      "Pencetakan Alkitab Gutenberg di Mainz (sekitar 1455)"
+    ],
+    "source": "https://loc.gov/exhibits/bibles/the-gutenberg-bible.html"
+  },
+  {
+    "year": 1517,
+    "lat": 51.87,
+    "lon": 12.64,
+    "names": [
+      "Martin Luther’s Ninety-five Theses",
+      "马丁·路德提出《九十五条论纲》",
+      "ルターの九十五か条の論題",
+      "마르틴 루터의 95개조 반박문",
+      "Les 95 thèses de Martin Luther",
+      "Martin Luthers 95 Thesen",
+      "Las 95 tesis de Martín Lutero",
+      "As 95 teses de Martinho Lutero",
+      "Le 95 tesi di Martin Lutero",
+      "95 тезисов Мартина Лютера",
+      "95 dalil Martin Luther"
+    ],
+    "source": "https://www.wittenberg.de/portal/seiten/thesentuer-i-theses-door-900000269-36670.html"
+  },
+  {
+    "year": 1755,
+    "lat": 38.71,
+    "lon": -9.14,
+    "names": [
+      "Lisbon earthquake and tsunami",
+      "里斯本大地震与海啸",
+      "リスボン地震と津波",
+      "리스본 지진과 쓰나미",
+      "Séisme et tsunami de Lisbonne",
+      "Erdbeben und Tsunami in Lissabon",
+      "Terremoto y tsunami de Lisboa",
+      "Terramoto e tsunami de Lisboa",
+      "Terremoto e maremoto di Lisbona",
+      "Землетрясение и цунами в Лиссабоне",
+      "Gempa dan tsunami Lisboa"
+    ],
+    "source": "https://www.ncei.noaa.gov/products/natural-hazards/tsunamis-earthquakes-volcanoes/tsunamis/travel-time-maps"
+  },
+  {
+    "year": 1796,
+    "lat": 51.69,
+    "lon": -2.46,
+    "names": [
+      "Jenner tests vaccination against smallpox",
+      "詹纳试验牛痘接种预防天花",
+      "ジェンナーの種痘実験",
+      "제너의 천연두 예방 접종 실험",
+      "Jenner expérimente la vaccination antivariolique",
+      "Jenner erprobt die Pockenimpfung",
+      "Jenner ensaya la vacuna contra la viruela",
+      "Jenner testa a vacina contra a varíola",
+      "Jenner sperimenta il vaccino contro il vaiolo",
+      "Дженнер испытывает прививку против оспы",
+      "Jenner menguji vaksinasi cacar"
+    ],
+    "source": "https://www.who.int/emergencies/situations/smallpox/"
+  },
+  {
+    "year": 1815,
+    "lat": -8.25,
+    "lon": 118.0,
+    "names": [
+      "Eruption of Mount Tambora",
+      "坦博拉火山大喷发",
+      "タンボラ山の噴火",
+      "탐보라산 분화",
+      "Éruption du Tambora",
+      "Ausbruch des Tambora",
+      "Erupción del Tambora",
+      "Erupção do Tambora",
+      "Eruzione del Tambora",
+      "Извержение вулкана Тамбора",
+      "Letusan Gunung Tambora"
+    ],
+    "source": "https://www.usgs.gov/observatories/hvo/news/volcano-watch-infamous-mount-tambora-rumbling-again"
+  },
+  {
+    "year": 1863,
+    "lat": 38.898,
+    "lon": -77.04,
+    "names": [
+      "Lincoln issues the Emancipation Proclamation",
+      "林肯颁布《解放奴隶宣言》",
+      "リンカーンの奴隷解放宣言",
+      "링컨의 노예 해방 선언",
+      "Proclamation d’émancipation de Lincoln",
+      "Lincolns Emanzipationsproklamation",
+      "Proclamación de Emancipación de Lincoln",
+      "Proclamação de Emancipação de Lincoln",
+      "Proclama di emancipazione di Lincoln",
+      "Прокламация Линкольна об освобождении рабов",
+      "Proklamasi Emansipasi Lincoln"
+    ],
+    "source": "https://www.archives.gov/milestone-documents/emancipation-proclamation"
+  },
+  {
+    "year": 1903,
+    "lat": 36.017,
+    "lon": -75.67,
+    "names": [
+      "Wright brothers’ first powered airplane flight",
+      "莱特兄弟首次动力飞机飞行",
+      "ライト兄弟の初動力飛行",
+      "라이트 형제의 첫 동력 비행",
+      "Premier vol motorisé des frères Wright",
+      "Erster Motorflug der Brüder Wright",
+      "Primer vuelo a motor de los hermanos Wright",
+      "Primeiro voo motorizado dos irmãos Wright",
+      "Primo volo a motore dei fratelli Wright",
+      "Первый полёт братьев Райт на самолёте с двигателем",
+      "Penerbangan bermesin pertama Wright bersaudara"
+    ],
+    "source": "https://www.nps.gov/articles/wrightflyer.htm"
+  },
+  {
+    "year": 1912,
+    "lat": 32.04,
+    "lon": 118.8,
+    "names": [
+      "Provisional government of the Republic of China in Nanjing",
+      "中华民国临时政府在南京成立",
+      "南京で中華民国臨時政府が成立",
+      "난징에서 중화민국 임시정부 수립",
+      "Gouvernement provisoire de la République de Chine à Nankin",
+      "Provisorische Regierung der Republik China in Nanjing",
+      "Gobierno provisional de la República de China en Nankín",
+      "Governo provisório da República da China em Nanquim",
+      "Governo provvisorio della Repubblica di Cina a Nanchino",
+      "Временное правительство Китайской Республики в Нанкине",
+      "Pemerintah sementara Republik Tiongkok di Nanjing"
+    ],
+    "source": "https://www.cppcc.gov.cn/zxww/xinhai100/jlmg/index.shtml"
+  },
+  {
+    "year": 1930,
+    "lat": 20.89,
+    "lon": 72.8,
+    "names": [
+      "Gandhi breaks the salt law at Dandi",
+      "甘地在丹迪违反盐法",
+      "ガンディーがダンディーで塩法に抵抗",
+      "간디가 단디에서 소금법에 불복",
+      "Gandhi enfreint la loi sur le sel à Dandi",
+      "Gandhi bricht in Dandi das Salzgesetz",
+      "Gandhi desafía la ley de la sal en Dandi",
+      "Gandhi desafia a lei do sal em Dandi",
+      "Gandhi viola la legge sul sale a Dandi",
+      "Ганди нарушает соляной закон в Данди",
+      "Gandhi melanggar hukum garam di Dandi"
+    ],
+    "source": "https://bhuvan-app1.nrsc.gov.in/moe_ncert/help/Dandi_march.pdf#page=2"
+  },
+  {
+    "year": 1945,
+    "lat": 37.78,
+    "lon": -122.42,
+    "names": [
+      "Signing of the United Nations Charter",
+      "《联合国宪章》签署",
+      "国連憲章調印",
+      "유엔 헌장 서명",
+      "Signature de la Charte des Nations unies",
+      "Unterzeichnung der UN-Charta",
+      "Firma de la Carta de las Naciones Unidas",
+      "Assinatura da Carta das Nações Unidas",
+      "Firma della Carta delle Nazioni Unite",
+      "Подписание Устава ООН",
+      "Penandatanganan Piagam PBB"
+    ],
+    "source": "https://www.un.org/en/about-us/un-charter"
+  },
+  {
+    "year": 1948,
+    "lat": 48.862,
+    "lon": 2.288,
+    "names": [
+      "Adoption of the Universal Declaration of Human Rights",
+      "《世界人权宣言》通过",
+      "世界人権宣言の採択",
+      "세계 인권 선언 채택",
+      "Adoption de la Déclaration universelle des droits de l’homme",
+      "Verabschiedung der Allgemeinen Erklärung der Menschenrechte",
+      "Adopción de la Declaración Universal de Derechos Humanos",
+      "Adoção da Declaração Universal dos Direitos Humanos",
+      "Adozione della Dichiarazione universale dei diritti umani",
+      "Принятие Всеобщей декларации прав человека",
+      "Pengesahan Deklarasi Universal Hak Asasi Manusia"
+    ],
+    "source": "https://www.un.org/en/about-us/universal-declaration-of-human-rights"
+  },
+  {
+    "year": 1949,
+    "lat": 39.908,
+    "lon": 116.397,
+    "names": [
+      "Proclamation of the People’s Republic of China",
+      "中华人民共和国成立",
+      "中華人民共和国の成立",
+      "중화인민공화국 수립",
+      "Proclamation de la République populaire de Chine",
+      "Ausrufung der Volksrepublik China",
+      "Proclamación de la República Popular China",
+      "Proclamação da República Popular da China",
+      "Proclamazione della Repubblica Popolare Cinese",
+      "Провозглашение Китайской Народной Республики",
+      "Proklamasi Republik Rakyat Tiongkok"
+    ],
+    "source": "https://history.state.gov//milestones/1945-1952/chinese-rev"
+  },
+  {
+    "year": 1969,
+    "lat": 28.608,
+    "lon": -80.604,
+    "names": [
+      "Launch of Apollo 11 to the Moon",
+      "阿波罗11号飞船发射升空",
+      "アポロ11号の打ち上げ",
+      "아폴로 11호 발사",
+      "Lancement d’Apollo 11 vers la Lune",
+      "Start von Apollo 11 zum Mond",
+      "Lanzamiento del Apolo 11 a la Luna",
+      "Lançamento da Apollo 11 à Lua",
+      "Lancio dell’Apollo 11 verso la Luna",
+      "Запуск «Аполлона-11» к Луне",
+      "Peluncuran Apollo 11 ke Bulan"
+    ],
+    "source": "https://www.nasa.gov/mission/apollo-11/"
+  },
+  {
+    "year": 1989,
+    "lat": 46.234,
+    "lon": 6.055,
+    "names": [
+      "Tim Berners-Lee proposes the World Wide Web",
+      "蒂姆·伯纳斯-李提出万维网构想",
+      "ティム・バーナーズ＝リーがウェブを提案",
+      "팀 버너스리가 월드 와이드 웹 제안",
+      "Tim Berners-Lee propose le World Wide Web",
+      "Tim Berners-Lee schlägt das World Wide Web vor",
+      "Tim Berners-Lee propone la World Wide Web",
+      "Tim Berners-Lee propõe a World Wide Web",
+      "Tim Berners-Lee propone il World Wide Web",
+      "Тим Бернерс-Ли предлагает Всемирную паутину",
+      "Tim Berners-Lee mengusulkan World Wide Web"
+    ],
+    "source": "https://home.cern/science/computing/the-birth-of-the-web"
+  },
+  {
+    "year": 1989,
+    "lat": 52.555,
+    "lon": 13.399,
+    "names": [
+      "Opening of the Berlin Wall",
+      "柏林墙开放",
+      "ベルリンの壁開放",
+      "베를린 장벽 개방",
+      "Ouverture du mur de Berlin",
+      "Öffnung der Berliner Mauer",
+      "Apertura del Muro de Berlín",
+      "Abertura do Muro de Berlim",
+      "Apertura del muro di Berlino",
+      "Открытие Берлинской стены",
+      "Pembukaan Tembok Berlin"
+    ],
+    "source": "https://www.stiftung-berliner-mauer.de/en/node/1758"
+  },
+  {
+    "year": 1994,
+    "lat": -25.74,
+    "lon": 28.21,
+    "names": [
+      "Nelson Mandela inaugurated as president",
+      "纳尔逊·曼德拉宣誓就任南非总统",
+      "ネルソン・マンデラの大統領就任",
+      "넬슨 만델라 대통령 취임",
+      "Investiture de Nelson Mandela",
+      "Amtsantritt Nelson Mandelas",
+      "Investidura presidencial de Nelson Mandela",
+      "Posse de Nelson Mandela como presidente",
+      "Insediamento di Nelson Mandela alla presidenza",
+      "Вступление Нельсона Манделы в должность президента",
+      "Pelantikan Nelson Mandela sebagai presiden"
+    ],
+    "source": "https://www.gov.za/news/speeches/president-nelson-mandela-1994-presidential-inauguration-10-may-1994"
+  }
+]

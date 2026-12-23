@@ -59,7 +59,9 @@ def generate(source):
         for group in row.get('memberOf', '').split(';'):
             if group:
                 entries.setdefault(group, set())
-    missing = sorted({qid for qids in entries.values() for qid in qids if qid and qid not in labels})
+    overrides = load(OVERRIDES) if OVERRIDES.exists() else {}
+    missing = sorted({qid for name, qids in entries.items() if name not in overrides
+                      for qid in qids if qid and qid not in labels})
     for i in range(0, len(missing), 50):
         print(f'Loading {i} of {len(missing)}...', flush=True)
         labels.update(fetch(missing[i:i+50]))
@@ -67,7 +69,6 @@ def generate(source):
         sleep(0.6)
 
     converter = OpenCC('t2s')
-    overrides = load(OVERRIDES) if OVERRIDES.exists() else {}
     output = {}
     with (CACHE / 'check.tsv').open('w', encoding='utf-8') as fp:
         for name, qids in sorted(entries.items()):

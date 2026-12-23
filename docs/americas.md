@@ -18,6 +18,8 @@ The script dissolves state and territorial boundaries, closes narrow seams from 
 | 1836–1845 | The Texas republic uses Newberry record 165. The reconstruction of northern Mexico uses later cession and state outlines as geographic guides. The competing Texas and Mexican claims cannot be resolved by these outlines. |
 | 1848 and 1854 | The Mexican Cession and the Gadsden strip are treated separately. The 1853 Mexican interval is split so the transfer of the strip appears in 1854. See the [Gadsden Purchase](https://history.state.gov/milestones/1830-1860/gadsden-purchase). |
 
+The correction removes a small detached French polygon near 43.28° N, 91.07° W in present-day Wisconsin that persisted through 1829 in the source. This location is east of the Mississippi. See the [1763 Treaty of Paris](https://history.state.gov/milestones/1750-1775/treaty-of-paris) and the Newberry atlas. The library's 1795 boundary places it within the United States.
+
 ## Canada and the Atlantic colonies
 
 The [Government of Canada's boundary chronology](https://www.canada.ca/en/canadian-heritage/services/historical-boundaries-canada.html) supplies the major dates after Confederation. Earlier context comes from [Canada's history](https://www.canada.ca/en/immigration-refugees-citizenship/corporate/publications-manuals/discover-canada/read-online/canadas-history.html), the [1763 Treaty of Paris](https://history.state.gov/milestones/1750-1775/treaty-of-paris) and a [historical map of competing claims held by the Library of Congress](https://www.loc.gov/item/73694932/). Modern province outlines supply coastlines and broad limits. Inland divisions are editorial estimates.

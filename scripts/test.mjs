@@ -5,7 +5,7 @@ const data = (path) => JSON.parse(read('public/data/' + path + '.json', 'utf8'))
 const events = data('battles/index')
 const names = data('names')
 const index = data('borders/index')
-assert.equal(events.length, 21631)
+assert.equal(events.length, 22167)
 assert.equal(new Set(events.map((e) => e.id)).size, events.length)
 for (const e of events) {
   assert.ok(
@@ -18,7 +18,9 @@ for (const e of events) {
   )
   if (e.id.startsWith('H')) assert.equal(new URL(e.source).protocol, 'https:')
   assert.ok(
-    ['war', 'battle', 'siege', 'campaign', 'transfer', 'capture', 'legend'].includes(e.kind || 'battle'),
+    ['war', 'battle', 'siege', 'campaign', 'transfer', 'capture', 'legend', 'milestone', 'birth'].includes(
+      e.kind || 'battle',
+    ),
   )
   assert.ok(!e.end || e.end >= e.year)
   assert.ok(
@@ -41,7 +43,28 @@ for (const [battle, date] of [
 console.log('Event identifiers, coordinates, dates, sample battles and polity translations verified.')
 
 const claims = data('claims')
-assert.equal(claims.length, 34)
+assert.equal(claims.filter((c) => !c.parties).length, 34)
+const disputed = claims.filter((c) => c.parties)
+assert.equal(disputed.length, 35)
+assert.ok(
+  disputed.every(
+    (c) => new Set(c.parties).size >= 2 && (!c.administrator || c.parties.includes(c.administrator)),
+  ),
+)
+assert.ok(disputed.some((c) => c.parties.length === 3))
+assert.equal(disputed.find((c) => c.name === 'Tartupaluk (Hans Island)').to, 2021)
+assert.equal(events.filter((e) => e.kind === 'milestone').length, 167)
+assert.equal(events.filter((e) => e.kind === 'birth').length, 181)
+for (const [name, year] of [
+  ['Albert Einstein', 1879],
+  ['Leonardo da Vinci', 1452],
+  ['Mahatma Gandhi', 1869],
+]) {
+  assert.ok(events.some((e) => e.name === name && e.year === year && e.kind === 'birth' && e.source))
+}
+assert.ok(
+  events.some((e) => e.kind === 'milestone' && e.year === 570 && e.uncertain && e.name.includes('Muhammad')),
+)
 assert.equal(new Set(claims.map((c) => c.id)).size, claims.length)
 const contains = (c, point) => geoContains({ type: 'MultiPolygon', coordinates: c.coordinates }, point)
 for (const c of claims) {
@@ -49,6 +72,11 @@ for (const c of claims) {
   assert.ok(contains(c, [c.lon, c.lat]), c.name)
 }
 for (const [y, x, lat, name] of [
+  [2024, -13.2, 27.14, 'Western Sahara'],
+  [2024, -15.95, 23.7, 'Western Sahara'],
+  [2024, 79.4, 35.1, 'Aksai Chin'],
+  [2024, 34.24899, 45.29926, 'Crimea and Sevastopol'],
+  [2024, -59.41541, 4.86226, 'Essequibo'],
   [1750, -95.99, 41.26, 'French Louisiana'],
   [1770, -95.99, 41.26, 'Spanish Louisiana'],
   [1750, -73.57, 45.5, 'Canada (New France)'],
@@ -75,7 +103,9 @@ for (const [id, year] of [
   assert.ok(e.source && e.warZh)
 }
 const palette = JSON.parse(read('src/colors.json', 'utf8'))
-assert.ok(new Set(Object.values(palette)).size > 400)
+assert.ok(new Set(Object.values(palette)).size > 600)
+for (const item of claims.filter((c) => !c.parties)) assert.ok(palette[item.name])
+assert.notEqual(palette['Spanish Louisiana'], palette['Northern New Spain'])
 assert.notEqual(palette['Han Dynasty'], palette.Xianbei)
 console.log('Verified colonial claims, campaigns and color palette.')
 

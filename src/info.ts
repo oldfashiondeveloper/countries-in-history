@@ -1,5 +1,8 @@
 // Locale content is pre-rendered for crawlers and remains available without JavaScript.
 const links = {
+  regional:
+    'https://github.com/oldfashiondeveloper/countries-in-history/blob/main/docs/borders.md#regional-sources',
+  atlas: 'https://chronoatlas.nl/',
   newberry: 'https://publications.newberry.org/ahcb/downloads/united_states.html',
   canada: 'https://www.canada.ca/en/canadian-heritage/services/historical-boundaries-canada.html',
   northeast: 'https://history.state.gov/historicaldocuments/frus1946v09/d497',
@@ -32,6 +35,7 @@ const sky = a('sky', 'NASA Scientific Visualization Studio')
 type LocalizedInfo = {
   title?: string
   heading: string
+  regional: string
   faq: string
   top: string
   explore: string
@@ -57,6 +61,8 @@ export function translate(
     qin: a('qin', 'Shiji'),
     alexander: a('alexander', 'Encyclopaedia Iranica'),
     study: a('study', info.study),
+    atlas: a('atlas', 'ChronoAtlas.nl'),
+    regional: a('regional', info.regional),
     dataset: cliopatria,
     method: a('method', info.method),
     geacron: a('geacron', 'GeaCron'),

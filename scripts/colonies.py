@@ -1,5 +1,6 @@
 """Generalized claims and colonial administrations, separate from control. See docs/americas.md."""
 import json
+import disputes
 from pathlib import Path
 from pyproj import Geod
 import shapely as s
@@ -21,8 +22,6 @@ sources = {
   'delta': 'https://www.nps.gov/locations/lowermsdeltaregion/history-and-culture-of-the-mississippi-delta-region.htm',
   'portugal': 'https://www.loc.gov/rr/hispanic/portam/view.html',
 }
-colors = {'France':'#5597e0','Spain':'#f5b546','Great Britain':'#df786c','United States of America':'#64afc2',
-          'Canada':'#db8171','Portugal':'#7fb783','Great Britain;United States of America':'#ad9ed5'}
 items = []
 geod = Geod(ellps='WGS84')
 
@@ -30,11 +29,11 @@ geod = Geod(ellps='WGS84')
 def add(name, parent, start, end, geo, x, y, source, qid, wiki=None):
     g = filtered(geo.simplify(.009), .015)
     g = s.set_precision(g, .001)
-    g = s.orient_polygons(g, exterior_cw=True)
+    g = s.orient_polygons(g.segmentize(.5), exterior_cw=True)
     assert g.is_valid and s.contains_xy(g, x, y), (name, start, x, y)
     area = round(abs(geod.geometry_area_perimeter(g)[0]) / 1e6)
     items.append(dict(id=-1-len(items), name=name, memberOf=parent, qid=qid, wiki='' if name in {'Maritime colonies', 'British Florida'} else (wiki or name),
-                      lon=x, lat=y, area=area, to=end, chunk=-1, color=colors[parent],
+                      lon=x, lat=y, area=area, to=end, chunk=-1,
                       source=sources[source], coordinates=[s.geometry.mapping(p)['coordinates'] for p in s.get_parts(g)],
                       **{'from':start}))
 
@@ -109,5 +108,6 @@ add('Northern New Spain','Spain',1769,1821,southwest,-111,37,'spain','','New Spa
 land = s.union_all([g for _,g in records('ne_50m_land') if g.intersects(box(-55,-31,-34,2))])
 brazil = land.intersection(box(-48.6,-30,-34,1))
 add('Portuguese Brazil','Portugal',1534,1749,brazil,-43,-13,'portugal','','Colonial Brazil')
+disputes.build(items)
 (root/'public/data/claims.json').write_text(json.dumps(items, ensure_ascii=False, separators=(',',':'))+'\n')
 print(len(items),'claim intervals')

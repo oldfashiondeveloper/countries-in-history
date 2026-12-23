@@ -13,7 +13,7 @@
     "claimNote": "점선은 1803년 루이지애나 매입 후 1818년과 1819년 조약 체결 전까지 미국이 영유권을 주장한 대략적인 범위입니다. 경계를 둘러싼 분쟁이 있었고 이 지역 상당 부분에서 원주민 집단이 주권을 유지했습니다.",
     "title": "ChronoAtlas",
     "help": "도움말 및 출처",
-    "search": "지명, 전투, 연도 검색…",
+    "search": "장소, 사건, 연도 검색…",
     "layers": "지도 레이어",
     "language": "한국어",
     "home": "처음 화면으로",
@@ -22,7 +22,7 @@
     "fullscreen": "전체 화면",
     "exit": "전체 화면 종료",
     "countries": "국가·정권",
-    "battles": "전쟁·전투",
+    "battles": "사건",
     "featured": "주요 사건",
     "allBattles": "모든 사건 보기",
     "time": "연대표",
@@ -54,7 +54,7 @@
     "pinch": "스크롤하거나 두 손가락으로 확대·축소",
     "mobile": "드래그로 회전 · 두 손가락으로 확대·축소",
     "globe": "세계사 지구본입니다. 드래그하거나 방향키를 눌러 회전하고 더하기와 빼기 키로 확대하거나 축소하세요.",
-    "noBattles": "이 해에는 기록된 군사 사건이 없습니다.",
+    "noBattles": "이 해의 기록이 없습니다.",
     "noResults": "검색 결과가 없습니다.",
     "suggest": "역사 둘러보기",
     "more": "더 보기",
@@ -104,21 +104,91 @@
       "Republic of Brazil": "브라질",
       "Argentine Republic": "아르헨티나",
       "Republic of Indonesia": "인도네시아",
-      "Kingdom of Spain": "스페인"
+      "Kingdom of Spain": "스페인",
+      "29th Army (Song Zheyuan)": "쑹저위안",
+      "36th Division (Ma Zhongying)": "마중잉",
+      "Anhui clique (Duan Qirui)": "안후이 군벌",
+      "Fengtian clique (Zhang Zuolin)": "봉천 군벌",
+      "Five Provinces (Sun Chuanfang)": "쑨촨팡",
+      "Fujian (Li Houji)": "리허우지",
+      "Guangdong (Chen Jitang)": "천지탕",
+      "Guangdong (Long Jiguang)": "룽지광",
+      "Guangdong army (Chen Jiongming)": "천중밍",
+      "Guizhou army (Wang Wenhua)": "왕원화",
+      "Guizhou army (Yuan Zuming)": "위안쭈밍",
+      "Guominjun (Feng Yuxiang)": "펑위샹",
+      "Hexi Corridor (Ma Buqing)": "마부칭",
+      "Hunan (Tan Yankai)": "탄옌카이",
+      "Hunan (Tang Shengzhi)": "탕성즈",
+      "Hunan (Zhang Jingyao)": "장징야오",
+      "Hunan (Zhao Hengti)": "자오헝티",
+      "Jiaodong (Liu Zhennian)": "류전녠",
+      "Khotan (Ma Hushan)": "마후산",
+      "New Guangxi clique (Li Zongren and Bai Chongxi)": "신광시 군벌",
+      "Ninghai Army (Ma Qi)": "마치",
+      "Ningxia (Ma Fuxiang)": "마푸샹",
+      "Ningxia (Ma Hongbin)": "마훙빈",
+      "Ningxia (Ma Hongkui)": "마훙쿠이",
+      "Northeastern Army (Zhang Xueliang)": "장쉐량",
+      "Old Guangxi clique (Lu Rongting)": "구광시 군벌",
+      "Qinghai (Ma Bufang)": "마부팡",
+      "Qinghai (Ma Lin)": "마린",
+      "Shandong (Han Fuju)": "한푸쥐",
+      "Shandong (Zhang Zongchang)": "장쭝창",
+      "Shanxi clique (Yan Xishan)": "산시 군벌",
+      "Sichuan (Deng Xihou)": "덩시허우",
+      "Sichuan (Liu Chengxun)": "류청쉰",
+      "Sichuan (Liu Wenhui)": "류원후이",
+      "Sichuan (Liu Xiang)": "류샹",
+      "Sichuan (Tian Songyao)": "톈쑹야오",
+      "Sichuan (Xiong Kewu)": "슝커우",
+      "Sichuan (Yang Sen)": "양썬",
+      "Suiyuan (Fu Zuoyi)": "푸쭤이",
+      "Tongzi clique (Mao Guangxiang)": "마오광샹",
+      "Tongzi clique (Wang Jialie)": "왕자례",
+      "Tongzi clique (You Guocai)": "유궈차이",
+      "Tongzi clique (Zhou Xicheng)": "저우시청",
+      "Xikang (Liu Wenhui)": "류원후이",
+      "Xingyi clique (Liu Xianshi)": "싱이 군벌",
+      "Xinjiang (Jin Shuren)": "진수런",
+      "Xinjiang (Sheng Shicai)": "성스차이",
+      "Xinjiang (Yang Zengxin)": "양쩡신",
+      "Yunnan clique (Gu Pinzhen)": "구핀전",
+      "Yunnan clique (Long Yun)": "룽윈",
+      "Yunnan clique (Lu Han)": "루한",
+      "Yunnan clique (Tang Jiyao)": "탕지야오",
+      "Zhejiang (Lu Yongxiang)": "루융샹",
+      "Zhili clique (Cao Kun and Wu Peifu)": "직예 군벌"
     },
-    "changes": "영토 변화"
+    "changes": "영토 변화",
+    "milestone": "역사적 사건",
+    "uncertain": "추정 연대",
+    "estimateNote": "정확한 연대는 알 수 없습니다. 전승에 따른 장소와 사건이 일어났을 가능성이 있는 시기를 표시합니다.",
+    "astronomy": "천문학적 연도",
+    "calendarNote": "기원전 1년 다음은 서기 1년입니다. 천문학에서는 기원전 1년이 0년, 기원전 2년이 −1년입니다.",
+    "warlord": "군벌 세력권",
+    "warlordNote": "중국 군벌의 대략적인 통제 지역입니다. 주둔지, 동맹 및 행정 구역은 일치하지 않을 수 있습니다.",
+    "core": "추정 중심지",
+    "culture": "문화권",
+    "coreNote": "사료에 근거한 중심과 주변 지역입니다. 경계와 시기는 추정치이며 공동체는 이 범위 밖에도 존재할 수 있습니다.",
+    "disputed": "분쟁 지역",
+    "parties": "분쟁 당사자",
+    "administrator": "실효 지배",
+    "disputeNote": "빗금은 주장이 겹치는 지역입니다. 지도 색상과 표시 순서는 주권에 대한 판단을 뜻하지 않습니다. 실제 관할은 지역에 따라 다를 수 있습니다.",
+    "birth": "주요 인물의 탄생",
+    "birthTitle": "{name} 출생"
   },
   "info": {
-    "title": "ChronoAtlas — 지도에서 만나는 세계사",
-    "heading": "지도에서 만나는 세계사",
+    "title": "지도로 보는 세계 각국의 역사 | ChronoAtlas",
+    "heading": "지도로 보는 세계 각국의 역사",
     "faq": "자주 묻는 질문 및 출처",
     "explore": "주요 전투 살펴보기",
     "top": "지구본으로 돌아가기",
-    "desc": "기원전 3400년부터 서기 2024년까지 국경의 변화를 3D 지구본에서 살펴보세요. 역사 속 국가와 정권의 이름 {polities}개와 전쟁, 군사 작전, 전투 {count}건을 검색할 수 있습니다.",
+    "desc": "기원전 3400년부터 2024년까지 3D 지구본에서 {polities}개 정치체와 지역의 경계 변화 및 전투와 역사적 사건 {count}건을 살펴보세요.",
     "items": [
       [
         "지구본과 연대표는 어떻게 조작하나요?",
-        "드래그하면 지구본이 회전합니다. 터치 화면이나 Mac 트랙패드에서 두 손가락을 벌리거나 오므리세요. 마우스 휠로도 확대하거나 축소할 수 있습니다. 연도를 선택하면 해당 연도로 이동합니다. 1배속에서는 0.4초마다 1년씩 진행하며 0년은 건너뜁니다. 짧은 기간을 선택하면 각 연도가 같은 간격으로 표시됩니다."
+        "드래그하면 지구본이 회전합니다. 터치 화면이나 Mac 트랙패드에서 두 손가락을 벌리거나 오므리세요. 마우스 휠로도 확대하거나 축소할 수 있습니다. 연도를 선택하면 해당 연도로 이동합니다. 1배속에서는 0.4초마다 1년씩 진행하며 0년은 건너뜁니다. 짧은 기간을 선택하면 각 연도가 같은 간격으로 표시됩니다. 기원전 1년 다음은 서기 1년입니다. 천문학에서는 기원전 1년이 0년, 기원전 2년이 −1년입니다."
       ],
       [
         "국경 자료는 어디에서 가져왔나요?",
@@ -126,7 +196,7 @@
       ],
       [
         "경계는 얼마나 정확한가요?",
-        "일부 경계는 수십 년간 동일하게 표시됩니다. 자료가 부족한 곳은 비어 있습니다. 고대 국경, 점령지, 영유권을 주장한 지역의 범위는 근사치입니다. 이 지도는 주권 문제에 대해 특정 입장을 지지하지 않습니다."
+        "일부 경계는 수십 년간 동일하게 표시됩니다. 자료가 부족한 곳은 비어 있습니다. 고대 국경, 점령지, 영유권을 주장한 지역의 범위는 근사치입니다. 이 지도는 주권 문제에 대해 특정 입장을 지지하지 않습니다. 점선은 추정 세력권이나 문화 중심지입니다. {regional} 및 {atlas}의 고지도를 참고하세요."
       ],
       [
         "GeaCron과 어떤 차이가 있나요?",
@@ -138,7 +208,7 @@
       ],
       [
         "일부 표시가 보이지 않는 이유는 무엇인가요?",
-        "붉은색으로 교차한 두 검은 전투가 벌어진 곳을 뜻합니다. 가까이 있는 표시는 지도를 확대하면 따로 보입니다. 목록을 열면 해당 연도의 모든 사건을 확인할 수 있습니다. 파란 깃발은 인계, 조약, 연합 등을 나타냅니다. 금색 책은 서사시 전승을 나타냅니다."
+        "붉은색으로 교차한 두 검은 전투가 벌어진 곳을 뜻합니다. 가까이 있는 표시는 지도를 확대하면 따로 보입니다. 목록을 열면 해당 연도의 모든 사건을 확인할 수 있습니다. 파란 깃발은 인계, 조약, 연합 등을 나타냅니다. 금색 책은 서사시 전승을 나타냅니다. 청록색 별은 정치·종교·과학·문화 등 역사적 사건을 나타냅니다. 전투와 별도로 켜고 끌 수 있습니다. 보라색 인물은 유명 인사의 출생지이며 빗금은 분쟁 지역입니다. 선택하면 당사자와 출처를 볼 수 있습니다."
       ],
       [
         "코드와 라이선스는 어디에서 볼 수 있나요?",
@@ -147,12 +217,17 @@
       [
         "지형과 별은 누가 만들었나요?",
         "지형은 {land}에서 제공한 퍼블릭 도메인 자료의 색상을 조정해 만들었습니다. 별은 {sky}의 Ernie Wright가 만든 Deep Star Maps 2020을 사용했습니다."
+      ],
+      [
+        "잘못된 정보를 발견하면 어떻게 하나요?",
+        "GitHub의 {repo}에서 데이터나 코드를 수정하고 풀 리퀘스트(PR)를 보내 주세요. 검증할 수 있도록 연도와 장소, 신뢰할 만한 출처를 함께 적어 주세요."
       ]
     ],
     "study": "연구 논문",
     "method": "지도 제작 방식",
     "dependencies": "외부 구성 요소",
-    "more": "다른 전투"
+    "more": "다른 전투",
+    "regional": "지역별 자료"
   },
   "summaries": {
     "Q38789": "1942년 여름 독일군이 볼가강 유역의 스탈린그라드로 진격했다. 시가전을 버텨 낸 소련군이 독일군을 포위했고, 1943년 2월 포위망 안의 마지막 독일군 부대가 항복했다.",

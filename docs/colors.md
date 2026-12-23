@@ -21,8 +21,10 @@ The program reads `public/data/borders/index.json` and the referenced compressed
 
 ## Validation
 
-The build checks every map start year separately with a second spatial query in unscaled coordinates. Each direct contact, overlap or close pair found by this check must be present in the graph at that date. The build also checks all extra coastal and dateline edges. It targets a minimum OKLab distance of 0.120 and rejects a result below 0.110. The distance uses the 0–1 lightness convention. These are project thresholds for base fills. Actual screen contrast varies with relief shading, display settings, zoom and color vision.
+The build checks every map start year separately with a second spatial query in unscaled coordinates. Each direct contact, overlap or close pair found by this check must be present in the graph at that date. The build also checks all extra coastal and dateline edges. It targets a minimum OKLab distance of 0.133 and rejects a result below 0.110. The distance uses the 0–1 lightness convention. These are project thresholds for base fills. Actual screen contrast varies with relief shading, display settings, zoom and color vision.
 
 The command reports the current snapshot count, unique edges, minimum and median distances, and sample pairs in 63, 1942 and 2024. Examples include Han and Xianbei, France and Germany, Germany and Poland, and the English Channel. Counts are derived from the current boundaries and may change as the atlas is revised.
 
-The dashed historical claims layer is independently styled and is excluded from the polity assignment.
+The graph includes the dashed colonial claims layer in `public/data/claims.json`. Each named colony has its own entry even if it shares a parent with a neighbor. The [1795 view](https://countryhistory.org/?year=1795&polity=-27) uses gold for Spanish Louisiana and violet for Northern New Spain. Hatching for modern disputes uses a separate pattern over the base fill.
+
+The current run evaluates 1,467 candidate colors and uses 688 across 1,847 names. It checks 9,322 distinct neighboring pairs, with a minimum OKLab distance of 0.1255 and a median of 0.2007.

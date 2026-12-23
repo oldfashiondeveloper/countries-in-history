@@ -201,8 +201,31 @@ try {
   await checkYear(1)
   await click('#prev')
   await checkYear(-1)
+  await click('#year')
+  await el('#astro').check()
+  assert.equal(await el('#typed').inputValue(), '0')
+  await click('.gold')
+  await checkYear(0)
+  assert.ok(page.url().includes('calendar=astro'))
+  await page.reload()
+  await ready()
+  await checkYear(0)
+  await click('#prev')
+  assert.equal(await text('#year strong'), '-1')
+  await click('#next')
+  await checkYear(0)
+  await click('#next')
+  await checkYear(1)
+  await click('#prev')
+  await checkYear(0)
+  await click('#year')
+  await el('#astro').uncheck()
+  assert.equal(await el('#typed').inputValue(), '1')
+  assert.equal(await el('#bc').inputValue(), '-1')
+  await click('.gold')
+  await checkYear(-1)
   await click('#layers')
-  for (const key of ['political', 'grid', 'battles', 'labels']) {
+  for (const key of ['political', 'grid', 'battles', 'milestones', 'births', 'disputes', 'labels']) {
     const selector = '[data-layer="' + key + '"]'
     await click(selector)
     assert.equal(await el(selector).getAttribute('aria-checked'), 'false')
@@ -237,6 +260,16 @@ try {
     await snap('zh-' + width)
   }
   console.log('Touch gestures, date entry, layers, localization and viewport checks passed.')
+  await page.setViewportSize({ width: 390, height: 844 })
+  await page.goto(root + 'zh/?year=2024&polity=-67')
+  await ready()
+  await el('#dismiss-panel').waitFor()
+  const dispute = readJson('scripts/claim-labels.json').zh
+  assert.equal(await text('#panel h2'), dispute['_dispute:Western Sahara'])
+  assert.ok((await text('#panel')).includes(zh.parties))
+  await snap('sahara-phone')
+  await click('#dismiss-panel')
+  await snap('sahara-phone-map')
   await checkLocalizedRoots()
   await checkDefaultSpeed()
   console.log('First-load progress, 1× playback, nine translated roots and narrow-screen FAQs passed.')
@@ -413,6 +446,89 @@ try {
       assert.equal(await pc.locator('#panel h2').textContent(), title)
     }
   }
+  const polities = readJson('public/data/borders/index.json')
+  for (const [year, name, file] of [
+    [1925, 'Fengtian clique (Zhang Zuolin)', 'warlords'],
+    [1750, 'Kingdom of Kongo', 'kongo'],
+    [1200, 'Cahokia', 'cahokia'],
+    [700, 'Tikal', 'tikal'],
+    [700, 'Wari Empire', 'wari'],
+  ]) {
+    const id = polities.find((p) => p.name === name && p.from <= year && year <= p.to).id
+    await pc.goto(root + 'zh/?year=' + year + '&polity=' + id)
+    await pc.waitForSelector('#atlas.ready #dismiss-panel')
+    assert.equal(await pc.locator('#panel h2').innerText(), names[name])
+    assert.ok((await pc.locator('#panel').innerText()).includes(year === 1925 ? zh.warlordNote : zh.coreNote))
+    await pause(350)
+    await pc.screenshot({ path: output + '/' + file + '.png' })
+  }
+  await pc.addInitScript(() => {
+    const ctx = CanvasRenderingContext2D.prototype
+    const fill = ctx.fillText,
+      clear = ctx.clearRect
+    ctx.clearRect = function (...args) {
+      if (this.canvas.id === 'map') window.mapLabels = []
+      return clear.apply(this, args)
+    }
+    ctx.fillText = function (...args) {
+      if (this.canvas.id === 'map') window.mapLabels.push(args[0])
+      return fill.apply(this, args)
+    }
+  })
+  const claims = readJson('public/data/claims.json')
+  const borders = readJson('public/data/borders/index.json')
+  for (const [year, territory, zoomSteps, file] of [
+    [1795, 'Spanish Louisiana', 4, 'louisiana'],
+    [1550, 'Caddo confederacies', -2, 'americas'],
+    [2024, 'Canada', 6, 'border'],
+    [2024, 'Western Sahara', 0, 'sahara'],
+    [2024, 'Aksai Chin', 0, 'aksai'],
+    [570, 'Quraysh of Mecca', 3, 'arabia'],
+  ]) {
+    const place = [...borders, ...claims].find((e) => e.name === territory && e.from <= year && e.to >= year)
+    await pc.goto(root + '?year=' + year + '&polity=' + place.id)
+    await pc.waitForSelector('#atlas.ready #dismiss-panel')
+    if (place.parties) {
+      for (const name of place.parties) assert.ok((await pc.locator('#panel').innerText()).includes(name))
+      await pause(300)
+      await pc.screenshot({ path: output + '/' + file + '-panel.png' })
+    }
+    await clickPc('#dismiss-panel')
+    for (let j = 0; j < Math.abs(zoomSteps); j++) await pc.locator('#map').press(zoomSteps > 0 ? '+' : '-')
+    await pause(480)
+    const labels = await pc.evaluate(() => window.mapLabels)
+    console.log('Map labels', file, labels.slice(0, 15))
+    await pc.screenshot({ path: output + '/' + file + '.png' })
+    assert.ok(labels.length > 0, file)
+    if (file === 'americas')
+      assert.ok(
+        labels.includes('Spanish Empire') &&
+          labels.includes('Haudenosaunee') &&
+          labels.includes('Caddo confederacies'),
+      )
+    if (file === 'border') assert.ok(labels.includes('Canada') && labels.includes('United States of America'))
+    if (file === 'louisiana') assert.ok(!labels.includes('French First Republic'))
+    if (file === 'sahara') assert.ok(labels.includes('Western Sahara'))
+    if (file === 'louisiana')
+      assert.ok(labels.includes('Spanish Louisiana') && labels.includes('Northern New Spain'))
+  }
+  for (const [id, pattern, file] of [
+    ['He0cc4f6effdc', /Muhammad/, 'mecca'],
+    ['H66c0071fbc61', /Birth of Albert Einstein/, 'einstein'],
+  ]) {
+    await pc.goto(root + '?event=' + id)
+    await pc.waitForSelector('#atlas.ready #dismiss-panel')
+    assert.match(await pc.locator('#panel h2').innerText(), pattern)
+    await pause(400)
+    await pc.screenshot({ path: output + '/' + file + '.png' })
+  }
+  await pc.goto(root + '?event=H8858dba16a56')
+  await pc.waitForSelector('#atlas.ready #dismiss-panel')
+  assert.match(await pc.locator('#panel h2').innerText(), /Birth of Jesus/)
+  assert.match(await pc.locator('#panel').innerText(), /6 BC.*4 BC/)
+  assert.equal(await pc.locator('#picks .milestone').count(), 1)
+  await pause(350)
+  await pc.screenshot({ path: output + '/bethlehem.png' })
   await pc.goto(root + 'zh/battles/trojan-war/')
   await pc.waitForSelector('#atlas.ready #dismiss-panel')
   assert.ok((await pc.locator('#panel').innerText()).includes(zh.legend))
