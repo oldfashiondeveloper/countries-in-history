@@ -3,7 +3,7 @@ import { readFileSync, mkdirSync, writeFileSync, readdirSync, statSync } from 'n
 import { resolve } from 'node:path'
 import { gzipSync } from 'node:zlib'
 import { locales, languages, tag, prefix, dateLabel, type Language } from './src/languages.ts'
-import { content, translate } from './src/info.ts'
+import { translate } from './src/info.ts'
 import type { Battle } from './src/model'
 
 const data = readFileSync('public/data/battles/index.json')
@@ -15,17 +15,19 @@ interface Translation {
   summaries: Record<string, string>
 }
 const translations = new Map<Language, Translation>()
+const borderIndex: { name: string; from: number }[] = load('public/data/borders/index.json')
+const polityCount = new Set(borderIndex.map((row) => row.name)).size
+const snapshotCount = new Set(borderIndex.map((row) => row.from)).size
 const claimLabels = load('scripts/claim-labels.json')
+const context = load('public/data/label-context.json')
 const dictionaries = new Map<Language, Record<string, string>>()
 for (const code of locales) {
-  const extra = code !== 'en' && code !== 'zh'
-  if (code !== 'en') translations.set(code, load('src/locales/' + code + '.json'))
-  const names = extra
-    ? load('public/data/labels/' + code + '.json')
-    : code === 'zh'
-      ? load('public/data/names.json')
-      : {}
-  dictionaries.set(code, { ...names, ...claimLabels[code] })
+  translations.set(code, load('src/locales/' + code + '.json'))
+  const names = code === 'zh' ? load('public/data/names.json') : context[code]
+  // Keep English and existing Chinese titles in the shared event pack only.
+  const titles = code === 'en' ? {} : load('public/data/labels/' + code + '.json')
+  if (code === 'zh') for (const e of battles) if (e.zh) delete titles[e.id]
+  dictionaries.set(code, { ...names, ...titles, ...claimLabels[code] })
 }
 const highlights: Record<string, { en: string; zh: string; url: string }> = JSON.parse(
   readFileSync('public/data/highlights.json', 'utf8'),
@@ -72,7 +74,7 @@ export default defineConfig(({ mode }) => {
     'data/claims.bin': gzipSync(readFileSync('public/data/claims.json'), { level: 9 }),
   }
   function summary(code: Language, id: string) {
-    return code === 'zh' || code === 'en' ? highlights[id][code] : translations.get(code)!.summaries[id]
+    return translations.get(code)!.summaries[id]
   }
   for (const code of locales) {
     const records = Object.fromEntries(
@@ -89,9 +91,14 @@ export default defineConfig(({ mode }) => {
     const url = en + prefix(code) + suffix
     const locale = tag(code)
     const home = base + prefix(code)
-    const translation = translations.get(code)
+    const translation = translations.get(code)!
     const number = battles.length.toLocaleString(locale)
-    const copy = translation ? translate(translation.info, number) : content(number)
+    const copy = translate(translation.info, {
+      count: number,
+      records: borderIndex.length.toLocaleString(locale),
+      snapshots: snapshotCount.toLocaleString(locale),
+      polities: polityCount.toLocaleString(locale),
+    })
     const date = (n: number) => dateLabel(code, n, translation?.dict.bce || 'BC')
     const name = (e: Battle) => escape((zh && e.zh) || dictionaries.get(code)![e.id] || e.name)
     const caution =
@@ -134,7 +141,7 @@ export default defineConfig(({ mode }) => {
     }
     const meta = `<title>${title}</title><meta name="description" content="${escape(desc)}">
       <link rel="canonical" href="${url}">${alternates(suffix)}
-      ${translation ? '<script type="application/json" id="translation">' + JSON.stringify(translation.dict).replaceAll('<', '\\u003c') + '</script>' : ''}
+      ${code !== 'en' ? '<script type="application/json" id="translation">' + JSON.stringify(translation.dict).replaceAll('<', '\\u003c') + '</script>' : ''}
       <meta property="og:type" content="${entry ? 'article' : 'website'}"><meta property="og:url" content="${url}">
       <meta property="og:title" content="${title}"><meta property="og:description" content="${escape(desc)}">
       <script type="application/ld+json">${JSON.stringify(jsonld).replaceAll('<', '\\u003c')}</script>`

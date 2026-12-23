@@ -1,6 +1,15 @@
 {
   "dict": {
     "claim": "Revendication territoriale",
+    "siege": "Siège",
+    "legend": "Tradition épique",
+    "traditional": "Dates traditionnelles",
+    "transfer": "Transfert",
+    "capture": "Prise",
+    "northeast": "Le Nord-Est restait sous souveraineté chinoise. En mai 1946, les Soviétiques avaient évacué presque toute la région. Des accords distincts régissaient Port-Arthur et Dalian. Les fronts locaux de la guerre civile ne sont pas détaillés.",
+    "war": "Guerre",
+    "campaign": "Campagne",
+    "warNote": "Le repère indique l’un des lieux de ce conflit. Les combats se sont déroulés sur plusieurs sites.",
     "claimNote": "Les pointillés délimitent approximativement le territoire revendiqué par les États-Unis après l’achat de la Louisiane en 1803, avant les traités de 1818 et 1819. Les limites étaient contestées. Les nations autochtones y conservaient leur souveraineté sur de vastes espaces.",
     "title": "ChronoAtlas",
     "help": "Aide et sources",
@@ -72,24 +81,40 @@
     "previousMap": "Carte précédente",
     "nextMap": "Carte suivante",
     "about": "À propos de l’atlas",
-    "short": {},
-    "war": "Guerre",
-    "campaign": "Campagne",
-    "siege": "Siège",
-    "warNote": "Le repère indique l’un des lieux de ce conflit. Les combats se sont déroulés sur plusieurs sites.",
-    "transfer": "Transfert",
-    "capture": "Prise",
-    "northeast": "Le Nord-Est restait sous souveraineté chinoise. En mai 1946, les Soviétiques avaient évacué presque toute la région. Des accords distincts régissaient Port-Arthur et Dalian. Les fronts locaux de la guerre civile ne sont pas détaillés.",
-    "legend": "Tradition épique",
-    "traditional": "Dates traditionnelles"
+    "short": {
+      "Louisiana Purchase": "Achat de la Louisiane",
+      "Union of Soviet Socialist Republics": "URSS",
+      "Republic of China": "République de Chine",
+      "Mongolian People's Republic": "Mongolie",
+      "Republic of Turkey": "Turquie",
+      "Nazi Germany": "Allemagne nazie",
+      "Kingdom of Saudi Arabia": "Arabie saoudite",
+      "Republic of India": "Inde",
+      "Pahlavi Dynasty": "Iran",
+      "Kingdom of Egypt": "Égypte",
+      "Kingdom of Afghanistan": "Afghanistan",
+      "Kingdom of Thailand": "Thaïlande",
+      "Empire of Japan": "Empire du Japon",
+      "United States of America": "États-Unis",
+      "Commonwealth of Australia": "Australie",
+      "Unitary State of Brazil": "Brésil",
+      "Russian Federation": "Russie",
+      "People's Republic of China": "Chine",
+      "First French Empire": "Premier Empire",
+      "Republic of Brazil": "Brésil",
+      "Argentine Republic": "Argentine",
+      "Republic of Indonesia": "Indonésie",
+      "Kingdom of Spain": "Espagne"
+    },
+    "changes": "Évolution territoriale"
   },
   "info": {
+    "title": "ChronoAtlas — Carte interactive de l’histoire mondiale",
     "heading": "Carte interactive de l’histoire mondiale",
     "faq": "FAQ et sources",
     "explore": "Explorer les grandes batailles",
-    "more": "Autres batailles",
     "top": "Retour au globe",
-    "desc": "Explorez l’évolution des frontières de 3400 av. J.-C. à 2024 apr. J.-C. sur un globe en 3D. Recherchez parmi 1 558 noms d’entités politiques et {count} guerres, campagnes et batailles.",
+    "desc": "Explorez l’évolution des frontières de 3400 av. J.-C. à 2024 apr. J.-C. sur un globe en 3D. Recherchez parmi {polities} noms d’entités politiques et {count} guerres, campagnes et batailles.",
     "items": [
       [
         "Comment utiliser le globe et la chronologie ?",
@@ -97,7 +122,7 @@
       ],
       [
         "D’où viennent les frontières ?",
-        "Nous avons adapté {dataset}, de J. S. Bennett et du Seshat Global History Databank, sous licence {license}. Nous avons supprimé les groupes en double et simplifié les coordonnées. L’atlas réunit 11 569 relevés et 529 états successifs de la carte. Voir cette {study}. {newberry} · {canada} · {northeast}"
+        "Nous avons adapté {dataset}, de J. S. Bennett et du Seshat Global History Databank, sous licence {license}. Nous avons supprimé les groupes en double et simplifié les coordonnées. L’atlas réunit {records} relevés et {snapshots} états successifs de la carte. Voir cette {study}. {newberry} · {canada} · {northeast}"
       ],
       [
         "Quelle est la précision des frontières ?",
@@ -109,7 +134,7 @@
       ],
       [
         "D’où viennent les données militaires ?",
-        "Les données de {wiki}, obtenues via {qlever}, sont complétées par des sources historiques sur la Chine. Sélectionnez un événement pour consulter ses références. Les événements pluriannuels apparaissent chaque année concernée. Un point peut représenter toute une campagne. Certains noms restent dans la langue de la source. {qin} · {alexander}"
+        "Les données de {wiki}, obtenues via {qlever}, sont complétées par des sources historiques sur la Chine. Sélectionnez un événement pour consulter ses références. Les événements pluriannuels apparaissent chaque année concernée. Un point peut représenter toute une campagne. Certains titres sont traduits automatiquement ou suivent un modèle par type de conflit. Certains lieux gardent leur graphie d’origine. {qin} · {alexander} · {rome} · {islam}"
       ],
       [
         "Pourquoi certains repères sont-ils masqués ?",
@@ -126,7 +151,8 @@
     ],
     "study": "étude",
     "method": "méthode",
-    "dependencies": "composants tiers"
+    "dependencies": "composants tiers",
+    "more": "Autres batailles"
   },
   "summaries": {
     "Q38789": "À l’été 1942, les Allemands avancent sur Stalingrad, sur la Volga. Après des combats de rue, les Soviétiques les encerclent et les dernières unités de la poche se rendent en février 1943.",

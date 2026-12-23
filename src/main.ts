@@ -2,6 +2,7 @@ import '@fontsource/cinzel/latin-500.css'
 import '@fontsource/cormorant-garamond/latin-500.css'
 import '@fontsource-variable/source-sans-3/index.css'
 import './style.css'
+import changes from './changes.json'
 import topics from './locales/search.json'
 import { geoContains } from 'd3-geo'
 import { gunzipSync, strFromU8 } from 'fflate'
@@ -211,6 +212,15 @@ const normalize = (s: string) =>
 const searchFields = new Map<Battle | BorderEntry, string>()
 function topic(e: Battle) {
   const key = e.collection ?? ''
+  if (key.startsWith('rome_') || /Punic War|Gallic War|Roman conquest|Dacian War/.test(e.war)) {
+    const period = /Punic War/.test(e.war) ? 'rome_punic' : e.war === 'Gallic War' ? 'rome_gaul' : key
+    return topics.rome + ' ' + ((topics as Record<string, string>)[period] || '')
+  }
+  if (
+    key === 'islam_expansion' ||
+    (e.year >= 622 && e.year <= 750 && /Muslim|Islam|Umayyad|Arab|Fitna|Ridda|Abbasid/.test(e.war))
+  )
+    return topics.islam_expansion
   if (key.startsWith('europe_')) return topics.europe
   if (
     key.startsWith('greece_') ||
@@ -242,17 +252,19 @@ function matches(e: Battle | BorderEntry, q: string) {
   if (!searchFields.has(e)) {
     const extras =
       'year' in e
-        ? [topic(e), warName(e), e.war, e.warZh, e.zh, e.wikiZh, e.wiki, e.id, e.year]
+        ? [eventName(e), topic(e), warName(e), e.war, e.warZh, e.zh, e.wikiZh, e.wiki, e.id, e.year]
         : [names[e.name], e.wiki, e.qid, label(e, true), e.memberOf]
     searchFields.set(e, normalize([e.name, ...extras].join(' ')))
   }
   return searchFields.get(e)!.includes(q)
 }
-function list(kind: 'search' | 'countries' | 'battles', subset = events, place = '') {
+function list(kind: 'search' | 'countries' | 'battles', subset = events, place = '', chronology = false) {
   const title =
     kind === 'search'
       ? t.suggest
-      : place + yearText(year) + ' · ' + (kind === 'countries' ? t.countries : t.battles)
+      : chronology
+        ? place + t.changes
+        : place + yearText(year) + ' · ' + (kind === 'countries' ? t.countries : t.battles)
   const placeholder = kind === 'search' ? t.search : t.filter
   openDialog(`<div class="input">${i('Search', 20)}<input id="query" autocomplete="off" aria-label="${placeholder}" placeholder="${placeholder}">${btn('dismiss', 'X', t.close)}</div>
     <h3 id="result-title"></h3><div id="results"></div>`)
@@ -265,7 +277,7 @@ function list(kind: 'search' | 'countries' | 'battles', subset = events, place =
     limit += 55
     $('more')?.remove()
     if (!data.length)
-      results.innerHTML = '<p>' + (kind === 'battles' && !events.length ? t.noBattles : t.noResults) + '</p>'
+      results.innerHTML = '<p>' + (kind === 'battles' && !subset.length ? t.noBattles : t.noResults) + '</p>'
     results.insertAdjacentHTML(
       'beforeend',
       data
@@ -349,6 +361,22 @@ function link(url: string, title: string) {
 const within = (region: Border, event: Battle) =>
   geoContains({ type: 'MultiPolygon', coordinates: region.coordinates }, [event.lon, event.lat])
 async function comparison(event: Battle, node: HTMLElement) {
+  const change = changes.find((c) => c.ids.includes(event.id))
+  if (change) {
+    // A naval battle or field campaign can affect a different site.
+    const render = (date: number, name: string) =>
+      `<button type="button" data-date="${date}"><time>${yearText(date)}</time> ${esc(names[name] || name)}</button>`
+    node.innerHTML =
+      `<div>${t.changes} · ${coord(change.lat, 'lat')} · ${coord(change.lon, 'lon')}</div>` +
+      render(stepYear(change.year, -1), change.from) +
+      ' → ' +
+      render(change.year, change.to)
+    for (const button of node.querySelectorAll('button'))
+      button.onclick = async () => {
+        if (await setYear(Number(button.dataset.date))) globe.fly(change, 5)
+      }
+    return
+  }
   // Compare the site's dated map entries without inferring a cause for the change.
   const dates = [stepYear(event.year, -1), event.end ?? event.year]
   const places = await Promise.all(
@@ -369,6 +397,9 @@ async function comparison(event: Battle, node: HTMLElement) {
 function describe(item: Battle | Border) {
   const event = 'year' in item
   const regional = event ? [] : events.filter((e) => within(item, e))
+  const linked = new Set(
+    event ? [] : changes.filter((c) => c.from === item.name || c.to === item.name).flatMap((c) => c.ids),
+  )
   const northeast =
     year >= 1946 &&
     year <= 1947 &&
@@ -407,6 +438,7 @@ function describe(item: Battle | Border) {
     <h2>${esc(nameOf(item))}</h2>${event && warName(item) ? '<div class="war">' + esc(warName(item)) + '</div>' : ''}
     <dl>${content}</dl>
     <div class="related" id="related">${regional.length ? `<button id="regional" type="button">${t.battles} · ${yearText(year)} (${regional.length}) ${i('ChevronRight', 15)}</button>` : ''}</div>
+    ${linked.size ? `<div class="related"><button id="changes" type="button">${t.changes} (${linked.size}) ${i('ChevronRight', 15)}</button></div>` : ''}
     ${northeast ? '<p>' + t.northeast + '</p>' : ''}
     ${highlight ? '<p>' + esc(highlight.summary) + '</p>' : ''}
     ${!event ? '<p>' + (item.id === -1 ? t.claimNote : isClaim(item) ? names._note : t.info) + '</p>' : ''}
@@ -419,7 +451,18 @@ function describe(item: Battle | Border) {
     ${highlight ? link(highlight.url, t.source) : ''}
     ${article && (!highlight || decodeURI(article) !== decodeURI(highlight.url)) ? link(article, t.articles) : ''}
     ${qid ? link('https://www.wikidata.org/wiki/' + encodeURIComponent(qid), t.ref) : ''}</div>`
-  if (event && item.kind !== 'war' && item.kind !== 'legend')
+  if (linked.size && !event)
+    $('changes').onclick = () =>
+      list(
+        'battles',
+        battles.filter((e) => linked.has(e.id)).sort((a, b) => a.year - b.year),
+        label(item) + ' · ',
+        true,
+      )
+  if (
+    event &&
+    (changes.some((c) => c.ids.includes(item.id)) || (item.kind !== 'war' && item.kind !== 'legend'))
+  )
     void comparison(item, $('related')).catch(() => {})
   if (!event && regional.length) $('regional').onclick = () => list('battles', regional, label(item) + ' · ')
   $('dismiss-panel').onclick = () => {

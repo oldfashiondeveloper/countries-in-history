@@ -352,6 +352,67 @@ try {
   await pc.waitForSelector('#panel:not([hidden])')
   await pause(360)
   await pc.screenshot({ path: output + '/us.png' })
+  await pc.goto(root + 'zh/?year=1045')
+  await pc.waitForSelector('#atlas.ready #year')
+  await pc.evaluate(() => document.fonts.ready)
+  for (const [width, height] of [
+    [1440, 900],
+    [1024, 680],
+    [820, 600],
+  ]) {
+    await pc.setViewportSize({ width, height })
+    const heights = new Set()
+    let baseline
+    for (const value of [1045, 1942, 7, -3300, 1045]) {
+      await clickPc('#year')
+      await pc.locator('#typed').fill(String(Math.abs(value)))
+      await pc.locator('#bc').selectOption(value < 0 ? '-1' : '1')
+      await clickPc('.gold')
+      await pc.waitForSelector('#atlas[aria-busy=false]')
+      assert.equal(await pc.locator('#year strong').innerText(), String(Math.abs(value)))
+      const { top, bottom, timeline } = await pc.evaluate(() => {
+        const rect = (s) => document.querySelector(s).getBoundingClientRect()
+        return {
+          top: ['#summary', '#year strong', '#suffix'].map((s) => rect(s).top),
+          bottom: rect('#summary').bottom,
+          timeline: rect('#timeline').top,
+        }
+      })
+      baseline ??= top
+      assert.deepEqual(top, baseline, 'Desktop dates must stay anchored across event counts')
+      assert.ok(bottom < timeline, 'Events must clear the timeline')
+      heights.add(bottom)
+    }
+    assert.ok(heights.size >= 2, 'The event section should still shrink in sparse years')
+    await pc.screenshot({ path: output + '/anchor-' + width + '.png' })
+  }
+  await pc.setViewportSize({ width: 1440, height: 900 })
+  for (const [date, id, lang, focusYear] of [
+    [-241, 'Q1134649', 'zh', -241],
+    [-52, 'Q131386', 'fr', -52],
+    [636, 'Q836844', 'ja', 637],
+    [711, 'Q504172', 'es', 711],
+  ]) {
+    await pc.goto(root + lang + '/?year=' + date + '&battle=' + id)
+    await pc.waitForSelector('#atlas.ready #related button')
+    const title = readJson('public/data/labels/' + lang + '.json')[id]
+    assert.equal(await pc.locator('#panel h2').textContent(), title)
+    assert.equal(await pc.locator('#related button').count(), 2)
+    await pause(400)
+    await pc.screenshot({ path: output + '/transition-' + id + '.png' })
+    await clickPc('#related button[data-date="' + focusYear + '"]')
+    await pc.waitForSelector('#atlas[aria-busy=false]')
+    assert.equal(await pc.locator('#year strong').innerText(), String(Math.abs(focusYear)))
+    if (id === 'Q1134649') {
+      await clickPc('#countries')
+      await pc.locator('#query').fill('Roman Republic')
+      await clickPc('[data-result="0"]')
+      await clickPc('#changes')
+      await pc.locator('#query').fill(title)
+      await clickPc('[data-result="0"]')
+      assert.equal(await pc.locator('#panel h2').textContent(), title)
+    }
+  }
   await pc.goto(root + 'zh/battles/trojan-war/')
   await pc.waitForSelector('#atlas.ready #dismiss-panel')
   assert.ok((await pc.locator('#panel').innerText()).includes(zh.legend))

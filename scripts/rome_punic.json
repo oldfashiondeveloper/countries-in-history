@@ -1,0 +1,1150 @@
+[
+  {
+    "start": -343,
+    "end": -341,
+    "lat": 41.11,
+    "lon": 14.21,
+    "en": "First Samnite War",
+    "zh": "第一次萨莫奈战争",
+    "kind": "war",
+    "source": "https://en.wikipedia.org/wiki/Samnite_Wars"
+  },
+  {
+    "start": -340,
+    "end": -338,
+    "lat": 41.73,
+    "lon": 12.65,
+    "en": "Latin War",
+    "zh": "拉丁战争",
+    "kind": "war",
+    "source": "https://en.wikipedia.org/wiki/Latin_War",
+    "qid": "Q737907"
+  },
+  {
+    "start": -340,
+    "end": -340,
+    "lat": 41.24,
+    "lon": 13.75,
+    "en": "Battle of Trifanum",
+    "zh": "特里法努姆战役",
+    "kind": "battle",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Trifanum",
+    "qid": "Q853668"
+  },
+  {
+    "start": -338,
+    "end": -338,
+    "lat": 41.9,
+    "lon": 12.48,
+    "en": "Dissolution of the Latin League",
+    "zh": "罗马解散拉丁同盟",
+    "kind": "transfer",
+    "source": "https://en.wikipedia.org/wiki/Latin_War"
+  },
+  {
+    "start": -326,
+    "end": -304,
+    "lat": 41.15,
+    "lon": 14.53,
+    "en": "Second Samnite War",
+    "zh": "第二次萨莫奈战争",
+    "kind": "war",
+    "source": "https://en.wikipedia.org/wiki/Samnite_Wars"
+  },
+  {
+    "start": -320,
+    "end": -320,
+    "lat": 41.5,
+    "lon": 15.33,
+    "en": "Roman siege of Luceria",
+    "zh": "罗马围攻卢凯里亚",
+    "kind": "siege",
+    "source": "https://en.wikipedia.org/wiki/Samnite_Wars"
+  },
+  {
+    "start": -314,
+    "end": -314,
+    "lat": 41.72,
+    "lon": 13.61,
+    "en": "Roman recapture of Sora",
+    "zh": "罗马收复索拉",
+    "kind": "capture",
+    "source": "https://en.wikipedia.org/wiki/Samnite_Wars"
+  },
+  {
+    "start": -304,
+    "end": -304,
+    "lat": 41.9,
+    "lon": 12.48,
+    "en": "Renewal of the Roman–Samnite treaty",
+    "zh": "罗马与萨莫奈人恢复和约",
+    "kind": "transfer",
+    "source": "https://en.wikipedia.org/wiki/Samnite_Wars"
+  },
+  {
+    "start": -298,
+    "end": -290,
+    "lat": 43.42,
+    "lon": 12.85,
+    "en": "Third Samnite War",
+    "zh": "第三次萨莫奈战争",
+    "kind": "war",
+    "source": "https://en.wikipedia.org/wiki/Samnite_Wars"
+  },
+  {
+    "start": -290,
+    "end": -290,
+    "lat": 42.4,
+    "lon": 12.86,
+    "en": "Curius' conquest of the Sabines",
+    "zh": "库里乌斯征服萨宾人",
+    "kind": "campaign",
+    "source": "https://en.wikipedia.org/wiki/Samnite_Wars"
+  },
+  {
+    "start": -284,
+    "end": -284,
+    "lat": 43.46,
+    "lon": 11.88,
+    "en": "Battle of Arretium",
+    "zh": "阿雷提乌姆战役",
+    "kind": "battle",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Arretium",
+    "qid": "Q2292431"
+  },
+  {
+    "start": -272,
+    "end": -272,
+    "lat": 40.47,
+    "lon": 17.23,
+    "en": "Surrender of Tarentum to Rome",
+    "zh": "塔兰托向罗马投降",
+    "kind": "capture",
+    "source": "https://en.wikipedia.org/wiki/Roman_expansion_in_Italy"
+  },
+  {
+    "start": -264,
+    "end": -264,
+    "lat": 42.72,
+    "lon": 12.11,
+    "en": "Roman capture of Volsinii",
+    "zh": "罗马攻陷沃尔西尼",
+    "kind": "capture",
+    "source": "https://en.wikipedia.org/wiki/Volsinii"
+  },
+  {
+    "start": -264,
+    "end": -241,
+    "lat": 38.18,
+    "lon": 15.55,
+    "en": "First Punic War",
+    "zh": "第一次布匿战争",
+    "kind": "war",
+    "source": "https://en.wikipedia.org/wiki/First_Punic_War",
+    "qid": "Q6286"
+  },
+  {
+    "start": -263,
+    "end": -263,
+    "lat": 37.07,
+    "lon": 15.29,
+    "en": "Hiero II's alliance with Rome",
+    "zh": "叙拉古国王希耶罗二世与罗马结盟",
+    "kind": "transfer",
+    "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/1%2A.html"
+  },
+  {
+    "start": -260,
+    "end": -260,
+    "lat": 37.94,
+    "lon": 12.83,
+    "en": "Relief of Segesta by Rome",
+    "zh": "罗马救援塞杰斯塔",
+    "kind": "capture",
+    "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/1%2A.html"
+  },
+  {
+    "start": -259,
+    "end": -259,
+    "lat": 37.98,
+    "lon": 13.7,
+    "en": "Battle of Thermae",
+    "zh": "塞尔迈战役",
+    "kind": "battle",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Thermae",
+    "qid": "Q55605043"
+  },
+  {
+    "start": -259,
+    "end": -259,
+    "lat": 42.1,
+    "lon": 9.51,
+    "en": "Scipio captures Aleria in Corsica",
+    "zh": "西庇阿攻占科西嘉岛阿莱里亚",
+    "kind": "capture",
+    "source": "https://en.wikipedia.org/wiki/Lucius_Cornelius_Scipio_(consul_259_BC)"
+  },
+  {
+    "start": -259,
+    "end": -259,
+    "lat": 40.92,
+    "lon": 9.5,
+    "en": "Roman expedition to Olbia in Sardinia",
+    "zh": "罗马远征撒丁岛奥尔比亚",
+    "kind": "campaign",
+    "source": "https://api.pageplace.de/preview/DT0400.9781134214228_A26765682/preview-9781134214228_A26765682.pdf#page=17"
+  },
+  {
+    "start": -256,
+    "end": -255,
+    "lat": 36.85,
+    "lon": 11.1,
+    "en": "Regulus' African expedition",
+    "zh": "雷古鲁斯远征北非",
+    "kind": "campaign",
+    "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/1%2A.html"
+  },
+  {
+    "start": -256,
+    "end": -256,
+    "lat": 36.8,
+    "lon": 10.17,
+    "en": "Regulus captures Tunis",
+    "zh": "雷古鲁斯攻占突尼斯",
+    "kind": "capture",
+    "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/1%2A.html"
+  },
+  {
+    "start": -255,
+    "end": -255,
+    "lat": 36.85,
+    "lon": 10.32,
+    "en": "Failed talks between Regulus and Carthage",
+    "zh": "雷古鲁斯与迦太基和谈破裂",
+    "kind": "transfer",
+    "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/1%2A.html"
+  },
+  {
+    "start": -255,
+    "end": -255,
+    "lat": 36.85,
+    "lon": 11.1,
+    "en": "Roman withdrawal from Africa",
+    "zh": "罗马撤离北非",
+    "kind": "campaign",
+    "source": "https://en.wikipedia.org/wiki/Roman_withdrawal_from_Africa_(255_BC)",
+    "qid": "Q96373243"
+  },
+  {
+    "start": -255,
+    "end": -255,
+    "lat": 37.09,
+    "lon": 11.07,
+    "en": "Battle of Cape Hermaeum",
+    "zh": "赫尔迈翁角海战",
+    "kind": "battle",
+    "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/1%2A.html"
+  },
+  {
+    "start": -253,
+    "end": -253,
+    "lat": 33.72,
+    "lon": 10.94,
+    "en": "Roman naval raid on the Lesser Syrtis",
+    "zh": "罗马舰队突袭小锡尔提斯",
+    "kind": "campaign",
+    "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/1%2A.html"
+  },
+  {
+    "start": -252,
+    "end": -252,
+    "lat": 37.97,
+    "lon": 13.79,
+    "en": "Carthaginian evacuation of Thermae",
+    "zh": "迦太基撤离塞尔迈",
+    "kind": "capture",
+    "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/1%2A.html"
+  },
+  {
+    "start": -247,
+    "end": -247,
+    "lat": 38.68,
+    "lon": 16.55,
+    "en": "Hamilcar's raids on southern Italy",
+    "zh": "哈米尔卡尔袭击意大利南部海岸",
+    "kind": "campaign",
+    "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/1%2A.html"
+  },
+  {
+    "start": -241,
+    "end": -241,
+    "lat": 38.02,
+    "lon": 12.52,
+    "en": "Treaty of Lutatius and evacuation of Sicily",
+    "zh": "卢塔提乌斯和约与迦太基撤出西西里",
+    "kind": "transfer",
+    "source": "https://en.wikipedia.org/wiki/Treaty_of_Lutatius",
+    "qid": "Q1433214"
+  },
+  {
+    "start": -241,
+    "end": -238,
+    "lat": 36.4,
+    "lon": 10.15,
+    "en": "Mercenary War",
+    "zh": "迦太基雇佣兵战争",
+    "kind": "war",
+    "source": "https://en.wikipedia.org/wiki/Mercenary_War",
+    "qid": "Q1132393"
+  },
+  {
+    "start": -241,
+    "end": -241,
+    "lat": 36.8,
+    "lon": 10.17,
+    "en": "Mercenary advance on Tunis",
+    "zh": "雇佣兵进军突尼斯",
+    "kind": "campaign",
+    "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/1%2A.html"
+  },
+  {
+    "start": -240,
+    "end": -240,
+    "lat": 37.28,
+    "lon": 9.87,
+    "en": "Mercenary siege of Hippo Diarrhytus",
+    "zh": "雇佣兵围攻希波迪亚里图斯",
+    "kind": "siege",
+    "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/1%2A.html"
+  },
+  {
+    "start": -240,
+    "end": -240,
+    "lat": 39.22,
+    "lon": 9.11,
+    "en": "Mercenary mutiny in Sardinia",
+    "zh": "撒丁岛迦太基雇佣兵叛乱",
+    "kind": "campaign",
+    "source": "https://en.wikipedia.org/wiki/Mercenary_War"
+  },
+  {
+    "start": -238,
+    "end": -238,
+    "lat": 37.06,
+    "lon": 10.06,
+    "en": "Carthaginian recovery of Utica",
+    "zh": "迦太基收复乌提卡",
+    "kind": "capture",
+    "source": "https://en.wikipedia.org/wiki/Mercenary_War"
+  },
+  {
+    "start": -238,
+    "end": -238,
+    "lat": 39.22,
+    "lon": 9.11,
+    "en": "Carthage relinquishes Sardinia to Rome",
+    "zh": "迦太基被迫放弃撒丁岛",
+    "kind": "transfer",
+    "source": "https://en.wikipedia.org/wiki/Treaty_of_Lutatius"
+  },
+  {
+    "start": -237,
+    "end": -237,
+    "lat": 36.53,
+    "lon": -6.29,
+    "en": "Hamilcar lands at Gades",
+    "zh": "哈米尔卡尔登陆加迪斯",
+    "kind": "campaign",
+    "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/2%2A.html"
+  },
+  {
+    "start": -228,
+    "end": -228,
+    "lat": 37.6,
+    "lon": -0.98,
+    "en": "Hasdrubal establishes New Carthage",
+    "zh": "哈斯德鲁巴建新迦太基",
+    "kind": "capture",
+    "source": "https://www.livius.org/sources/content/appian/appian-the-spanish-wars/appian-the-spanish-wars-2"
+  },
+  {
+    "start": -226,
+    "end": -226,
+    "lat": 40.72,
+    "lon": 0.86,
+    "en": "Ebro Treaty",
+    "zh": "罗马与迦太基的埃布罗条约",
+    "kind": "transfer",
+    "source": "https://en.wikipedia.org/wiki/Ebro_Treaty",
+    "qid": "Q188322"
+  },
+  {
+    "start": -225,
+    "end": -222,
+    "lat": 45.46,
+    "lon": 9.19,
+    "en": "Roman campaigns against the Insubres",
+    "zh": "罗马征服因苏布雷人的领地",
+    "kind": "campaign",
+    "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/2%2A.html"
+  },
+  {
+    "start": -224,
+    "end": -224,
+    "lat": 44.5,
+    "lon": 11.34,
+    "en": "Roman invasion of Boii territory",
+    "zh": "罗马进攻波伊人",
+    "kind": "campaign",
+    "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/2%2A.html"
+  },
+  {
+    "start": -223,
+    "end": -223,
+    "lat": 45.26,
+    "lon": 9.88,
+    "en": "Flaminius defeats the Insubres",
+    "zh": "弗拉米尼乌斯击败因苏布雷人",
+    "kind": "battle",
+    "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/2%2A.html"
+  },
+  {
+    "start": -221,
+    "end": -221,
+    "lat": 38.74,
+    "lon": -2.79,
+    "en": "Hannibal's campaign against the Olcades",
+    "zh": "汉尼拔征讨奥尔卡德人",
+    "kind": "campaign",
+    "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3%2A.html"
+  },
+  {
+    "start": -220,
+    "end": -220,
+    "lat": 40.97,
+    "lon": -5.67,
+    "en": "Hannibal takes Helmantica",
+    "zh": "汉尼拔攻占赫尔曼蒂卡",
+    "kind": "capture",
+    "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3%2A.html"
+  },
+  {
+    "start": -220,
+    "end": -220,
+    "lat": 39.96,
+    "lon": -3.49,
+    "en": "Battle of the Tagus",
+    "zh": "塔霍河战役",
+    "kind": "battle",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_the_Tagus_(220_BC)",
+    "qid": "Q16489592"
+  },
+  {
+    "start": -218,
+    "end": -201,
+    "lat": 41.31,
+    "lon": 16.13,
+    "en": "Second Punic War",
+    "zh": "第二次布匿战争",
+    "kind": "war",
+    "source": "https://en.wikipedia.org/wiki/Second_Punic_War",
+    "qid": "Q6271"
+  },
+  {
+    "start": -218,
+    "end": -218,
+    "lat": 36.85,
+    "lon": 10.32,
+    "en": "Roman ultimatum at Carthage",
+    "zh": "罗马使团与迦太基决裂",
+    "kind": "transfer",
+    "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3%2A.html"
+  },
+  {
+    "start": -218,
+    "end": -218,
+    "lat": 41.62,
+    "lon": 0.62,
+    "en": "Hannibal's subjugation of peoples north of the Ebro",
+    "zh": "汉尼拔征服埃布罗河以北部族",
+    "kind": "campaign",
+    "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3%2A.html"
+  },
+  {
+    "start": -218,
+    "end": -218,
+    "lat": 42.46,
+    "lon": 2.86,
+    "en": "Hannibal crosses the Pyrenees",
+    "zh": "汉尼拔翻越比利牛斯山",
+    "kind": "campaign",
+    "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3%2A.html"
+  },
+  {
+    "start": -218,
+    "end": -218,
+    "lat": 45.68,
+    "lon": 6.88,
+    "en": "Hannibal crosses the Alps",
+    "zh": "汉尼拔翻越阿尔卑斯山",
+    "kind": "campaign",
+    "source": "https://en.wikipedia.org/wiki/Hannibal's_crossing_of_the_Alps",
+    "qid": "Q1337302"
+  },
+  {
+    "start": -218,
+    "end": -218,
+    "lat": 45.07,
+    "lon": 7.69,
+    "en": "Hannibal storms the Taurini capital",
+    "zh": "汉尼拔攻陷陶里尼人都城",
+    "kind": "capture",
+    "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3%2A.html"
+  },
+  {
+    "start": -218,
+    "end": -218,
+    "lat": 42.13,
+    "lon": 3.12,
+    "en": "Gnaeus Scipio lands at Emporion",
+    "zh": "盖奈乌斯·西庇阿登陆恩波里翁",
+    "kind": "campaign",
+    "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3%2A.html"
+  },
+  {
+    "start": -218,
+    "end": -218,
+    "lat": 41.12,
+    "lon": 1.25,
+    "en": "Roman occupation of Tarraco",
+    "zh": "罗马在塔拉科建立据点",
+    "kind": "capture",
+    "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3%2A.html"
+  },
+  {
+    "start": -217,
+    "end": -217,
+    "lat": 43,
+    "lon": 12.48,
+    "en": "Maharbal ambushes the Roman cavalry in Umbria",
+    "zh": "马哈巴尔伏击罗马骑兵",
+    "kind": "battle",
+    "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3%2A.html"
+  },
+  {
+    "start": -217,
+    "end": -217,
+    "lat": 41.18,
+    "lon": 14.55,
+    "en": "Fabian delaying campaign in Italy",
+    "zh": "费边在意大利的迟滞战",
+    "kind": "campaign",
+    "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3%2A.html"
+  },
+  {
+    "start": -216,
+    "end": -216,
+    "lat": 41.11,
+    "lon": 14.21,
+    "en": "Capua allies with Hannibal",
+    "zh": "卡普阿倒向汉尼拔",
+    "kind": "transfer",
+    "source": "https://en.wikipedia.org/wiki/Second_Punic_War"
+  },
+  {
+    "start": -215,
+    "end": -215,
+    "lat": 39.22,
+    "lon": 9.11,
+    "en": "Hampsicora's revolt in Sardinia",
+    "zh": "撒丁岛汉普西科拉起义",
+    "kind": "campaign",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Decimomannu"
+  },
+  {
+    "start": -214,
+    "end": -214,
+    "lat": 37.07,
+    "lon": 15.29,
+    "en": "Syracuse breaks with Rome",
+    "zh": "叙拉古倒向迦太基",
+    "kind": "transfer",
+    "source": "https://en.wikipedia.org/wiki/Siege_of_Syracuse_(213–212_BC)"
+  },
+  {
+    "start": -214,
+    "end": -214,
+    "lat": 41.11,
+    "lon": 14.21,
+    "en": "Roman recapture of Casilinum",
+    "zh": "罗马收复卡西利努姆",
+    "kind": "capture",
+    "source": "https://en.wikipedia.org/wiki/Second_Punic_War"
+  },
+  {
+    "start": -212,
+    "end": -212,
+    "lat": 39.68,
+    "lon": -0.28,
+    "en": "Roman recovery of Saguntum",
+    "zh": "罗马收复萨贡托",
+    "kind": "capture",
+    "source": "https://en.wikipedia.org/wiki/Second_Punic_War"
+  },
+  {
+    "start": -211,
+    "end": -211,
+    "lat": 41.11,
+    "lon": 14.21,
+    "en": "Surrender of Capua to Rome",
+    "zh": "卡普阿向罗马投降",
+    "kind": "transfer",
+    "source": "https://en.wikipedia.org/wiki/Second_Punic_War"
+  },
+  {
+    "start": -210,
+    "end": -210,
+    "lat": 41.44,
+    "lon": 16.04,
+    "en": "Marcellus recovers Salapia",
+    "zh": "马塞卢斯收复萨拉皮亚",
+    "kind": "capture",
+    "source": "https://en.wikipedia.org/wiki/Second_Punic_War"
+  },
+  {
+    "start": -208,
+    "end": -208,
+    "lat": 40.93,
+    "lon": 15.82,
+    "en": "Ambush of Marcellus near Venusia",
+    "zh": "马塞卢斯在韦努西亚附近遇伏",
+    "kind": "battle",
+    "source": "https://en.wikipedia.org/wiki/Second_Punic_War"
+  },
+  {
+    "start": -207,
+    "end": -207,
+    "lat": 45.05,
+    "lon": 9.69,
+    "en": "Hasdrubal besieges Placentia",
+    "zh": "哈斯德鲁巴围攻普拉肯提亚",
+    "kind": "siege",
+    "source": "https://en.wikipedia.org/wiki/Second_Punic_War"
+  },
+  {
+    "start": -206,
+    "end": -206,
+    "lat": 37.29,
+    "lon": -4.88,
+    "en": "Roman siege of Astapa",
+    "zh": "罗马围攻阿斯塔帕",
+    "kind": "siege",
+    "source": "https://www.livius.org/sources/content/appian/appian-the-spanish-wars/appian-the-spanish-wars-7"
+  },
+  {
+    "start": -206,
+    "end": -206,
+    "lat": 39.15,
+    "lon": -0.26,
+    "en": "Mutiny at Sucro",
+    "zh": "苏克罗兵变",
+    "kind": "campaign",
+    "source": "https://www.livius.org/sources/content/appian/appian-the-spanish-wars/appian-the-spanish-wars-7"
+  },
+  {
+    "start": -206,
+    "end": -206,
+    "lat": 36.53,
+    "lon": -6.29,
+    "en": "Gades submits to Rome",
+    "zh": "加迪斯归附罗马",
+    "kind": "transfer",
+    "source": "https://www.livius.org/sources/content/appian/appian-the-spanish-wars/appian-the-spanish-wars-8"
+  },
+  {
+    "start": -205,
+    "end": -205,
+    "lat": 44.41,
+    "lon": 8.93,
+    "en": "Mago captures Genua",
+    "zh": "马戈攻占热那亚",
+    "kind": "capture",
+    "source": "https://en.wikipedia.org/wiki/Second_Punic_War"
+  },
+  {
+    "start": -205,
+    "end": -205,
+    "lat": 38.22,
+    "lon": 16.25,
+    "en": "Scipio recovers Locri",
+    "zh": "西庇阿收复洛克里",
+    "kind": "capture",
+    "source": "https://en.wikipedia.org/wiki/Second_Punic_War"
+  },
+  {
+    "start": -204,
+    "end": -204,
+    "lat": 37.16,
+    "lon": 10.18,
+    "en": "Scipio lands near Utica",
+    "zh": "西庇阿在乌提卡附近登陆",
+    "kind": "campaign",
+    "source": "https://en.wikipedia.org/wiki/Roman_invasion_of_Africa_(204–201_BC)"
+  },
+  {
+    "start": -203,
+    "end": -203,
+    "lat": 37.06,
+    "lon": 10.06,
+    "en": "Scipio's negotiations with Syphax",
+    "zh": "西庇阿与西法克斯停战谈判",
+    "kind": "transfer",
+    "source": "https://en.wikipedia.org/wiki/Roman_invasion_of_Africa_(204–201_BC)"
+  },
+  {
+    "start": -203,
+    "end": -203,
+    "lat": 36.8,
+    "lon": 10.17,
+    "en": "Scipio occupies Tunis",
+    "zh": "西庇阿占领突尼斯",
+    "kind": "capture",
+    "source": "https://en.wikipedia.org/wiki/Roman_invasion_of_Africa_(204–201_BC)"
+  },
+  {
+    "start": -203,
+    "end": -203,
+    "lat": 37.06,
+    "lon": 10.06,
+    "en": "Carthaginian naval attack at Utica",
+    "zh": "迦太基舰队袭击乌提卡罗马舰队",
+    "kind": "battle",
+    "source": "https://en.wikipedia.org/wiki/Roman_invasion_of_Africa_(204–201_BC)"
+  },
+  {
+    "start": -203,
+    "end": -203,
+    "lat": 35.67,
+    "lon": 10.88,
+    "en": "Hannibal's evacuation to Africa",
+    "zh": "汉尼拔撤离意大利返回非洲",
+    "kind": "campaign",
+    "source": "https://en.wikipedia.org/wiki/Roman_invasion_of_Africa_(204–201_BC)"
+  },
+  {
+    "start": -203,
+    "end": -203,
+    "lat": 36.85,
+    "lon": 10.32,
+    "en": "Preliminary armistice between Rome and Carthage",
+    "zh": "罗马与迦太基议定临时停战",
+    "kind": "transfer",
+    "source": "https://en.wikipedia.org/wiki/Roman_invasion_of_Africa_(204–201_BC)"
+  },
+  {
+    "start": -202,
+    "end": -202,
+    "lat": 36.3,
+    "lon": 9.45,
+    "en": "Hannibal and Scipio confer before Zama",
+    "zh": "汉尼拔与西庇阿扎马会谈",
+    "kind": "transfer",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Zama"
+  },
+  {
+    "start": -201,
+    "end": -201,
+    "lat": 36.85,
+    "lon": 10.32,
+    "en": "Peace settlement ending the Second Punic War",
+    "zh": "迦太基接受罗马和约并放弃海外领地",
+    "kind": "transfer",
+    "source": "https://en.wikipedia.org/wiki/Second_Punic_War"
+  },
+  {
+    "start": -200,
+    "end": -200,
+    "lat": 45.05,
+    "lon": 9.69,
+    "en": "Gallic sack of Placentia",
+    "zh": "高卢联军劫掠普拉肯提亚",
+    "kind": "capture",
+    "source": "https://en.wikipedia.org/wiki/Roman–Gallic_wars"
+  },
+  {
+    "start": -197,
+    "end": -197,
+    "lat": 41.12,
+    "lon": 1.25,
+    "en": "Rome establishes Hispania Citerior and Ulterior",
+    "zh": "罗马设立近西班牙与远西班牙",
+    "kind": "transfer",
+    "source": "https://en.wikipedia.org/wiki/Hispania_Citerior"
+  },
+  {
+    "start": -197,
+    "end": -195,
+    "lat": 42.13,
+    "lon": 3.12,
+    "en": "Iberian revolt against Rome",
+    "zh": "伊比利亚反罗马起义",
+    "kind": "war",
+    "source": "https://en.wikipedia.org/wiki/Roman_conquest_of_the_Iberian_Peninsula"
+  },
+  {
+    "start": -193,
+    "end": -193,
+    "lat": 39.86,
+    "lon": -4.03,
+    "en": "Roman victory near Toletum",
+    "zh": "罗马击败托莱图姆附近的联军",
+    "kind": "battle",
+    "source": "https://en.wikipedia.org/wiki/Roman_conquest_of_the_Iberian_Peninsula"
+  },
+  {
+    "start": -192,
+    "end": -192,
+    "lat": 39.86,
+    "lon": -4.03,
+    "en": "Roman capture of Toletum",
+    "zh": "罗马攻占托莱图姆",
+    "kind": "capture",
+    "source": "https://en.wikipedia.org/wiki/Roman_conquest_of_the_Iberian_Peninsula"
+  },
+  {
+    "start": -191,
+    "end": -191,
+    "lat": 44.5,
+    "lon": 11.34,
+    "en": "Submission of the Boii to Rome",
+    "zh": "波伊人向罗马投降",
+    "kind": "transfer",
+    "source": "https://en.wikipedia.org/wiki/Roman–Gallic_wars"
+  },
+  {
+    "start": -181,
+    "end": -179,
+    "lat": 41.55,
+    "lon": -1.96,
+    "en": "First Celtiberian War",
+    "zh": "第一次凯尔特伊比利亚战争",
+    "kind": "war",
+    "source": "https://en.wikipedia.org/wiki/First_Celtiberian_War",
+    "qid": "Q1230787"
+  },
+  {
+    "start": -180,
+    "end": -180,
+    "lat": 44.08,
+    "lon": 10.11,
+    "en": "Roman deportation of the Apuani",
+    "zh": "罗马强迁阿普阿尼人",
+    "kind": "transfer",
+    "source": "https://en.wikipedia.org/wiki/Apuani"
+  },
+  {
+    "start": -179,
+    "end": -179,
+    "lat": 41.55,
+    "lon": -1.96,
+    "en": "Gracchus' settlement with the Celtiberians",
+    "zh": "格拉古与凯尔特伊比利亚人缔约",
+    "kind": "transfer",
+    "source": "https://en.wikipedia.org/wiki/First_Celtiberian_War"
+  },
+  {
+    "start": -155,
+    "end": -139,
+    "lat": 39.48,
+    "lon": -7.5,
+    "en": "Lusitanian Wars",
+    "zh": "卢西塔尼亚战争",
+    "kind": "war",
+    "source": "https://en.wikipedia.org/wiki/Lusitanian_Wars",
+    "qid": "Q1202928"
+  },
+  {
+    "start": -154,
+    "end": -151,
+    "lat": 41.81,
+    "lon": -2.44,
+    "en": "Second Celtiberian War",
+    "zh": "第二次凯尔特伊比利亚战争",
+    "kind": "war",
+    "source": "https://en.wikipedia.org/wiki/Second_Celtiberian_War",
+    "qid": "Q30671673"
+  },
+  {
+    "start": -153,
+    "end": -153,
+    "lat": 41.81,
+    "lon": -2.44,
+    "en": "Nobilior's defeat outside Numantia",
+    "zh": "诺比利奥尔在努曼提亚城下战败",
+    "kind": "battle",
+    "source": "https://www.livius.org/sources/content/appian/appian-the-spanish-wars/appian-the-spanish-wars-10"
+  },
+  {
+    "start": -152,
+    "end": -152,
+    "lat": 41.17,
+    "lon": -2.44,
+    "en": "Marcellus accepts the surrender of Ocilis",
+    "zh": "马塞卢斯接受奥基利斯投降",
+    "kind": "capture",
+    "source": "https://www.livius.org/sources/content/appian/appian-the-spanish-wars/appian-the-spanish-wars-10"
+  },
+  {
+    "start": -151,
+    "end": -151,
+    "lat": 41.81,
+    "lon": -2.44,
+    "en": "Marcellus negotiates peace at Numantia",
+    "zh": "马塞卢斯与凯尔特伊比利亚人议和",
+    "kind": "transfer",
+    "source": "https://www.livius.org/sources/content/appian/appian-the-spanish-wars/appian-the-spanish-wars-10"
+  },
+  {
+    "start": -151,
+    "end": -151,
+    "lat": 41.22,
+    "lon": -4.52,
+    "en": "Lucullus captures Cauca",
+    "zh": "卢库卢斯攻陷考卡",
+    "kind": "capture",
+    "source": "https://www.livius.org/sources/content/appian/appian-the-spanish-wars/appian-the-spanish-wars-11"
+  },
+  {
+    "start": -151,
+    "end": -151,
+    "lat": 41.99,
+    "lon": -5.64,
+    "en": "Lucullus besieges Intercatia",
+    "zh": "卢库卢斯围攻因特卡提亚",
+    "kind": "siege",
+    "source": "https://www.livius.org/sources/content/appian/appian-the-spanish-wars/appian-the-spanish-wars-11"
+  },
+  {
+    "start": -151,
+    "end": -151,
+    "lat": 42.01,
+    "lon": -4.53,
+    "en": "Lucullus besieges Pallantia",
+    "zh": "卢库卢斯围攻帕兰提亚",
+    "kind": "siege",
+    "source": "https://www.livius.org/sources/content/appian/appian-the-spanish-wars/appian-the-spanish-wars-11"
+  },
+  {
+    "start": -151,
+    "end": -151,
+    "lat": 36.4,
+    "lon": 8.8,
+    "en": "Battle of Oroscopa",
+    "zh": "奥罗斯科帕战役",
+    "kind": "battle",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Oroscopa",
+    "qid": "Q9377248"
+  },
+  {
+    "start": -149,
+    "end": -146,
+    "lat": 36.85,
+    "lon": 10.32,
+    "en": "Third Punic War",
+    "zh": "第三次布匿战争",
+    "kind": "war",
+    "source": "https://en.wikipedia.org/wiki/Third_Punic_War",
+    "qid": "Q6334"
+  },
+  {
+    "start": -149,
+    "end": -149,
+    "lat": 37.06,
+    "lon": 10.06,
+    "en": "Utica submits to Rome",
+    "zh": "乌提卡归附罗马",
+    "kind": "transfer",
+    "source": "https://en.wikipedia.org/wiki/Third_Punic_War"
+  },
+  {
+    "start": -149,
+    "end": -149,
+    "lat": 37.06,
+    "lon": 10.06,
+    "en": "Roman consuls land at Utica",
+    "zh": "罗马执政官率军在乌提卡登陆",
+    "kind": "campaign",
+    "source": "https://en.wikipedia.org/wiki/Third_Punic_War"
+  },
+  {
+    "start": -149,
+    "end": -149,
+    "lat": 37.06,
+    "lon": 10.06,
+    "en": "Roman ultimatum to abandon Carthage",
+    "zh": "罗马要求迦太基人弃城内迁",
+    "kind": "transfer",
+    "source": "https://www.livius.org/sources/content/appian/appians-histories?level=9.18"
+  },
+  {
+    "start": -149,
+    "end": -149,
+    "lat": 36.86,
+    "lon": 10.33,
+    "en": "Carthaginian sortie against Roman siege engines",
+    "zh": "迦太基人夜袭罗马攻城器械",
+    "kind": "battle",
+    "source": "https://www.livius.org/sources/content/appian/appians-histories?level=9.20"
+  },
+  {
+    "start": -148,
+    "end": -148,
+    "lat": 37.28,
+    "lon": 9.87,
+    "en": "Piso besieges Hippo Diarrhytus",
+    "zh": "皮索围攻希波迪亚里图斯",
+    "kind": "siege",
+    "source": "https://www.livius.org/sources/content/appian/appians-histories?level=9.22"
+  },
+  {
+    "start": -147,
+    "end": -147,
+    "lat": 36.87,
+    "lon": 10.32,
+    "en": "Scipio Aemilianus storms Megara",
+    "zh": "小西庇阿夜袭麦加拉",
+    "kind": "battle",
+    "source": "https://www.livius.org/sources/content/appian/appians-histories?level=9.24"
+  },
+  {
+    "start": -147,
+    "end": -147,
+    "lat": 36.86,
+    "lon": 10.29,
+    "en": "Roman blockade of the Carthaginian isthmus",
+    "zh": "罗马封锁迦太基地峡",
+    "kind": "campaign",
+    "source": "https://www.livius.org/sources/content/appian/appians-histories?level=9.24"
+  },
+  {
+    "start": -147,
+    "end": -147,
+    "lat": 36.84,
+    "lon": 10.33,
+    "en": "Roman construction of the harbor mole at Carthage",
+    "zh": "罗马修堤封锁迦太基港",
+    "kind": "campaign",
+    "source": "https://www.livius.org/sources/content/appian/appians-histories?level=9.25"
+  },
+  {
+    "start": -147,
+    "end": -147,
+    "lat": 36.84,
+    "lon": 10.33,
+    "en": "Roman assault on Carthage's outer quay",
+    "zh": "罗马攻占迦太基外港防波堤",
+    "kind": "battle",
+    "source": "https://www.livius.org/sources/content/appian/appians-histories?level=9.25"
+  },
+  {
+    "start": -146,
+    "end": -146,
+    "lat": 36.85,
+    "lon": 10.32,
+    "en": "Street fighting on the approach to Byrsa",
+    "zh": "迦太基比尔萨山巷战",
+    "kind": "battle",
+    "source": "https://www.livius.org/sources/content/appian/appians-histories?level=9.26"
+  },
+  {
+    "start": -146,
+    "end": -146,
+    "lat": 36.85,
+    "lon": 10.32,
+    "en": "Fall and destruction of Carthage",
+    "zh": "迦太基城陷落与毁灭",
+    "kind": "capture",
+    "source": "https://www.livius.org/sources/content/appian/appians-histories?level=9.27"
+  },
+  {
+    "start": -146,
+    "end": -146,
+    "lat": 37.06,
+    "lon": 10.06,
+    "en": "Establishment of the Roman province of Africa",
+    "zh": "罗马设立阿非利加行省",
+    "kind": "transfer",
+    "source": "https://en.wikipedia.org/wiki/Third_Punic_War"
+  },
+  {
+    "start": -146,
+    "end": -146,
+    "lat": 39.86,
+    "lon": -4.03,
+    "en": "Viriathus raids Carpetania",
+    "zh": "维里阿图斯袭击卡尔佩塔尼亚",
+    "kind": "campaign",
+    "source": "https://www.livius.org/sources/content/appian/appian-the-spanish-wars/appian-the-spanish-wars-13"
+  },
+  {
+    "start": -145,
+    "end": -144,
+    "lat": 37.24,
+    "lon": -5.11,
+    "en": "Maximus campaigns against Viriathus",
+    "zh": "马克西穆斯讨伐维里阿图斯",
+    "kind": "campaign",
+    "source": "https://www.livius.org/sources/content/appian/appian-the-spanish-wars/appian-the-spanish-wars-13"
+  },
+  {
+    "start": -143,
+    "end": -133,
+    "lat": 41.81,
+    "lon": -2.44,
+    "en": "Numantine War",
+    "zh": "努曼提亚战争",
+    "kind": "war",
+    "source": "https://en.wikipedia.org/wiki/Numantine_War",
+    "qid": "Q1503611"
+  },
+  {
+    "start": -140,
+    "end": -140,
+    "lat": 37.38,
+    "lon": -5.98,
+    "en": "Servilianus makes peace with Viriathus",
+    "zh": "塞尔维利亚努斯与维里阿图斯和谈",
+    "kind": "transfer",
+    "source": "https://www.livius.org/sources/content/appian/appian-the-spanish-wars/appian-the-spanish-wars-14"
+  },
+  {
+    "start": -138,
+    "end": -138,
+    "lat": 41.55,
+    "lon": -8.43,
+    "en": "Brutus crosses the Douro",
+    "zh": "布鲁图斯越过杜罗河",
+    "kind": "campaign",
+    "source": "https://www.livius.org/sources/content/appian/appian-the-spanish-wars/appian-the-spanish-wars-15"
+  },
+  {
+    "start": -137,
+    "end": -137,
+    "lat": 41.81,
+    "lon": -2.44,
+    "en": "Mancinus' agreement at Numantia",
+    "zh": "曼基努斯在努曼提亚订立和约",
+    "kind": "transfer",
+    "source": "https://www.livius.org/sources/content/appian/appian-the-spanish-wars/appian-the-spanish-wars-16"
+  },
+  {
+    "start": -133,
+    "end": -133,
+    "lat": 41.81,
+    "lon": -2.44,
+    "en": "Fall of Numantia",
+    "zh": "努曼提亚陷落",
+    "kind": "capture",
+    "source": "https://en.wikipedia.org/wiki/Numantine_War"
+  }
+]

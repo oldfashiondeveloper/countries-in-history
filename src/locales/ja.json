@@ -1,6 +1,15 @@
 {
   "dict": {
     "claim": "領有権の主張",
+    "siege": "包囲戦",
+    "legend": "叙事詩の伝承",
+    "traditional": "伝承上の年代",
+    "transfer": "引き渡し",
+    "capture": "攻略",
+    "northeast": "中国東北部の主権は中国にありました。ソ連軍は1946年5月までに大部分から撤退しました。旅順基地と大連港には別の取り決めがあり、国共内戦の細かな戦線は表示していません。",
+    "war": "戦争",
+    "campaign": "戦役",
+    "warNote": "マーカーは広い地域で起きた戦いの代表地点です。実際の戦闘は複数の場所で行われました。",
     "claimNote": "破線は1803年のルイジアナ購入後、1818年と1819年の条約締結前に米国が領有を主張したおおよその範囲です。境界には争いがあり、この地域の多くで先住民族が主権を保っていました。",
     "title": "ChronoAtlas",
     "help": "ヘルプと出典",
@@ -72,24 +81,40 @@
     "previousMap": "前の地図",
     "nextMap": "次の地図",
     "about": "この地図について",
-    "short": {},
-    "war": "戦争",
-    "campaign": "戦役",
-    "siege": "包囲戦",
-    "warNote": "マーカーは広い地域で起きた戦いの代表地点です。実際の戦闘は複数の場所で行われました。",
-    "transfer": "引き渡し",
-    "capture": "攻略",
-    "northeast": "中国東北部の主権は中国にありました。ソ連軍は1946年5月までに大部分から撤退しました。旅順基地と大連港には別の取り決めがあり、国共内戦の細かな戦線は表示していません。",
-    "legend": "叙事詩の伝承",
-    "traditional": "伝承上の年代"
+    "short": {
+      "Louisiana Purchase": "ルイジアナ買収",
+      "Union of Soviet Socialist Republics": "ソ連",
+      "Republic of China": "中華民国",
+      "Mongolian People's Republic": "モンゴル人民共和国",
+      "Republic of Turkey": "トルコ",
+      "Nazi Germany": "ナチス・ドイツ",
+      "Kingdom of Saudi Arabia": "サウジアラビア",
+      "Republic of India": "インド",
+      "Pahlavi Dynasty": "イラン",
+      "Kingdom of Egypt": "エジプト",
+      "Kingdom of Afghanistan": "アフガニスタン",
+      "Kingdom of Thailand": "タイ",
+      "Empire of Japan": "大日本帝国",
+      "United States of America": "アメリカ合衆国",
+      "Commonwealth of Australia": "オーストラリア",
+      "Unitary State of Brazil": "ブラジル",
+      "Russian Federation": "ロシア",
+      "People's Republic of China": "中国",
+      "First French Empire": "フランス第一帝政",
+      "Republic of Brazil": "ブラジル",
+      "Argentine Republic": "アルゼンチン",
+      "Republic of Indonesia": "インドネシア",
+      "Kingdom of Spain": "スペイン"
+    },
+    "changes": "領土の変遷"
   },
   "info": {
+    "title": "ChronoAtlas — 世界の歴史をたどる地図",
     "heading": "世界の歴史をたどる地図",
     "faq": "よくある質問と出典",
     "explore": "主な戦いを調べる",
-    "more": "ほかの戦い",
     "top": "地球儀に戻る",
-    "desc": "紀元前3400年から西暦2024年までの国境の移り変わりを3D地球儀でたどれます。歴史上の1,553の国・政権の名称と、{count}件の戦争・戦役・戦闘を検索できます。",
+    "desc": "紀元前3400年から西暦2024年までの国境の移り変わりを3D地球儀でたどれます。歴史上の{polities}の国・政権の名称と、{count}件の戦争・戦役・戦闘を検索できます。",
     "items": [
       [
         "地球儀や年表はどう操作しますか？",
@@ -97,7 +122,7 @@
       ],
       [
         "国境のデータはどこから来ていますか？",
-        "J. S. BennettとSeshat Global History Databankによる{dataset}を{license}に基づいて加工しました。重複する集団を除き、境界の座標を簡略化しました。収録データは11,560件で、地図の切り替え時点は全部で529あります。詳しくは{study}をご覧ください。 {newberry} · {canada} · {northeast}"
+        "J. S. BennettとSeshat Global History Databankによる{dataset}を{license}に基づいて加工しました。重複する集団を除き、境界の座標を簡略化しました。収録データは{records}件で、地図の切り替え時点は全部で{snapshots}あります。詳しくは{study}をご覧ください。 {newberry} · {canada} · {northeast}"
       ],
       [
         "境界はどの程度正確ですか？",
@@ -109,7 +134,7 @@
       ],
       [
         "戦争や戦闘の記録の出典は何ですか？",
-        "{qlever}を通じて取得した{wiki}のデータを、中国史の資料で補いました。各出来事を選ぶと出典を確認できます。複数年にわたる出来事は該当するすべての年に表示されます。一つの地点が戦役全体を表す場合があります。一部の名称は出典の言語でのみ表示します。 {qin} · {alexander}"
+        "{qlever}を通じて取得した{wiki}のデータを、中国史の資料で補いました。各出来事を選ぶと出典を確認できます。複数年にわたる出来事は該当するすべての年に表示されます。一つの地点が戦役全体を表す場合があります。一部の名称には機械翻訳や戦闘・包囲戦の定型表現を使い、地名は原綴りのままの場合があります。 {qin} · {alexander} · {rome} · {islam}"
       ],
       [
         "一部のマーカーが表示されないのはなぜですか？",
@@ -126,7 +151,8 @@
     ],
     "study": "研究論文",
     "method": "作成方法",
-    "dependencies": "第三者製コンポーネント"
+    "dependencies": "第三者製コンポーネント",
+    "more": "ほかの戦い"
   },
   "summaries": {
     "Q38789": "1942年夏、ドイツ軍はボルガ川沿いのスターリングラードに進撃した。市街戦を耐え抜いたソ連軍が逆に包囲し、1943年2月に包囲下の最後のドイツ軍部隊が降伏した。",

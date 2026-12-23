@@ -11,6 +11,7 @@ assert.ok(read('robots.txt').includes('Sitemap: ' + pages[0].href + 'sitemap.xml
 for (const url of pages) {
   const file = url.pathname.slice(pages[0].pathname.length) + 'index.html'
   const page = read(file)
+  assert.doesNotMatch(page, /\{(?:polities|records|snapshots|count)\}/, file)
   assert.ok(page.includes('<link rel="canonical" href="' + url.href + '">'), file)
   assert.ok(page.includes('hreflang="zh-Hans"') && page.includes('hreflang="en"'))
   assert.ok(page.includes('type="module"') && page.includes('.css'))
@@ -34,6 +35,18 @@ assert.deepEqual(
   gunzipSync(readFileSync('dist/data/battles/events.bin')),
   readFileSync('public/data/battles/index.json'),
 )
+// A populated title file is only useful if the runtime will actually use it.
+const events = JSON.parse(gunzipSync(readFileSync('dist/data/battles/events.bin')))
+const languages = JSON.parse(readFileSync('src/locales/languages.json', 'utf8'))
+for (const code of Object.keys(languages)) {
+  const titles = JSON.parse(readFileSync('public/data/labels/' + code + '.json', 'utf8'))
+  const { names } = JSON.parse(gunzipSync(readFileSync('dist/data/locale/' + code + '.bin')))
+  for (const event of events) {
+    const text = (code === 'zh' && event.zh) || names[event.id] || event.name
+    assert.equal(text, titles[event.id], 'Incorrect bundled title for ' + code + ' ' + event.id)
+  }
+}
+console.log('Verified all event names in', Object.keys(languages).length, 'production locales.')
 const secrets = existsSync('.env')
   ? Object.entries(parseEnv(readFileSync('.env', 'utf8')))
       .filter(([k, v]) => k.startsWith('CLOUDFLARE_') && v.length > 7)

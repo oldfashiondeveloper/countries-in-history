@@ -1,0 +1,870 @@
+[
+  {
+    "en": "Roman annexation of Ptolemaic Egypt",
+    "zh": "罗马吞并托勒密埃及",
+    "start": -30,
+    "end": -30,
+    "lat": 31.2,
+    "lon": 29.91,
+    "kind": "transfer",
+    "source": "https://www.metmuseum.org/de/essays/roman-egypt"
+  },
+  {
+    "en": "Cantabrian Wars",
+    "zh": "坎塔布里亚战争",
+    "start": -29,
+    "end": -19,
+    "lat": 43,
+    "lon": -4.7,
+    "kind": "war",
+    "source": "https://en.wikipedia.org/wiki/Cantabrian_Wars",
+    "qid": "Q1340107"
+  },
+  {
+    "en": "Crassus’ campaigns on the lower Danube",
+    "zh": "克拉苏远征多瑙河下游",
+    "start": -29,
+    "end": -28,
+    "lat": 43.8,
+    "lon": 23.2,
+    "kind": "campaign",
+    "source": "https://en.wikipedia.org/wiki/Marcus_Licinius_Crassus_(consul_30_BC)"
+  },
+  {
+    "en": "Aelius Gallus’ Arabian expedition",
+    "zh": "埃利乌斯·加卢斯远征阿拉伯",
+    "start": -26,
+    "end": -25,
+    "lat": 15.43,
+    "lon": 45.34,
+    "kind": "campaign",
+    "source": "https://en.wikipedia.org/wiki/Aelius_Gallus"
+  },
+  {
+    "en": "Kushite capture of Syene",
+    "zh": "库施攻占叙埃涅",
+    "start": -25,
+    "end": -25,
+    "lat": 24.09,
+    "lon": 32.9,
+    "kind": "capture",
+    "source": "https://en.wikipedia.org/wiki/Amanirenas"
+  },
+  {
+    "en": "Petronius’ campaigns against Kush",
+    "zh": "佩特罗尼乌斯远征库施",
+    "start": -25,
+    "end": -22,
+    "lat": 23.2,
+    "lon": 32.75,
+    "kind": "campaign",
+    "source": "https://en.wikipedia.org/wiki/Gaius_Petronius"
+  },
+  {
+    "en": "Roman conquest of the Salassi",
+    "zh": "罗马征服萨拉西人",
+    "start": -25,
+    "end": -25,
+    "lat": 45.74,
+    "lon": 7.32,
+    "kind": "campaign",
+    "source": "https://en.wikipedia.org/wiki/Salassi"
+  },
+  {
+    "en": "Augustus’ annexation of Galatia",
+    "zh": "奥古斯都吞并加拉太",
+    "start": -25,
+    "end": -25,
+    "lat": 39.93,
+    "lon": 32.85,
+    "kind": "transfer",
+    "source": "https://en.wikipedia.org/wiki/Galatia_(Roman_province)"
+  },
+  {
+    "en": "Augustus’ grant of Mauretania to Juba II",
+    "zh": "奥古斯都将毛里塔尼亚交给尤巴二世",
+    "start": -25,
+    "end": -25,
+    "lat": 35.4,
+    "lon": 0.5,
+    "kind": "transfer",
+    "source": "https://en.wikipedia.org/wiki/Tacfarinas"
+  },
+  {
+    "en": "Roman sack of Napata",
+    "zh": "罗马军洗劫纳帕塔",
+    "start": -23,
+    "end": -23,
+    "lat": 18.53,
+    "lon": 31.84,
+    "kind": "capture",
+    "source": "https://land.igad.int/index.php/documents-1/countries/sudan/rural-development-6/1151-sudan-a-country-study/file#page=64"
+  },
+  {
+    "en": "Roman installation of Tigranes III in Armenia",
+    "zh": "罗马拥立提格兰三世为亚美尼亚国王",
+    "start": -20,
+    "end": -20,
+    "lat": 39.88,
+    "lon": 44.58,
+    "kind": "transfer",
+    "source": "https://www.livius.org/articles/person/tigranes-iii"
+  },
+  {
+    "en": "Balbus’ expedition against the Garamantes",
+    "zh": "巴尔布斯远征加拉曼特人",
+    "start": -19,
+    "end": -19,
+    "lat": 26.54,
+    "lon": 13.06,
+    "kind": "campaign",
+    "source": "https://en.wikipedia.org/wiki/Lucius_Cornelius_Balbus_(proconsul)"
+  },
+  {
+    "en": "Lollian disaster",
+    "zh": "洛利乌斯惨败",
+    "start": -16,
+    "end": -16,
+    "lat": 51,
+    "lon": 6.8,
+    "kind": "battle",
+    "source": "https://en.wikipedia.org/wiki/Clades_Lolliana",
+    "qid": "Q1094641"
+  },
+  {
+    "en": "Roman takeover of Noricum",
+    "zh": "罗马接管诺里库姆",
+    "start": -16,
+    "end": -16,
+    "lat": 46.68,
+    "lon": 14.36,
+    "kind": "transfer",
+    "source": "https://en.wikipedia.org/wiki/Noricum"
+  },
+  {
+    "en": "Conquest of Raetia by Tiberius and Drusus",
+    "zh": "提比略与德鲁苏斯征服雷蒂亚",
+    "start": -15,
+    "end": -15,
+    "lat": 47.64,
+    "lon": 10.7,
+    "kind": "campaign",
+    "source": "https://en.wikipedia.org/wiki/Raetia"
+  },
+  {
+    "en": "Roman campaigns in Germania",
+    "zh": "罗马征服日耳曼尼亚的战争",
+    "start": -12,
+    "end": 16,
+    "lat": 51.66,
+    "lon": 6.45,
+    "kind": "war",
+    "source": "https://en.wikipedia.org/wiki/Roman_campaigns_in_Germania_(12_BC_–_AD_16)",
+    "qid": "Q3348645"
+  },
+  {
+    "en": "Tiberius’ Pannonian campaigns",
+    "zh": "提比略征服潘诺尼亚",
+    "start": -12,
+    "end": -9,
+    "lat": 45.49,
+    "lon": 16.37,
+    "kind": "campaign",
+    "source": "https://en.wikipedia.org/wiki/Illyricum_(Roman_province)"
+  },
+  {
+    "en": "Drusus’ advance to the Elbe",
+    "zh": "德鲁苏斯进军易北河",
+    "start": -12,
+    "end": -9,
+    "lat": 52.12,
+    "lon": 11.62,
+    "kind": "campaign",
+    "source": "https://en.wikipedia.org/wiki/Roman_campaigns_in_Germania_(12_BC_–_AD_16)"
+  },
+  {
+    "en": "Battle of Arbalo",
+    "zh": "阿尔巴洛战役",
+    "start": -11,
+    "end": -11,
+    "lat": 51.8,
+    "lon": 8.9,
+    "kind": "battle",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Arbalo",
+    "qid": "Q2237314"
+  },
+  {
+    "en": "Battle of the Lupia River",
+    "zh": "利珀河战役",
+    "start": -11,
+    "end": -11,
+    "lat": 51.7,
+    "lon": 7.15,
+    "kind": "battle",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_the_Lupia_River",
+    "qid": "Q3775593"
+  },
+  {
+    "en": "Tiberius’ first campaigns beyond the Rhine",
+    "zh": "提比略在莱茵河东岸的首次远征",
+    "start": -8,
+    "end": -7,
+    "lat": 51.62,
+    "lon": 6.68,
+    "kind": "campaign",
+    "source": "https://en.wikipedia.org/wiki/Roman_campaigns_in_Germania_(12_BC_–_AD_16)"
+  },
+  {
+    "en": "Tiberius’ advance to the lower Elbe",
+    "zh": "提比略进军易北河下游",
+    "start": 4,
+    "end": 5,
+    "lat": 53.23,
+    "lon": 10.61,
+    "kind": "campaign",
+    "source": "https://en.wikipedia.org/wiki/Roman_campaigns_in_Germania_(12_BC_–_AD_16)"
+  },
+  {
+    "en": "Great Illyrian Revolt",
+    "zh": "伊利里亚大起义",
+    "start": 6,
+    "end": 9,
+    "lat": 44.98,
+    "lon": 19.61,
+    "kind": "war",
+    "source": "https://en.wikipedia.org/wiki/Bellum_Batonianum",
+    "qid": "Q1265861"
+  },
+  {
+    "en": "Roman takeover of Judaea, Samaria and Idumaea",
+    "zh": "罗马接管犹太、撒马利亚与以土买",
+    "start": 6,
+    "end": 6,
+    "lat": 32.5,
+    "lon": 34.9,
+    "kind": "transfer",
+    "source": "https://en.wikipedia.org/wiki/Judaea_(Roman_province)"
+  },
+  {
+    "en": "Germanicus’ campaigns in Germania",
+    "zh": "日耳曼尼库斯远征日耳曼尼亚",
+    "start": 14,
+    "end": 16,
+    "lat": 52.25,
+    "lon": 8.48,
+    "kind": "campaign",
+    "source": "https://en.wikipedia.org/wiki/Roman_campaigns_in_Germania_(12_BC_–_AD_16)"
+  },
+  {
+    "en": "Battle at Pontes Longi",
+    "zh": "长桥战役",
+    "start": 15,
+    "end": 15,
+    "lat": 52.4,
+    "lon": 8,
+    "kind": "battle",
+    "source": "https://en.wikipedia.org/wiki/Battle_at_Pontes_Longi",
+    "qid": "Q1707087"
+  },
+  {
+    "en": "Roman withdrawal to the Rhine after Germanicus’ campaigns",
+    "zh": "罗马结束日耳曼尼亚远征并撤回莱茵河",
+    "start": 16,
+    "end": 16,
+    "lat": 51.66,
+    "lon": 6.45,
+    "kind": "transfer",
+    "source": "https://en.wikipedia.org/wiki/Roman_campaigns_in_Germania_(12_BC_–_AD_16)"
+  },
+  {
+    "en": "Tiberius’ annexation of Cappadocia",
+    "zh": "提比略吞并卡帕多基亚",
+    "start": 17,
+    "end": 17,
+    "lat": 38.72,
+    "lon": 35.49,
+    "kind": "transfer",
+    "source": "https://en.wikipedia.org/wiki/Cappadocia_(Roman_province)"
+  },
+  {
+    "en": "First Roman annexation of Commagene",
+    "zh": "罗马首次吞并科马基尼",
+    "start": 17,
+    "end": 17,
+    "lat": 37.58,
+    "lon": 38.48,
+    "kind": "transfer",
+    "source": "https://en.wikipedia.org/wiki/Commagene"
+  },
+  {
+    "en": "Revolt of Tacfarinas",
+    "zh": "塔克法里纳斯起义",
+    "start": 17,
+    "end": 24,
+    "lat": 36.1,
+    "lon": 7.41,
+    "kind": "war",
+    "source": "https://en.wikipedia.org/wiki/Tacfarinas"
+  },
+  {
+    "en": "Revolt of Florus and Sacrovir",
+    "zh": "弗洛鲁斯与萨克罗维尔起义",
+    "start": 21,
+    "end": 21,
+    "lat": 46.95,
+    "lon": 4.3,
+    "kind": "campaign",
+    "source": "https://en.wikipedia.org/wiki/Revolt_of_Sacrovir",
+    "qid": "Q3938040"
+  },
+  {
+    "en": "Caligula’s restoration of the kingdom of Commagene",
+    "zh": "卡利古拉恢复科马基尼王国",
+    "start": 38,
+    "end": 38,
+    "lat": 37.58,
+    "lon": 38.48,
+    "kind": "transfer",
+    "source": "https://en.wikipedia.org/wiki/Commagene"
+  },
+  {
+    "en": "Revolt of Aedemon in Mauretania",
+    "zh": "毛里塔尼亚埃德蒙起义",
+    "start": 40,
+    "end": 42,
+    "lat": 34.07,
+    "lon": -5.55,
+    "kind": "war",
+    "source": "https://en.wikipedia.org/wiki/Aedemon"
+  },
+  {
+    "en": "Claudius’ restoration of Antiochus IV of Commagene",
+    "zh": "克劳狄恢复科马基尼国王安条克四世王位",
+    "start": 41,
+    "end": 41,
+    "lat": 37.58,
+    "lon": 38.48,
+    "kind": "transfer",
+    "source": "https://en.wikipedia.org/wiki/Commagene"
+  },
+  {
+    "en": "Claudius’ grant of Judaea and Samaria to Agrippa I",
+    "zh": "克劳狄将犹太和撒马利亚赐予阿格里帕一世",
+    "start": 41,
+    "end": 41,
+    "lat": 31.78,
+    "lon": 35.23,
+    "kind": "transfer",
+    "source": "https://en.wikipedia.org/wiki/Herod_Agrippa"
+  },
+  {
+    "en": "Claudius’ division of Mauretania into two provinces",
+    "zh": "克劳狄将毛里塔尼亚划为两个行省",
+    "start": 42,
+    "end": 42,
+    "lat": 36.61,
+    "lon": 2.19,
+    "kind": "transfer",
+    "source": "https://en.wikipedia.org/wiki/Aedemon"
+  },
+  {
+    "en": "Roman conquest of Britain",
+    "zh": "罗马征服不列颠",
+    "start": 43,
+    "end": 84,
+    "lat": 51.29,
+    "lon": 1.34,
+    "kind": "campaign",
+    "source": "https://en.wikipedia.org/wiki/Roman_conquest_of_Britain",
+    "qid": "Q1258062"
+  },
+  {
+    "en": "Claudius’ annexation of Lycia",
+    "zh": "克劳狄吞并吕基亚",
+    "start": 43,
+    "end": 43,
+    "lat": 36.26,
+    "lon": 29.31,
+    "kind": "transfer",
+    "source": "https://en.wikipedia.org/wiki/Lycia_et_Pamphylia"
+  },
+  {
+    "en": "Roman rule restored after Agrippa I’s death",
+    "zh": "阿格里帕一世死后罗马恢复直辖",
+    "start": 44,
+    "end": 44,
+    "lat": 32.5,
+    "lon": 34.9,
+    "kind": "transfer",
+    "source": "https://en.wikipedia.org/wiki/Judaea_(Roman_province)"
+  },
+  {
+    "en": "Roman–Bosporan War",
+    "zh": "罗马与博斯普鲁斯王国战争",
+    "start": 45,
+    "end": 49,
+    "lat": 45.35,
+    "lon": 36.47,
+    "kind": "war",
+    "source": "https://en.wikipedia.org/wiki/Roman–Bosporan_War",
+    "qid": "Q27962835"
+  },
+  {
+    "en": "Claudius’ annexation of Thrace",
+    "zh": "克劳狄吞并色雷斯",
+    "start": 46,
+    "end": 46,
+    "lat": 42.14,
+    "lon": 24.75,
+    "kind": "transfer",
+    "source": "https://en.wikipedia.org/wiki/Thracia"
+  },
+  {
+    "en": "Corbulo’s capture of Artaxata",
+    "zh": "科尔布罗攻占阿尔塔克萨塔",
+    "start": 58,
+    "end": 58,
+    "lat": 39.88,
+    "lon": 44.58,
+    "kind": "capture",
+    "source": "https://en.wikipedia.org/wiki/Gnaeus_Domitius_Corbulo"
+  },
+  {
+    "en": "Surrender of Tigranocerta to Corbulo",
+    "zh": "提格兰诺塞塔向科尔布罗投降",
+    "start": 59,
+    "end": 59,
+    "lat": 37.96,
+    "lon": 41,
+    "kind": "capture",
+    "source": "https://en.wikipedia.org/wiki/Gnaeus_Domitius_Corbulo"
+  },
+  {
+    "en": "Boudican revolt",
+    "zh": "布狄卡起义",
+    "start": 60,
+    "end": 61,
+    "lat": 52.4,
+    "lon": 0.85,
+    "kind": "war",
+    "source": "https://en.wikipedia.org/wiki/Boudican_revolt",
+    "qid": "Q56324566"
+  },
+  {
+    "en": "Paulinus’ first invasion of Anglesey",
+    "zh": "保利努斯首次进攻安格尔西岛",
+    "start": 60,
+    "end": 60,
+    "lat": 53.25,
+    "lon": -4.24,
+    "kind": "campaign",
+    "source": "https://en.wikipedia.org/wiki/Roman_conquest_of_Anglesey"
+  },
+  {
+    "en": "Boudica’s sack of Camulodunum",
+    "zh": "布狄卡攻陷卡穆洛杜努姆",
+    "start": 60,
+    "end": 60,
+    "lat": 51.89,
+    "lon": 0.9,
+    "kind": "capture",
+    "source": "https://en.wikipedia.org/wiki/Boudican_revolt"
+  },
+  {
+    "en": "Boudica’s sack of Verulamium",
+    "zh": "布狄卡攻陷维鲁拉米乌姆",
+    "start": 60,
+    "end": 60,
+    "lat": 51.75,
+    "lon": -0.36,
+    "kind": "capture",
+    "source": "https://en.wikipedia.org/wiki/Boudican_revolt"
+  },
+  {
+    "en": "Treaty of Rhandeia and the Armenian succession",
+    "zh": "兰代亚和约与亚美尼亚王位安排",
+    "start": 63,
+    "end": 63,
+    "lat": 38.67,
+    "lon": 38.82,
+    "kind": "transfer",
+    "source": "https://en.wikipedia.org/wiki/Treaty_of_Rhandeia",
+    "qid": "Q24972074"
+  },
+  {
+    "en": "Creation of the province of Alpes Maritimae",
+    "zh": "罗马设滨海阿尔卑斯行省",
+    "start": 63,
+    "end": 63,
+    "lat": 43.72,
+    "lon": 7.28,
+    "kind": "transfer",
+    "source": "https://en.wikipedia.org/wiki/Alpes_Maritimae"
+  },
+  {
+    "en": "Nero’s annexation of the Cottian Alps",
+    "zh": "尼禄吞并科蒂安阿尔卑斯王国",
+    "start": 63,
+    "end": 63,
+    "lat": 45.13,
+    "lon": 7.05,
+    "kind": "transfer",
+    "source": "https://en.wikipedia.org/wiki/Alpes_Cottiae"
+  },
+  {
+    "en": "Nero’s incorporation of most of Pontus into Galatia",
+    "zh": "尼禄将本都王国大部并入加拉太",
+    "start": 64,
+    "end": 64,
+    "lat": 40.59,
+    "lon": 36.95,
+    "kind": "transfer",
+    "source": "https://www.archaeopress.com/Archaeopress/download/9781803274652#page=39"
+  },
+  {
+    "en": "Revolt of the Batavi",
+    "zh": "巴达维人起义",
+    "start": 69,
+    "end": 70,
+    "lat": 51.84,
+    "lon": 5.86,
+    "kind": "war",
+    "source": "https://en.wikipedia.org/wiki/Revolt_of_the_Batavi",
+    "qid": "Q576364"
+  },
+  {
+    "en": "Batavian siege of Vetera",
+    "zh": "巴达维人围攻维特拉",
+    "start": 69,
+    "end": 70,
+    "lat": 51.64,
+    "lon": 6.47,
+    "kind": "siege",
+    "source": "https://en.wikipedia.org/wiki/Revolt_of_the_Batavi"
+  },
+  {
+    "en": "Battle of Augusta Treverorum",
+    "zh": "特里尔战役",
+    "start": 70,
+    "end": 70,
+    "lat": 49.76,
+    "lon": 6.64,
+    "kind": "battle",
+    "source": "https://www.livius.org/articles/concept/batavian-revolt/batavian-revolt-9/"
+  },
+  {
+    "en": "Cerialis’ campaigns against the Brigantes",
+    "zh": "凯里亚利斯远征布里甘特人",
+    "start": 71,
+    "end": 74,
+    "lat": 53.96,
+    "lon": -1.08,
+    "kind": "campaign",
+    "source": "https://en.wikipedia.org/wiki/Quintus_Petillius_Cerialis"
+  },
+  {
+    "en": "Roman annexation of Lesser Armenia",
+    "zh": "罗马吞并小亚美尼亚",
+    "start": 72,
+    "end": 72,
+    "lat": 39.89,
+    "lon": 38.62,
+    "kind": "transfer",
+    "source": "https://en.wikipedia.org/wiki/Lesser_Armenia"
+  },
+  {
+    "en": "Vespasian’s reannexation of Commagene",
+    "zh": "韦斯巴芗再次吞并科马基尼",
+    "start": 72,
+    "end": 72,
+    "lat": 37.58,
+    "lon": 38.48,
+    "kind": "transfer",
+    "source": "https://en.wikipedia.org/wiki/Commagene"
+  },
+  {
+    "en": "Frontinus’ conquest of the Silures",
+    "zh": "弗龙蒂努斯征服西卢尔人",
+    "start": 73,
+    "end": 74,
+    "lat": 51.61,
+    "lon": -2.95,
+    "kind": "campaign",
+    "source": "https://museum.wales/media/50798/Iron-Age-Wales-Gods-and-War.pdf#page=41"
+  },
+  {
+    "en": "Agricola’s conquest of Anglesey",
+    "zh": "阿格里科拉征服安格尔西岛",
+    "start": 77,
+    "end": 77,
+    "lat": 53.26,
+    "lon": -4.32,
+    "kind": "campaign",
+    "source": "https://en.wikipedia.org/wiki/Roman_conquest_of_Anglesey"
+  },
+  {
+    "en": "Agricola’s Caledonian campaigns",
+    "zh": "阿格里科拉远征喀里多尼亚",
+    "start": 80,
+    "end": 84,
+    "lat": 56.37,
+    "lon": -3.43,
+    "kind": "campaign",
+    "source": "https://en.wikipedia.org/wiki/Gnaeus_Julius_Agricola"
+  },
+  {
+    "en": "Battle of Mons Graupius",
+    "zh": "格劳庇乌斯山战役",
+    "start": 83,
+    "end": 83,
+    "lat": 57.2,
+    "lon": -2.5,
+    "kind": "battle",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Mons_Graupius",
+    "qid": "Q1127337"
+  },
+  {
+    "en": "Trajan’s First Dacian War",
+    "zh": "图拉真第一次达契亚战争",
+    "start": 101,
+    "end": 102,
+    "lat": 45.33,
+    "lon": 22.47,
+    "kind": "war",
+    "source": "https://en.wikipedia.org/wiki/Trajan's_First_Dacian_War",
+    "qid": "Q4349810"
+  },
+  {
+    "en": "Trajan’s Second Dacian War",
+    "zh": "图拉真第二次达契亚战争",
+    "start": 105,
+    "end": 106,
+    "lat": 45.51,
+    "lon": 23.31,
+    "kind": "war",
+    "source": "https://en.wikipedia.org/wiki/Trajan's_Second_Dacian_War",
+    "qid": "Q2078442"
+  },
+  {
+    "en": "Roman annexation of the Nabataean kingdom",
+    "zh": "罗马吞并纳巴泰王国",
+    "start": 106,
+    "end": 106,
+    "lat": 30.33,
+    "lon": 35.44,
+    "kind": "transfer",
+    "source": "https://resources.metmuseum.org/resources/metpublications/pdf/The_World_between_Empires_Art_and_Identity_in_the_Ancient_Middle_East.pdf#page=19"
+  },
+  {
+    "en": "Trajan’s creation of Roman Dacia",
+    "zh": "图拉真设达契亚行省",
+    "start": 106,
+    "end": 106,
+    "lat": 45.52,
+    "lon": 22.78,
+    "kind": "transfer",
+    "source": "https://en.wikipedia.org/wiki/Roman_Dacia"
+  },
+  {
+    "en": "Trajan’s annexation of Armenia",
+    "zh": "图拉真吞并亚美尼亚",
+    "start": 114,
+    "end": 114,
+    "lat": 39.88,
+    "lon": 44.58,
+    "kind": "transfer",
+    "source": "https://onlinelibrary.wiley.com/doi/abs/10.1002/9781119099000.wbabat0650"
+  },
+  {
+    "en": "Trajan’s creation of Roman Mesopotamia",
+    "zh": "图拉真设美索不达米亚行省",
+    "start": 116,
+    "end": 116,
+    "lat": 36.34,
+    "lon": 43.13,
+    "kind": "transfer",
+    "source": "https://en.wikipedia.org/wiki/Mesopotamia_(Roman_province)"
+  },
+  {
+    "en": "Trajan’s conquest of Adiabene",
+    "zh": "图拉真征服阿迪亚贝内",
+    "start": 116,
+    "end": 116,
+    "lat": 36.19,
+    "lon": 44.01,
+    "kind": "campaign",
+    "source": "https://onlinelibrary.wiley.com/doi/abs/10.1002/9781119099000.wbabat0650"
+  },
+  {
+    "en": "Trajan’s capture of Ctesiphon",
+    "zh": "图拉真攻占泰西封",
+    "start": 116,
+    "end": 116,
+    "lat": 33.09,
+    "lon": 44.58,
+    "kind": "capture",
+    "source": "https://onlinelibrary.wiley.com/doi/abs/10.1002/9781119099000.wbabat0650"
+  },
+  {
+    "en": "Trajan’s installation of Parthamaspates in Parthia",
+    "zh": "图拉真拥立帕尔塔马斯帕特斯为帕提亚国王",
+    "start": 116,
+    "end": 116,
+    "lat": 33.09,
+    "lon": 44.58,
+    "kind": "transfer",
+    "source": "https://resources.metmuseum.org/resources/metpublications/pdf/The_World_between_Empires_Art_and_Identity_in_the_Ancient_Middle_East.pdf#page=19"
+  },
+  {
+    "en": "End of direct Roman rule in Armenia",
+    "zh": "罗马结束对亚美尼亚的直接统治",
+    "start": 117,
+    "end": 117,
+    "lat": 39.88,
+    "lon": 44.58,
+    "kind": "transfer",
+    "source": "https://en.wikipedia.org/wiki/Roman_Armenia"
+  },
+  {
+    "en": "Hadrian’s abandonment of Trajan’s Mesopotamian province",
+    "zh": "哈德良放弃图拉真的美索不达米亚行省",
+    "start": 117,
+    "end": 117,
+    "lat": 37.03,
+    "lon": 41.22,
+    "kind": "transfer",
+    "source": "https://en.wikipedia.org/wiki/Mesopotamia_(Roman_province)"
+  },
+  {
+    "en": "Roman advance to the Antonine Wall",
+    "zh": "罗马推进至安东尼长城一线",
+    "start": 142,
+    "end": 142,
+    "lat": 56,
+    "lon": -3.73,
+    "kind": "campaign",
+    "source": "https://en.wikipedia.org/wiki/Antonine_Wall"
+  },
+  {
+    "en": "Roman withdrawal from the Antonine Wall to Hadrian’s Wall",
+    "zh": "罗马放弃安东尼长城并退守哈德良长城",
+    "start": 162,
+    "end": 162,
+    "lat": 55,
+    "lon": -2.33,
+    "kind": "transfer",
+    "source": "https://en.wikipedia.org/wiki/Antonine_Wall"
+  },
+  {
+    "en": "Priscus’ counteroffensive in Armenia",
+    "zh": "普里斯库斯反攻亚美尼亚",
+    "start": 163,
+    "end": 163,
+    "lat": 39.88,
+    "lon": 44.58,
+    "kind": "campaign",
+    "source": "https://en.wikipedia.org/wiki/Roman–Parthian_Wars"
+  },
+  {
+    "en": "Roman sack of Seleucia on the Tigris",
+    "zh": "罗马军洗劫底格里斯河畔塞琉西亚",
+    "start": 165,
+    "end": 165,
+    "lat": 33.09,
+    "lon": 44.52,
+    "kind": "capture",
+    "source": "https://resources.metmuseum.org/resources/metpublications/pdf/The_World_between_Empires_Art_and_Identity_in_the_Ancient_Middle_East.pdf#page=19"
+  },
+  {
+    "en": "Marcomannic Wars",
+    "zh": "马科曼尼战争",
+    "start": 166,
+    "end": 180,
+    "lat": 48.11,
+    "lon": 16.86,
+    "kind": "war",
+    "source": "https://en.wikipedia.org/wiki/Marcomannic_Wars",
+    "qid": "Q933963"
+  },
+  {
+    "en": "Marcomannic siege of Aquileia",
+    "zh": "马科曼尼人围攻阿奎莱亚",
+    "start": 170,
+    "end": 170,
+    "lat": 45.77,
+    "lon": 13.37,
+    "kind": "siege",
+    "source": "https://en.wikipedia.org/wiki/Marcomannic_Wars"
+  },
+  {
+    "en": "Costobocan sack of Eleusis",
+    "zh": "科斯托博基人洗劫厄琉西斯",
+    "start": 170,
+    "end": 170,
+    "lat": 38.04,
+    "lon": 23.54,
+    "kind": "capture",
+    "source": "https://en.wikipedia.org/wiki/Costoboci"
+  },
+  {
+    "en": "Commodus’ peace with the Marcomanni and Quadi",
+    "zh": "康茂德与马科曼尼人及夸迪人议和",
+    "start": 180,
+    "end": 180,
+    "lat": 48.29,
+    "lon": 17.05,
+    "kind": "transfer",
+    "source": "https://en.wikipedia.org/wiki/Marcomannic_Wars"
+  },
+  {
+    "en": "Roman annexation of part of Osroene",
+    "zh": "罗马接管奥斯若恩部分领土",
+    "start": 195,
+    "end": 195,
+    "lat": 36.87,
+    "lon": 39.03,
+    "kind": "transfer",
+    "source": "https://en.wikipedia.org/wiki/Osroene_(Roman_province)"
+  },
+  {
+    "en": "Restoration of Roman Mesopotamia by Septimius Severus",
+    "zh": "塞普蒂米乌斯·塞维鲁重设美索不达米亚行省",
+    "start": 198,
+    "end": 198,
+    "lat": 37.07,
+    "lon": 41.22,
+    "kind": "transfer",
+    "source": "https://en.wikipedia.org/wiki/Mesopotamia_(Roman_province)"
+  },
+  {
+    "en": "Severan invasion of Caledonia",
+    "zh": "塞维鲁远征喀里多尼亚",
+    "start": 208,
+    "end": 211,
+    "lat": 56.56,
+    "lon": -3.39,
+    "kind": "campaign",
+    "source": "https://en.wikipedia.org/wiki/Roman_invasion_of_Caledonia_(208–211)",
+    "qid": "Q3651744"
+  },
+  {
+    "en": "Caracalla’s withdrawal from Caledonia",
+    "zh": "卡拉卡拉撤出喀里多尼亚",
+    "start": 211,
+    "end": 211,
+    "lat": 55.03,
+    "lon": -2.58,
+    "kind": "transfer",
+    "source": "https://en.wikipedia.org/wiki/Roman_invasion_of_Caledonia_(208–211)"
+  },
+  {
+    "en": "Caracalla’s takeover of Edessa",
+    "zh": "卡拉卡拉接管埃德萨",
+    "start": 213,
+    "end": 213,
+    "lat": 37.16,
+    "lon": 38.79,
+    "kind": "transfer",
+    "source": "https://en.wikipedia.org/wiki/Osroene"
+  }
+]

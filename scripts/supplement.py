@@ -13,6 +13,7 @@ SOURCES = [
     'china_ancient', 'china_spring', 'china_warring', 'china_threekingdoms',
     'china_imperial', 'china_modern', 'china_republic', 'china_bulk',
     'alexander', 'europe_west', 'europe_central', 'europe_east', 'transitions',
+    'rome_punic', 'rome_gaul', 'rome_republic', 'rome_empire', 'islam_expansion',
     'greece_epic', 'greece_classical', 'greece_hellenistic', 'greece_modern',
 ]
 
@@ -50,7 +51,27 @@ def merge(base):
         duplicate = bool(seen & signatures)
         seen.update(signatures)
         return duplicate
-    for e in base:
+    # Distinct Wikidata items for the same Sicilian, Iberian, Numidian and Adriatic engagements.
+    for duplicate in ['Q1362023', 'Q233363', 'Q233406', 'Q20011035', 'Q97178906',
+                      'Q2890429', 'Q11688130']:
+        del index[duplicate]
+    # The purported battle of Gatae has no verifiable site in Turin.
+    del index['Q4871083']
+    index['Q125627656'].update(year=712, end=713,
+                               source='https://ebrary.net/279456/history/conquest_andalus')
+    for key in ['rome_punic', 'rome_gaul', 'rome_empire', 'islam_expansion']:
+        for patch in read(key + '_repairs'):
+            item = index[patch['id']]
+            item.update(patch)
+            if item.get('end') == item['year']:
+                del item['end']
+            if key == 'rome_gaul':
+                item['war'] = 'Gallic War'
+    index['Q657620'].update(year=-113, approx=True,
+                             source='https://assets.cambridge.org/97805218/25207/excerpt/9780521825207_excerpt.pdf')
+    index['Q123412084'].update(year=-48, end=-47, approx=True,
+                                source='https://api.pageplace.de/preview/DT0400.9780511685606_A24404682/preview-9780511685606_A24404682.pdf')
+    for e in index.values():
         register(e)
     for repair in read('china_repairs'):
         e = index[repair['qid']]
@@ -78,6 +99,10 @@ def merge(base):
         print(key,n,'added,',len(batch)-n,'overlapping candidates')
     for e in index.values():
         year = e['year']
+        if e.get('collection') == 'rome_gaul' and e['id'] != 'Q202161':
+            e['war'] = 'Gallic War'
+        if e['war'] == 'Gallic War':
+            e['warZh'] = index['Q202161']['zh']
         if e['id'] == 'Q42937':
             e.update(rank=100, wiki='Trojan War', wikiZh=e['zh'])
         if e.get('collection') == 'alexander' or (e['id'] in ['Q11892360','Q213074','Q131564123'] or

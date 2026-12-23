@@ -1,0 +1,370 @@
+[
+  {
+    "id": "Q3079892",
+    "zh": "围攻盖努卡部",
+    "source": "https://en.wikipedia.org/wiki/Siege_of_Banu_Qaynuqa",
+    "name": "Siege of the Banu Qaynuqa",
+    "kind": "siege"
+  },
+  {
+    "id": "Q6059603",
+    "zh": "巴赫兰远征",
+    "source": "https://en.wikipedia.org/wiki/Invasion_of_Buhran"
+  },
+  {
+    "id": "Q3153830",
+    "zh": "穆罕默德远征杜马",
+    "source": "https://en.wikipedia.org/wiki/Expedition_of_Dumat_al-Jandal"
+  },
+  {
+    "id": "Q3153822",
+    "zh": "白德尔集市远征",
+    "source": "https://en.wikipedia.org/wiki/Expedition_of_Badr_al-Maw'id"
+  },
+  {
+    "id": "Q3087968",
+    "zh": "塔伊夫围城战",
+    "source": "https://en.wikipedia.org/wiki/Siege_of_Ta'if"
+  },
+  {
+    "id": "Q3696185",
+    "zh": "布扎哈之战",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Buzakha",
+    "lat": 27.25,
+    "lon": 41.39,
+    "approx": true,
+    "warZh": "叛教战争"
+  },
+  {
+    "id": "Q3696172",
+    "zh": "扎法尔之战",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Zafar",
+    "warZh": "叛教战争"
+  },
+  {
+    "id": "Q4871095",
+    "zh": "盖姆拉之战",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Ghamra",
+    "lat": 27.15,
+    "lon": 41.3,
+    "approx": true,
+    "warZh": "叛教战争"
+  },
+  {
+    "id": "Q124958496",
+    "zh": "阿卜拉格之战",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Abraq",
+    "warZh": "叛教战争"
+  },
+  {
+    "id": "Q2026625",
+    "zh": "铁链之战",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Chains"
+  },
+  {
+    "id": "Q2599625",
+    "zh": "希拉之战",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Hira"
+  },
+  {
+    "id": "Q2542813",
+    "zh": "乌莱斯之战",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Ullais"
+  },
+  {
+    "id": "Q2570386",
+    "zh": "安巴尔之战",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_al-Anbar"
+  },
+  {
+    "id": "Q2576269",
+    "zh": "艾因塔姆尔之战",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Ayn_al-Tamr"
+  },
+  {
+    "id": "Q3696202",
+    "zh": "杜马之战",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Dawmat_al-Jandal",
+    "warZh": "叛教战争"
+  },
+  {
+    "id": "Q4871866",
+    "zh": "奈格拉之战",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Naqra",
+    "warZh": "叛教战争"
+  },
+  {
+    "id": "Q109255406",
+    "zh": "侯赛德之战",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Husayd"
+  },
+  {
+    "id": "Q2756897",
+    "zh": "布斯拉之战",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Bosra"
+  },
+  {
+    "id": "Q2706752",
+    "zh": "盖尔耶泰因之战",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_al-Qaryatayn"
+  },
+  {
+    "id": "Q16822665",
+    "zh": "马尔季拉希特之战",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Marj_Rahit_(634)"
+  },
+  {
+    "id": "Q3636519",
+    "zh": "马尔季迪巴季之战",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Marj_al-Dibaj"
+  },
+  {
+    "id": "Q4871856",
+    "zh": "纳马里格之战",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Namaraq"
+  },
+  {
+    "id": "Q3625476",
+    "zh": "埃梅萨围城战",
+    "source": "https://en.wikipedia.org/wiki/Siege_of_Emesa"
+  },
+  {
+    "id": "Q85801090",
+    "zh": "老底嘉围城战",
+    "source": "https://en.wikipedia.org/wiki/Siege_of_Laodicea_(636)"
+  },
+  {
+    "id": "Q2563208",
+    "zh": "阿勒颇围城战",
+    "source": "https://en.wikipedia.org/wiki/Siege_of_Aleppo_(637)"
+  },
+  {
+    "id": "Q2700721",
+    "zh": "贾卢拉之战",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Jalula"
+  },
+  {
+    "id": "Q2089132",
+    "zh": "哈齐尔之战",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Hazir"
+  },
+  {
+    "id": "Q4118093",
+    "zh": "泰西封围城战",
+    "source": "https://en.wikipedia.org/wiki/Siege_of_Ctesiphon_(637)"
+  },
+  {
+    "id": "Q586338",
+    "zh": "日耳曼尼西亚围城战",
+    "source": "https://en.wikipedia.org/wiki/Siege_of_Germanicia"
+  },
+  {
+    "id": "Q108899257",
+    "zh": "埃梅萨围城战",
+    "source": "https://en.wikipedia.org/wiki/Siege_of_Emesa_(638)"
+  },
+  {
+    "id": "Q25535901",
+    "zh": "佩卢西翁围城战",
+    "source": "https://en.wikipedia.org/wiki/Siege_of_Pelusium_(640)"
+  },
+  {
+    "id": "Q141273360",
+    "zh": "拉卡围城战",
+    "source": "https://en.wikipedia.org/wiki/Siege_of_Raqqa_(639)"
+  },
+  {
+    "id": "Q141273362",
+    "zh": "埃德萨围城战",
+    "source": "https://en.wikipedia.org/wiki/Siege_of_Edessa_(639)"
+  },
+  {
+    "id": "Q48795853",
+    "zh": "巴比伦要塞围攻战",
+    "source": "https://en.wikipedia.org/wiki/Siege_of_Babylon_Fortress",
+    "end": 641
+  },
+  {
+    "id": "Q125590959",
+    "zh": "比勒贝斯围城战",
+    "source": "https://en.wikipedia.org/wiki/Siege_of_Bilbeis_(640)"
+  },
+  {
+    "id": "Q5951820",
+    "zh": "舒什塔尔围城战",
+    "source": "https://en.wikipedia.org/wiki/Siege_of_Shushtar"
+  },
+  {
+    "id": "Q5452509",
+    "zh": "第一次栋古拉之战",
+    "source": "https://en.wikipedia.org/wiki/First_battle_of_Dongola",
+    "lat": 18.22,
+    "lon": 30.74,
+    "approx": true
+  },
+  {
+    "id": "Q16822633",
+    "zh": "伊斯法罕之战",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Spahan"
+  },
+  {
+    "id": "Q22815366",
+    "zh": "贡迪沙普尔围城战",
+    "source": "https://en.wikipedia.org/wiki/Siege_of_Gundishapur"
+  },
+  {
+    "id": "Q12244179",
+    "zh": "苏费图拉之战",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Sufetula_(647)"
+  },
+  {
+    "id": "Q16207249",
+    "zh": "雷伊之战",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Ray_(651)"
+  },
+  {
+    "id": "Q7443083",
+    "zh": "第二次栋古拉之战",
+    "source": "https://en.wikipedia.org/wiki/Second_battle_of_Dongola",
+    "lat": 18.22,
+    "lon": 30.74,
+    "approx": true
+  },
+  {
+    "id": "Q16207231",
+    "zh": "尼沙普尔之战",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Nishapur"
+  },
+  {
+    "id": "Q2484843",
+    "zh": "纳赫拉万之战",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Nahrawan",
+    "year": 658
+  },
+  {
+    "id": "Q3023525",
+    "zh": "麦加围城战",
+    "source": "https://en.wikipedia.org/wiki/Siege_of_Mecca_(683)"
+  },
+  {
+    "id": "Q15884770",
+    "zh": "泉头之战",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Ayn_al-Warda"
+  },
+  {
+    "id": "Q2237769",
+    "zh": "赛巴斯托城战役",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Sebastopolis"
+  },
+  {
+    "id": "Q55595759",
+    "zh": "梅斯基亚纳之战",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Meskiana"
+  },
+  {
+    "id": "Q133809034",
+    "zh": "布哈拉之战",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Bukhara_(709)"
+  },
+  {
+    "id": "Q123997942",
+    "zh": "科尔多瓦围城战",
+    "source": "https://en.wikipedia.org/wiki/Siege_of_Córdoba_(711)"
+  },
+  {
+    "id": "Q133799914",
+    "zh": "埃西哈之战",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Écija_(711)"
+  },
+  {
+    "id": "Q11949542",
+    "zh": "梅里达围城战",
+    "source": "https://en.wikipedia.org/wiki/Conquest_of_Mérida_(712–713)"
+  },
+  {
+    "id": "Q122382759",
+    "zh": "阿罗尔之战",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Aror",
+    "warZh": "倭马亚王朝征服信德"
+  },
+  {
+    "id": "Q120496147",
+    "zh": "代布尔围城战",
+    "source": "https://en.wikipedia.org/wiki/Siege_of_Debal",
+    "warZh": "倭马亚王朝征服信德"
+  },
+  {
+    "id": "Q133809036",
+    "zh": "撒马尔罕围城战",
+    "source": "https://en.wikipedia.org/wiki/Siege_of_Samarkand_(712)",
+    "name": "Siege of Samarkand",
+    "kind": "siege"
+  },
+  {
+    "id": "Q133799915",
+    "zh": "奥里韦拉之战",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Orihuela_(713)"
+  },
+  {
+    "id": "Q16169254",
+    "zh": "纳博讷围城战",
+    "source": "https://en.wikipedia.org/wiki/Umayyad_invasion_of_Gaul"
+  },
+  {
+    "id": "Q138545680",
+    "zh": "杰尔宾特之战",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Derbent_(722)"
+  },
+  {
+    "id": "Q16184978",
+    "zh": "卡尔卡松围城战",
+    "source": "https://en.wikipedia.org/wiki/Anbasa_ibn_Suhaym_al-Kalbi"
+  },
+  {
+    "id": "Q398174",
+    "zh": "尼西亚围城战",
+    "source": "https://en.wikipedia.org/wiki/Siege_of_Nicaea_(727)"
+  },
+  {
+    "id": "Q16851462",
+    "zh": "卡马尔贾围城战",
+    "source": "https://en.wikipedia.org/wiki/Siege_of_Kamarja"
+  },
+  {
+    "id": "Q4871928",
+    "zh": "尼姆之战",
+    "source": "https://en.wikipedia.org/wiki/Siege_of_Nîmes"
+  },
+  {
+    "id": "Q1508114",
+    "zh": "贝尔河之战",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_the_River_Berre"
+  },
+  {
+    "id": "Q587908",
+    "zh": "纳博讷围城战",
+    "source": "https://en.wikipedia.org/wiki/Siege_of_Narbonne_(737)",
+    "name": "Siege of Narbonne",
+    "kind": "siege"
+  },
+  {
+    "id": "Q128996",
+    "zh": "阿克洛伊农战役",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Akroinon"
+  },
+  {
+    "id": "Q4872968",
+    "zh": "贵族之战",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_the_Nobles"
+  },
+  {
+    "id": "Q4870380",
+    "zh": "巴格杜拉之战",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Bagdoura"
+  },
+  {
+    "id": "Q28162776",
+    "zh": "克拉迈亚海战",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Keramaia"
+  }
+]

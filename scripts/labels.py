@@ -74,14 +74,31 @@ def build():
             extended.setdefault(match[1], {})[match[3]] = match[2]
     out = DATA/'labels'
     out.mkdir(exist_ok=True)
+    context = {}
     for lang in LANGS:
         def localized(table):
             return {k: extended[qid][lang] for k, qid in sorted(table.items())
                     if extended.get(qid, {}).get(lang)}
-        labels_for_lang = localized({**polities, **wars, **{k: k for k in active}})
-        labels_for_lang.update(override[lang])
-        print(lang, len(labels_for_lang), 'labels, missing featured', set(featured) - labels_for_lang.keys())
-        (out/f'{lang}.json').write_text(json.dumps(labels_for_lang, ensure_ascii=False, separators=(',', ':')) + '\n')
+        context[lang] = localized({**polities, **wars})
+        context[lang].update({k: v for k, v in override[lang].items() if k not in active})
+        # Preserve reviewed titles. Import Wikidata only for newly added IDs.
+        path = out / f'{lang}.json'
+        titles = localized({k: k for k in active})
+        titles.update({k: v for k, v in read(path).items() if k in active})
+        titles.update({k: v for k, v in override[lang].items() if k in active})
+        save_titles(path, titles, active)
+    save_titles(out / 'en.json', {e['id']: e['name'] for e in events}, active)
+    chinese = read(out / 'zh.json')
+    save_titles(out / 'zh.json', {e['id']: e['zh'] or chinese.get(e['id']) for e in events}, active)
+    (DATA / 'label-context.json').write_text(json.dumps(context, ensure_ascii=False, indent=2) + '\n')
+
+
+def save_titles(path, titles, active):
+    missing = active - {k for k, v in titles.items() if v}
+    if missing:
+        raise ValueError(f'Add titles in {path} for {sorted(missing)}')
+    path.write_text(json.dumps(titles, ensure_ascii=False, indent=2, sort_keys=True) + '\n')
+    print(path.stem, len(titles), 'event titles')
 
 
 if __name__ == '__main__':

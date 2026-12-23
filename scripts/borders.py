@@ -20,6 +20,7 @@ import correct_unification
 import correct_alexander
 import correct_northeast
 import correct_greece
+import correct_expansion
 from shapely.affinity import scale
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -98,7 +99,9 @@ def collect():
     project = Transformer.from_crs(4326, 6933, always_xy=True)
     # Append additional date splits so public polity links keep their IDs.
     corrected, extra = correct_america.correct(sorted(corrected, key=by_start))
-    for p, source in correct_greece.correct(correct_northeast.correct(correct_alexander.correct(correct_unification.correct(corrected + extra)))):
+    reviewed = correct_unification.correct(corrected + extra)
+    reviewed = correct_northeast.correct(correct_alexander.correct(reviewed))
+    for p, source in correct_expansion.correct(correct_greece.correct(reviewed)):
         assert source.is_valid and not source.is_empty
         # Keep every vertex except where grid rounding causes a self-intersection.
         geom = shapely.set_precision(source, 1 / SCALE, mode="pointwise")
@@ -126,7 +129,7 @@ def partition(index, sizes):
     # boundary so any year takes just one network request beyond the index.
     starts = sorted({p["from"] for p in index})
     print("Snapshots",len(starts))
-    assert len(starts) == 529 and len({p["name"] for p in index}) == 1558
+    assert len(starts) == 612 and len({p["name"] for p in index}) == 1563
     assert all(p["to"] == 2024 or (1 if p["to"] == -1 else p["to"] + 1) in starts for p in index)
     packs = []
     current = set()

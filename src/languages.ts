@@ -1,5 +1,5 @@
-import languages from './locales/languages.json'
-import suffixes from './locales/dates.json'
+import languages from './locales/languages.json' with { type: 'json' }
+import suffixes from './locales/dates.json' with { type: 'json' }
 export { languages }
 export type Language = keyof typeof languages
 export const locales = Object.keys(languages) as Language[]

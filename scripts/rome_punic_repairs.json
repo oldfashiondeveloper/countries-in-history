@@ -1,0 +1,660 @@
+[
+  {
+    "id": "Q853635",
+    "zh": "苏埃苏拉战役",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Suessula",
+    "warZh": "第一次萨莫奈战争"
+  },
+  {
+    "id": "Q511578",
+    "zh": "高鲁斯山战役",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Mount_Gaurus",
+    "year": -343,
+    "warZh": "第一次萨莫奈战争"
+  },
+  {
+    "id": "Q16253748",
+    "zh": "萨蒂库拉战役",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Saticula",
+    "year": -343,
+    "warZh": "第一次萨莫奈战争"
+  },
+  {
+    "id": "Q571269",
+    "zh": "维苏威山战役",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Vesuvius"
+  },
+  {
+    "id": "Q85745898",
+    "zh": "佩杜姆战役",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Pedum_(338_BC)"
+  },
+  {
+    "id": "Q3625055",
+    "zh": "罗马攻占尼亚波利斯",
+    "source": "https://en.wikipedia.org/wiki/Capture_of_Neapolis",
+    "warZh": "第二次萨莫奈战争"
+  },
+  {
+    "id": "Q684113",
+    "zh": "劳图莱战役",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Lautulae",
+    "warZh": "第二次萨莫奈战争"
+  },
+  {
+    "id": "Q94414",
+    "zh": "第一次瓦迪莫湖战役",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Lake_Vadimo_(310_BC)",
+    "warZh": "第二次萨莫奈战争"
+  },
+  {
+    "id": "Q1887733",
+    "zh": "博维亚努姆战役",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Bovianum",
+    "warZh": "第二次萨莫奈战争"
+  },
+  {
+    "id": "Q2890214",
+    "zh": "蒂费尔努姆战役",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Tifernum",
+    "warZh": "第三次萨莫奈战争"
+  },
+  {
+    "id": "Q1799032",
+    "zh": "卡梅里努姆战役",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Camerinum",
+    "warZh": "第三次萨莫奈战争"
+  },
+  {
+    "id": "Q1936973",
+    "zh": "阿奎洛尼亚战役",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Aquilonia",
+    "warZh": "第三次萨莫奈战争"
+  },
+  {
+    "id": "Q1482311",
+    "zh": "第二次瓦迪莫湖战役",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Lake_Vadimon_(283_BC)"
+  },
+  {
+    "id": "Q3636635",
+    "zh": "图里伊战役",
+    "source": "https://www.wikidata.org/wiki/Q3636635"
+  },
+  {
+    "id": "Q140836700",
+    "zh": "韦努西亚围城战",
+    "source": "https://en.wikipedia.org/wiki/Siege_of_Venusia"
+  },
+  {
+    "id": "Q18924894",
+    "zh": "皮洛士解围叙拉古",
+    "source": "https://en.wikipedia.org/wiki/Siege_of_Syracuse_(278_BC)",
+    "warZh": "皮洛士远征西西里"
+  },
+  {
+    "id": "Q140836845",
+    "zh": "雷吉乌姆战役",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Rhegium_(278_BC)"
+  },
+  {
+    "id": "Q20009178",
+    "zh": "埃里克斯围城战",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Eryx",
+    "warZh": "皮洛士远征西西里"
+  },
+  {
+    "id": "Q97178128",
+    "zh": "克罗顿战役",
+    "source": "https://www.wikidata.org/wiki/Q97178128"
+  },
+  {
+    "id": "Q7510190",
+    "zh": "皮洛士围攻利利俾",
+    "source": "https://en.wikipedia.org/wiki/Siege_of_Lilybaeum_(c._277_BC)"
+  },
+  {
+    "id": "Q4873050",
+    "zh": "墨西拿海峡海战",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_the_Strait_of_Messina"
+  },
+  {
+    "id": "Q2478491",
+    "zh": "墨萨纳战役",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Messana"
+  },
+  {
+    "id": "Q917376",
+    "zh": "阿格里真托战役",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Agrigentum",
+    "year": -262
+  },
+  {
+    "id": "Q277345",
+    "zh": "米莱海战",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Mylae"
+  },
+  {
+    "id": "Q1432659",
+    "zh": "利帕里群岛海战",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_the_Lipari_Islands"
+  },
+  {
+    "id": "Q1886703",
+    "zh": "苏尔基海战",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Sulci"
+  },
+  {
+    "id": "Q1355206",
+    "zh": "廷达里斯海战",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Tyndaris"
+  },
+  {
+    "id": "Q6891",
+    "zh": "巴格拉达斯河战役",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_the_Bagradas_River_(255_BC)"
+  },
+  {
+    "id": "Q963839",
+    "zh": "阿迪斯战役",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Adys",
+    "year": -256
+  },
+  {
+    "id": "Q815118",
+    "zh": "阿斯皮斯围城战",
+    "source": "https://en.wikipedia.org/wiki/Siege_of_Aspis",
+    "year": -256
+  },
+  {
+    "id": "Q9424298",
+    "zh": "罗马攻占帕诺尔穆斯",
+    "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/1%2A.html",
+    "name": "Roman capture of Panormus",
+    "war": "First Punic War",
+    "warZh": "第一次布匿战争"
+  },
+  {
+    "id": "Q1476126",
+    "zh": "帕诺尔穆斯战役",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Panormus",
+    "year": -250
+  },
+  {
+    "id": "Q2263273",
+    "zh": "利利俾围城战",
+    "source": "https://en.wikipedia.org/wiki/Siege_of_Lilybaeum_(250–241_BC)"
+  },
+  {
+    "id": "Q7509983",
+    "zh": "德雷帕纳围城战",
+    "source": "https://en.wikipedia.org/wiki/Siege_of_Drepana"
+  },
+  {
+    "id": "Q61999900",
+    "zh": "芬提亚斯海战",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Phintias",
+    "war": "First Punic War",
+    "warZh": "第一次布匿战争"
+  },
+  {
+    "id": "Q141254225",
+    "zh": "埃里克斯山争夺战",
+    "source": "https://en.wikipedia.org/wiki/The_Fighting_at_Mount_Eryx_(First_Punic_War)"
+  },
+  {
+    "id": "Q1134649",
+    "zh": "埃加特群岛海战",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_the_Aegates"
+  },
+  {
+    "id": "Q2888088",
+    "zh": "巴格拉达斯河战役（雇佣兵战争）",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_the_Bagradas_River_(240_BC)"
+  },
+  {
+    "id": "Q928903",
+    "zh": "乌提卡战役（雇佣兵战争）",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Utica"
+  },
+  {
+    "id": "Q16683519",
+    "zh": "雇佣兵围攻迦太基",
+    "source": "https://www.wikidata.org/wiki/Q16683519"
+  },
+  {
+    "id": "Q2890774",
+    "zh": "锯谷战役",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_the_Saw"
+  },
+  {
+    "id": "Q3070000",
+    "zh": "突尼斯围城战（雇佣兵战争）",
+    "source": "https://en.wikipedia.org/wiki/Siege_of_Tunis_(Mercenary_War)"
+  },
+  {
+    "id": "Q9173173",
+    "zh": "小莱普提斯战役",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Leptis_Parva"
+  },
+  {
+    "id": "Q11688183",
+    "zh": "赫利克战役",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Helike"
+  },
+  {
+    "id": "Q3623158",
+    "zh": "法埃苏莱战役",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Faesulae_(225_BC)"
+  },
+  {
+    "id": "Q675000",
+    "zh": "克拉斯提狄乌姆战役",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Clastidium"
+  },
+  {
+    "id": "Q55832297",
+    "zh": "罗马围攻米狄奥拉努姆",
+    "source": "https://www.wikidata.org/wiki/Q55832297",
+    "warZh": "罗马征服山南高卢"
+  },
+  {
+    "id": "Q870783",
+    "zh": "罗讷河渡河战",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_the_Rhône_Crossing"
+  },
+  {
+    "id": "Q1500211",
+    "zh": "基萨战役",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Cissa"
+  },
+  {
+    "id": "Q113317",
+    "zh": "利利俾海战",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Lilybaeum"
+  },
+  {
+    "id": "Q85750594",
+    "zh": "罗马攻占马耳他",
+    "source": "https://en.wikipedia.org/wiki/Capture_of_Malta_(218_BC)"
+  },
+  {
+    "id": "Q26518412",
+    "zh": "穆提纳围城战",
+    "source": "https://en.wikipedia.org/wiki/Siege_of_Mutina_(218_BC)"
+  },
+  {
+    "id": "Q2286942",
+    "zh": "埃布罗河口海战",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Ebro_River"
+  },
+  {
+    "id": "Q1974201",
+    "zh": "盖罗尼乌姆战役",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Geronium"
+  },
+  {
+    "id": "Q999235",
+    "zh": "法勒努斯平原战役",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Ager_Falernus"
+  },
+  {
+    "id": "Q2889620",
+    "zh": "普拉肯提亚战役",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Placentia_(217_BC)",
+    "name": "Battle of Placentia"
+  },
+  {
+    "id": "Q925828",
+    "zh": "第一次诺拉战役",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Nola_(216_BC)"
+  },
+  {
+    "id": "Q3636293",
+    "zh": "利塔纳森林伏击战",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Silva_Litana"
+  },
+  {
+    "id": "Q17622596",
+    "zh": "卡西利努姆围城战",
+    "source": "https://www.wikidata.org/wiki/Q17622596",
+    "end": -215,
+    "war": "Second Punic War",
+    "warZh": "第二次布匿战争"
+  },
+  {
+    "id": "Q18286332",
+    "zh": "佩特利亚围城战",
+    "source": "https://www.wikidata.org/wiki/Q18286332"
+  },
+  {
+    "id": "Q21043018",
+    "zh": "努凯里亚围城战",
+    "source": "https://www.wikidata.org/wiki/Q21043018",
+    "war": "Second Punic War",
+    "warZh": "第二次布匿战争"
+  },
+  {
+    "id": "Q130534948",
+    "zh": "阿凯拉围城战",
+    "source": "https://www.wikidata.org/wiki/Q130534948"
+  },
+  {
+    "id": "Q1788933",
+    "zh": "伊贝拉战役（德尔托萨）",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Ibera"
+  },
+  {
+    "id": "Q233402",
+    "zh": "第二次诺拉战役",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Nola_(215_BC)"
+  },
+  {
+    "id": "Q2095240",
+    "zh": "德奇莫曼努战役",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Decimomannu",
+    "name": "Battle of Decimomannu",
+    "approx": true
+  },
+  {
+    "id": "Q17622605",
+    "zh": "库迈战役",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Cumae_(215_BC)"
+  },
+  {
+    "id": "Q20008300",
+    "zh": "伊利图尔吉围城战",
+    "source": "https://www.wikidata.org/wiki/Q20008300",
+    "war": "Second Punic War",
+    "warZh": "第二次布匿战争"
+  },
+  {
+    "id": "Q913464",
+    "zh": "第三次诺拉战役",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Nola_(214_BC)"
+  },
+  {
+    "id": "Q1362016",
+    "zh": "第一次贝内文托战役（第二次布匿战争）",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Beneventum_(214_BC)"
+  },
+  {
+    "id": "Q18649505",
+    "zh": "蒙达战役",
+    "source": "https://www.wikidata.org/wiki/Q18649505"
+  },
+  {
+    "id": "Q20008151",
+    "zh": "阿尔皮围城战",
+    "source": "https://en.wikipedia.org/wiki/Siege_of_Arpi"
+  },
+  {
+    "id": "Q1362014",
+    "zh": "西拉鲁斯河战役",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_the_Silarus"
+  },
+  {
+    "id": "Q1362035",
+    "zh": "第一次赫尔多尼亚战役",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Herdonia_(212_BC)"
+  },
+  {
+    "id": "Q427853",
+    "zh": "第一次卡普阿战役",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Capua_(212_BC)"
+  },
+  {
+    "id": "Q2632522",
+    "zh": "汉尼拔夺取塔兰托",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Tarentum_(212_BC)",
+    "name": "Hannibal captures Tarentum",
+    "lat": 40.47,
+    "lon": 17.23,
+    "approx": true
+  },
+  {
+    "id": "Q2586793",
+    "zh": "第二次贝内文托战役（第二次布匿战争）",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Beneventum_(212_BC)"
+  },
+  {
+    "id": "Q20107791",
+    "zh": "罗马围攻卡普阿",
+    "source": "https://www.wikidata.org/wiki/Q20107791"
+  },
+  {
+    "id": "Q1458235",
+    "zh": "贝提斯河上游战役",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_the_Upper_Baetis",
+    "lat": 38.04,
+    "lon": -3.62,
+    "approx": true
+  },
+  {
+    "id": "Q233373",
+    "zh": "第二次卡普阿战役",
+    "source": "https://en.wikipedia.org/wiki/Siege_of_Capua_(211_BC)"
+  },
+  {
+    "id": "Q18222941",
+    "zh": "汉尼拔进军罗马",
+    "source": "https://en.wikipedia.org/wiki/Hannibal's_March_on_Rome"
+  },
+  {
+    "id": "Q233386",
+    "zh": "第二次赫尔多尼亚战役",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Herdonia_(210_BC)"
+  },
+  {
+    "id": "Q1184835",
+    "zh": "努米斯特罗战役",
+    "source": "https://www.regione.basilicata.it/mariani-far-rivivere-scontro-annibale-console-marcello/",
+    "lat": 40.75,
+    "lon": 15.49,
+    "approx": true
+  },
+  {
+    "id": "Q21234831",
+    "zh": "萨普里波尔蒂斯海战",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Sapriportis"
+  },
+  {
+    "id": "Q15622355",
+    "zh": "卡斯图洛战役",
+    "source": "https://es.wikipedia.org/wiki/Batalla_de_C%C3%A1stulo",
+    "year": -211,
+    "lat": 38.04,
+    "lon": -3.62,
+    "approx": true
+  },
+  {
+    "id": "Q21272217",
+    "zh": "罗马攻占阿格里真托",
+    "source": "https://www.wikidata.org/wiki/Q21272217",
+    "war": "Second Punic War",
+    "warZh": "第二次布匿战争"
+  },
+  {
+    "id": "Q778730",
+    "zh": "卡努西乌姆战役",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Canusium"
+  },
+  {
+    "id": "Q2632506",
+    "zh": "罗马收复塔兰托",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Tarentum_(209_BC)",
+    "name": "Roman recapture of Tarentum",
+    "lat": 40.47,
+    "lon": 17.23,
+    "approx": true
+  },
+  {
+    "id": "Q62807057",
+    "zh": "巴里亚围城战",
+    "source": "https://www.wikidata.org/wiki/Q62807057"
+  },
+  {
+    "id": "Q11688220",
+    "zh": "佩特利亚战役",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Petelia"
+  },
+  {
+    "id": "Q4870658",
+    "zh": "卡尔莫纳战役",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Carmona"
+  },
+  {
+    "id": "Q3822486",
+    "zh": "卡尔泰亚海战",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Carteia_(naval)",
+    "name": "Naval battle of Carteia"
+  },
+  {
+    "id": "Q3822130",
+    "zh": "卡尔泰亚陆战",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Carteia",
+    "name": "Land battle of Carteia",
+    "approx": true
+  },
+  {
+    "id": "Q20102510",
+    "zh": "马戈突袭新迦太基",
+    "source": "https://www.wikidata.org/wiki/Q20102510"
+  },
+  {
+    "id": "Q21152928",
+    "zh": "罗马攻陷伊利图尔吉",
+    "source": "https://www.wikidata.org/wiki/Q21152928"
+  },
+  {
+    "id": "Q1474647",
+    "zh": "克罗顿诸战",
+    "source": "https://en.wikipedia.org/wiki/Battles_of_Kroton",
+    "name": "Battles of Crotona",
+    "end": -203
+  },
+  {
+    "id": "Q4872636",
+    "zh": "西庇阿围攻乌提卡",
+    "source": "https://en.wikipedia.org/wiki/Siege_of_Utica",
+    "end": -203
+  },
+  {
+    "id": "Q134836736",
+    "zh": "西庇阿远征北非",
+    "source": "https://en.wikipedia.org/wiki/Roman_invasion_of_Africa_(204–201_BC)",
+    "lat": 37.06,
+    "lon": 10.06,
+    "approx": true
+  },
+  {
+    "id": "Q1353773",
+    "zh": "大平原战役",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_the_Great_Plains",
+    "lat": 36.61,
+    "lon": 8.94,
+    "approx": true
+  },
+  {
+    "id": "Q2888065",
+    "zh": "乌提卡夜袭战",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Utica_(203_BC)"
+  },
+  {
+    "id": "Q2979703",
+    "zh": "马戈远征波河流域",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Insubria"
+  },
+  {
+    "id": "Q1660792",
+    "zh": "基尔塔战役",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Cirta"
+  },
+  {
+    "id": "Q3491975",
+    "zh": "克雷莫纳战役",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Cremona_(200_BC)"
+  },
+  {
+    "id": "Q11908712",
+    "zh": "恩波里翁战役",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Emporion",
+    "name": "Battle of Emporion",
+    "warZh": "伊比利亚起义"
+  },
+  {
+    "id": "Q11908765",
+    "zh": "罗得战役（伊比利亚）",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Rhode",
+    "warZh": "伊比利亚起义"
+  },
+  {
+    "id": "Q17374942",
+    "zh": "贝尔吉乌姆战役",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Bergium",
+    "warZh": "伊比利亚起义"
+  },
+  {
+    "id": "Q3502194",
+    "zh": "普拉肯提亚战役",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Placentia_(194_BC)"
+  },
+  {
+    "id": "Q3656049",
+    "zh": "穆提纳战役",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Mutina_(193_BC)"
+  },
+  {
+    "id": "Q85859786",
+    "zh": "卡里斯图姆战役",
+    "source": "https://www.wikidata.org/wiki/Q85859786"
+  },
+  {
+    "id": "Q141534933",
+    "zh": "塞格达战役",
+    "source": "https://www.wikidata.org/wiki/Q141534933",
+    "warZh": "第二次凯尔特伊比利亚战争"
+  },
+  {
+    "id": "Q27863955",
+    "zh": "突尼斯湖战役",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Lake_Tunis"
+  },
+  {
+    "id": "Q9173324",
+    "zh": "第一次内费里斯战役",
+    "source": "https://www.wikidata.org/wiki/Q9173324"
+  },
+  {
+    "id": "Q4872996",
+    "zh": "迦太基港海战",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_the_Port_of_Carthage",
+    "lat": 36.84,
+    "lon": 10.34,
+    "approx": true
+  },
+  {
+    "id": "Q7443103",
+    "zh": "第二次内费里斯战役",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Nepheris_(147_BC)"
+  },
+  {
+    "id": "Q30927913",
+    "zh": "特里博拉战役",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Tribola"
+  },
+  {
+    "id": "Q815183",
+    "zh": "努曼提亚围城战",
+    "source": "https://en.wikipedia.org/wiki/Siege_of_Numantia"
+  },
+  {
+    "id": "Q379280",
+    "zh": "哈米尔卡尔在埃尔克特山作战",
+    "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/1%2A.html",
+    "name": "Hamilcar’s operations at Mount Ercte",
+    "year": -247,
+    "end": -244,
+    "approx": true
+  }
+]

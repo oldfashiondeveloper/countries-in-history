@@ -1,0 +1,17 @@
+[
+  {"id": "Q2984753", "zh": "卡维洛努姆附近骑兵交锋", "source": "https://classics.mit.edu/Caesar/gallic.1.1.html", "approx": true},
+  {"id": "Q3636657", "zh": "凯撒抢占维松提奥", "source": "https://classics.mit.edu/Caesar/gallic.1.1.html", "name": "Caesar secures Vesontio ahead of Ariovistus", "kind": "capture"},
+  {"id": "Q46861274", "zh": "阿杜阿图基人据点围攻战", "source": "https://classics.mit.edu/Caesar/gallic.2.2.html", "kind": "siege", "approx": true},
+  {"id": "Q131654555", "zh": "比布拉克斯围城战", "source": "https://classics.mit.edu/Caesar/gallic.2.2.html", "kind": "siege", "approx": true, "lat": 49.45, "lon": 3.77},
+  {"id": "Q742306", "zh": "凯撒两次远征不列颠", "source": "https://classics.mit.edu/Caesar/gallic.4.4.html", "year": -55, "end": -54, "kind": "campaign", "approx": true},
+  {"id": "Q2462109", "zh": "莫尔比昂湾海战", "source": "https://classics.mit.edu/Caesar/gallic.3.3.html", "approx": true},
+  {"id": "Q2890308", "zh": "萨比努斯击败维里多维克斯", "source": "https://classics.mit.edu/Caesar/gallic.3.3.html", "name": "Sabinus defeats Viridovix in Normandy", "approx": true},
+  {"id": "Q2505574", "zh": "安比奥里克斯起义", "source": "https://classics.mit.edu/Caesar/gallic.5.5.html", "end": -53, "kind": "campaign", "approx": true},
+  {"id": "Q15934409", "zh": "昆图斯·西塞罗冬营围攻战", "source": "https://classics.mit.edu/Caesar/gallic.5.5.html", "name": "Siege of Quintus Cicero’s winter camp", "kind": "siege", "approx": true},
+  {"id": "Q9172543", "zh": "凯撒解救西塞罗军团", "source": "https://classics.mit.edu/Caesar/gallic.5.5.html", "name": "Relief of Cicero’s legion", "approx": true, "lat": 50.43, "lon": 4.49},
+  {"id": "Q4087405", "zh": "阿瓦里库姆围城战", "source": "https://classics.mit.edu/Caesar/gallic.7.7.html", "kind": "siege"},
+  {"id": "Q2236672", "zh": "阿莱西亚战前骑兵交锋", "source": "https://classics.mit.edu/Caesar/gallic.7.7.html", "name": "Cavalry battle before Alesia", "lat": 47.5, "lon": 5.4, "approx": true},
+  {"id": "Q4870221", "zh": "拉比埃努斯在阿根迪库姆集结", "source": "https://classics.mit.edu/Caesar/gallic.7.7.html", "name": "Labienus regroups at Agendicum", "lat": 48.2, "lon": 3.28, "kind": "campaign", "approx": true},
+  {"id": "Q9173354", "zh": "比图里吉人的诺维奥杜努姆之战", "source": "https://classics.mit.edu/Caesar/gallic.7.7.html", "name": "Battle of Noviodunum of the Bituriges", "lat": 47.53, "lon": 1.8, "approx": true},
+  {"id": "Q12950513", "zh": "乌克塞洛杜努姆围城战", "source": "https://classics.mit.edu/Caesar/gallic.8.8.html", "kind": "siege"}
+]

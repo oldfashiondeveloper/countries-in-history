@@ -1001,6 +1001,41 @@ input {
 #mobile-events {
   display: none;
 }
+/* Reserve space for the timeline. Only the event list can grow or scroll. */
+@media (min-width: 741px) and (min-height: 490px) {
+  #atlas #summary {
+    --anchor: max(105px, calc(50% - 263px));
+    top: var(--anchor);
+    transform: none;
+    max-height: calc(100% - var(--anchor) - 174px);
+    display: flex;
+    flex-direction: column;
+  }
+  #atlas.details-open #summary {
+    display: none;
+  }
+  #year .eyebrow {
+    white-space: nowrap;
+  }
+  #key {
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+  }
+  #picks {
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    scrollbar-width: thin;
+    scrollbar-color: #e9c48780 transparent;
+  }
+  #picks button span + span {
+    overflow-wrap: anywhere;
+    padding-block: 4px;
+  }
+  #view-all {
+    align-self: flex-start;
+  }
+}
 @media (max-width: 740px) and (min-height: 490px) {
   #mobile-events {
     display: inline-flex;
@@ -1265,8 +1300,8 @@ input {
   #key h2 {
     margin-block: 6px;
   }
-  #summary {
-    top: calc(50% - 36px);
+  #atlas #summary {
+    --anchor: 92px;
   }
   .stats {
     margin-top: 4px;
@@ -1656,6 +1691,11 @@ input {
 .related {
   color: var(--gold);
   font-size: 15px;
+}
+.related > div {
+  font-size: 13px;
+  margin-top: 10px;
+  color: var(--muted);
 }
 .related button {
   min-height: 38px;

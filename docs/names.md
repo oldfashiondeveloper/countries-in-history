@@ -1,6 +1,6 @@
 # Simplified Chinese polity names
 
-The [label dictionary](../public/data/names.json) uses names from the [boundary index](../public/data/borders/index.json) as keys. It covers all 1,558 distinct polity names in 11,569 records. Splitting `memberOf` on semicolons yields 45 lookup terms for political groups, alliances and periods. Nine of those terms appear only in that field, bringing the total to 1,567 keys.
+The [label dictionary](../public/data/names.json) uses names from the [boundary index](../public/data/borders/index.json) as keys. It covers all 1,563 distinct polity names in 11,726 records. Splitting `memberOf` on semicolons yields 45 lookup terms for political groups, alliances and periods. Nine of those terms appear only in that field, bringing the total to 1,572 keys.
 
 ## Sources and limitations
 
@@ -21,6 +21,10 @@ python3 -m venv .cache/names/env
 
 To fetch fresh labels, move the previous cache at `.cache/names/labels.json` aside. Wikidata labels can change, so review the resulting diff. The report at `.cache/names/check.tsv` compares atlas names, Chinese translations and Wikidata English labels. Missing translations and new ambiguous IDs stop regeneration before the previous dictionary is overwritten. Add reviewed labels to the override file and rerun.
 
-## Other locales
+## Interface and event localization
 
-The UI, help, structured metadata and featured summaries use local translations. Run `python3 scripts/labels.py` after preparing the QLever tables with [the event extractor](battles.md). This retrieves available Wikidata labels and applies [reviewed overrides](../scripts/label-overrides.json) for the nine additional locales. Colonial names are maintained in [the claim dictionary](../scripts/claim-labels.json). Unavailable names fall back to the recorded English or original title. Search includes the local title, English name and available Chinese aliases.
+The eleven interface files in [src/locales](../src/locales) share the same structure, including short map labels, FAQ entries and 61 featured summaries. English is the reference language. The separate [event catalogs](../public/data/labels) have one title per ID per line. The build only sends the active language and omits duplicate titles already present in the English and Chinese event fields. Search also accepts the recorded name and available aliases.
+
+Titles combine [Wikidata](https://www.wikidata.org/wiki/Wikidata:Licensing) labels, editorial translations and localized templates for standard names such as battles and sieges. Place names use matching local forms from Wikidata event locations and [Natural Earth populated places](https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/) where available. Selected missing titles were translated offline with [M2M-100](https://huggingface.co/facebook/m2m100_418M) using [a quantized model](https://huggingface.co/jncraton/m2m100_418M-ct2-int8). The checked-in catalogs are the editable source. Generated translations may need further review. Uncertain names may retain the source spelling. Matching line and ID counts cannot establish linguistic or historical accuracy.
+
+After preparing the QLever tables as described in [the event extractor](battles.md), run `python3 scripts/labels.py`. It preserves existing event titles, imports missing Wikidata labels and applies [overrides](../scripts/label-overrides.json). Fill missing titles for new IDs and run `npm run test:i18n`. The tests compare each locale against the language registry, the English UI and the complete event index. They also check placeholders, missing keys and empty names. The [separate context dictionary](../public/data/label-context.json) contains available names of polities and parent wars. Those and [colonial names](../scripts/claim-labels.json) are separate from event title coverage.

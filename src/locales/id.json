@@ -1,6 +1,15 @@
 {
   "dict": {
     "claim": "Klaim wilayah",
+    "siege": "Pengepungan",
+    "legend": "Tradisi epik",
+    "traditional": "Penanggalan tradisional",
+    "transfer": "Penyerahan",
+    "capture": "Perebutan",
+    "northeast": "Wilayah timur laut tetap di bawah kedaulatan Tiongkok. Pada Mei 1946 pasukan Soviet telah meninggalkan hampir seluruh wilayah. Port Arthur dan Dalian memiliki perjanjian khusus. Garis depan perang saudara setempat tidak dirinci.",
+    "war": "Perang",
+    "campaign": "Kampanye militer",
+    "warNote": "Penanda ini mewakili satu lokasi dalam konflik yang lebih luas. Pertempuran terjadi di beberapa tempat.",
     "claimNote": "Garis putus-putus menunjukkan perkiraan wilayah yang diklaim AS setelah Pembelian Louisiana pada 1803 hingga sebelum perjanjian 1818 dan 1819. Batas wilayah ini disengketakan dan masyarakat adat tetap berdaulat di sebagian besar wilayah tersebut.",
     "title": "ChronoAtlas",
     "help": "Bantuan & sumber",
@@ -72,24 +81,40 @@
     "previousMap": "Peta sebelumnya",
     "nextMap": "Peta berikutnya",
     "about": "Tentang atlas",
-    "short": {},
-    "war": "Perang",
-    "campaign": "Kampanye militer",
-    "siege": "Pengepungan",
-    "warNote": "Penanda ini mewakili satu lokasi dalam konflik yang lebih luas. Pertempuran terjadi di beberapa tempat.",
-    "transfer": "Penyerahan",
-    "capture": "Perebutan",
-    "northeast": "Wilayah timur laut tetap di bawah kedaulatan Tiongkok. Pada Mei 1946 pasukan Soviet telah meninggalkan hampir seluruh wilayah. Port Arthur dan Dalian memiliki perjanjian khusus. Garis depan perang saudara setempat tidak dirinci.",
-    "legend": "Tradisi epik",
-    "traditional": "Penanggalan tradisional"
+    "short": {
+      "Louisiana Purchase": "Pembelian Louisiana",
+      "Union of Soviet Socialist Republics": "Uni Soviet",
+      "Republic of China": "Republik Tiongkok",
+      "Mongolian People's Republic": "Mongolia",
+      "Republic of Turkey": "Turki",
+      "Nazi Germany": "Jerman Nazi",
+      "Kingdom of Saudi Arabia": "Arab Saudi",
+      "Republic of India": "India",
+      "Pahlavi Dynasty": "Iran",
+      "Kingdom of Egypt": "Mesir",
+      "Kingdom of Afghanistan": "Afganistan",
+      "Kingdom of Thailand": "Thailand",
+      "Empire of Japan": "Kekaisaran Jepang",
+      "United States of America": "Amerika Serikat",
+      "Commonwealth of Australia": "Australia",
+      "Unitary State of Brazil": "Brasil",
+      "Russian Federation": "Rusia",
+      "People's Republic of China": "Tiongkok",
+      "First French Empire": "Kekaisaran Prancis Pertama",
+      "Republic of Brazil": "Brasil",
+      "Argentine Republic": "Argentina",
+      "Republic of Indonesia": "Indonesia",
+      "Kingdom of Spain": "Spanyol"
+    },
+    "changes": "Perubahan wilayah"
   },
   "info": {
+    "title": "ChronoAtlas — Peta interaktif sejarah dunia",
     "heading": "Peta interaktif sejarah dunia",
     "faq": "Tanya jawab & sumber",
     "explore": "Jelajahi pertempuran penting",
-    "more": "Pertempuran lainnya",
     "top": "Kembali ke globe",
-    "desc": "Telusuri perubahan batas wilayah dari 3400 SM hingga 2024 M di globe 3D. Cari 1.558 nama entitas politik dalam sejarah serta {count} perang, kampanye militer, dan pertempuran.",
+    "desc": "Telusuri perubahan batas wilayah dari 3400 SM hingga 2024 M di globe 3D. Cari {polities} nama entitas politik dalam sejarah serta {count} perang, kampanye militer, dan pertempuran.",
     "items": [
       [
         "Bagaimana cara menggunakan globe dan linimasa?",
@@ -97,7 +122,7 @@
       ],
       [
         "Dari mana data batas wilayah berasal?",
-        "Kami mengolah {dataset} karya J. S. Bennett dan Seshat Global History Databank sesuai lisensi {license}. Kami menghapus kelompok yang tercatat ganda dan menyederhanakan koordinat. Terdapat 11.569 catatan dengan 529 tahun awal periode peta yang berbeda. Lihat {study}. {newberry} · {canada} · {northeast}"
+        "Kami mengolah {dataset} karya J. S. Bennett dan Seshat Global History Databank sesuai lisensi {license}. Kami menghapus kelompok yang tercatat ganda dan menyederhanakan koordinat. Terdapat {records} catatan dengan {snapshots} tahun awal periode peta yang berbeda. Lihat {study}. {newberry} · {canada} · {northeast}"
       ],
       [
         "Seberapa akurat batas wilayahnya?",
@@ -109,7 +134,7 @@
       ],
       [
         "Dari mana catatan peristiwa militer berasal?",
-        "Kami menggunakan data {wiki} melalui {qlever} dan melengkapinya dengan sumber sejarah Tiongkok. Pilih peristiwa untuk melihat rujukannya. Peristiwa yang berlangsung beberapa tahun muncul pada setiap tahun terkait. Satu titik dapat mewakili seluruh kampanye militer. Beberapa nama hanya tersedia dalam bahasa sumber. {qin} · {alexander}"
+        "Kami menggunakan data {wiki} melalui {qlever} dan melengkapinya dengan sumber sejarah Tiongkok. Pilih peristiwa untuk melihat rujukannya. Peristiwa yang berlangsung beberapa tahun muncul pada setiap tahun terkait. Satu titik dapat mewakili seluruh kampanye militer. Sebagian judul memakai terjemahan mesin atau istilah baku menurut jenis pertempuran. Nama tempat dapat mempertahankan ejaan aslinya. {qin} · {alexander} · {rome} · {islam}"
       ],
       [
         "Mengapa beberapa penanda tersembunyi?",
@@ -126,7 +151,8 @@
     ],
     "study": "makalah penelitian",
     "method": "metodologi",
-    "dependencies": "komponen pihak ketiga"
+    "dependencies": "komponen pihak ketiga",
+    "more": "Pertempuran lainnya"
   },
   "summaries": {
     "Q38789": "Pada musim panas 1942, Jerman menyerang Stalingrad di tepi Volga. Pasukan Soviet bertahan dalam pertempuran kota lalu mengepung musuh, hingga unit terakhir Jerman di dalam kepungan menyerah pada Februari 1943.",

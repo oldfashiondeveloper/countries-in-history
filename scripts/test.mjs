@@ -5,7 +5,7 @@ const data = (path) => JSON.parse(read('public/data/' + path + '.json', 'utf8'))
 const events = data('battles/index')
 const names = data('names')
 const index = data('borders/index')
-assert.equal(events.length, 21243)
+assert.equal(events.length, 21631)
 assert.equal(new Set(events.map((e) => e.id)).size, events.length)
 for (const e of events) {
   assert.ok(
@@ -93,3 +93,19 @@ const epic = greek.find((e) => e.id === 'Q42937')
 assert.equal(epic.kind, 'legend')
 assert.deepEqual([epic.year, epic.end], [-1194, -1184])
 assert.ok(epic.approx)
+
+for (const [key, total] of Object.entries({
+  rome_punic: 113,
+  rome_republic: 22,
+  rome_gaul: 41,
+  rome_empire: 85,
+  islam_expansion: 135,
+})) {
+  const group = events.filter((e) => e.collection === key)
+  assert.equal(group.length, total)
+  assert.ok(group.every((e) => e.zh && e.source?.startsWith('https://')))
+}
+const britain = events.find((e) => e.id === 'Q742306')
+assert.deepEqual([britain.year, britain.end], [-55, -54])
+const gallic = events.filter((e) => e.war === 'Gallic War')
+for (let year = -58; year <= -51; year++) assert.ok(gallic.some((e) => e.year === year))

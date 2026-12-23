@@ -1,6 +1,15 @@
 {
   "dict": {
     "claim": "영유권 주장",
+    "siege": "공성전",
+    "legend": "서사시 전승",
+    "traditional": "전승 연대",
+    "transfer": "인계",
+    "capture": "점령",
+    "northeast": "중국 동북부의 주권은 중국에 있었습니다. 소련군은 1946년 5월까지 대부분의 지역에서 철수했습니다. 뤼순 기지와 다롄항에는 별도의 협정이 적용되었습니다. 국공 내전의 세부 전선은 표시하지 않습니다.",
+    "war": "전쟁",
+    "campaign": "군사 작전",
+    "warNote": "여러 곳에서 벌어진 전투 중 대표적인 장소 한 곳을 표시했습니다.",
     "claimNote": "점선은 1803년 루이지애나 매입 후 1818년과 1819년 조약 체결 전까지 미국이 영유권을 주장한 대략적인 범위입니다. 경계를 둘러싼 분쟁이 있었고 이 지역 상당 부분에서 원주민 집단이 주권을 유지했습니다.",
     "title": "ChronoAtlas",
     "help": "도움말 및 출처",
@@ -72,24 +81,40 @@
     "previousMap": "이전 지도",
     "nextMap": "다음 지도",
     "about": "지도 소개",
-    "short": {},
-    "war": "전쟁",
-    "campaign": "군사 작전",
-    "siege": "공성전",
-    "warNote": "여러 곳에서 벌어진 전투 중 대표적인 장소 한 곳을 표시했습니다.",
-    "transfer": "인계",
-    "capture": "점령",
-    "northeast": "중국 동북부의 주권은 중국에 있었습니다. 소련군은 1946년 5월까지 대부분의 지역에서 철수했습니다. 뤼순 기지와 다롄항에는 별도의 협정이 적용되었습니다. 국공 내전의 세부 전선은 표시하지 않습니다.",
-    "legend": "서사시 전승",
-    "traditional": "전승 연대"
+    "short": {
+      "Louisiana Purchase": "루이지애나 매입",
+      "Union of Soviet Socialist Republics": "소련",
+      "Republic of China": "중화민국",
+      "Mongolian People's Republic": "몽골 인민공화국",
+      "Republic of Turkey": "튀르키예",
+      "Nazi Germany": "나치 독일",
+      "Kingdom of Saudi Arabia": "사우디아라비아",
+      "Republic of India": "인도",
+      "Pahlavi Dynasty": "이란",
+      "Kingdom of Egypt": "이집트",
+      "Kingdom of Afghanistan": "아프가니스탄",
+      "Kingdom of Thailand": "태국",
+      "Empire of Japan": "일본 제국",
+      "United States of America": "미국",
+      "Commonwealth of Australia": "오스트레일리아",
+      "Unitary State of Brazil": "브라질",
+      "Russian Federation": "러시아",
+      "People's Republic of China": "중국",
+      "First French Empire": "프랑스 제1제국",
+      "Republic of Brazil": "브라질",
+      "Argentine Republic": "아르헨티나",
+      "Republic of Indonesia": "인도네시아",
+      "Kingdom of Spain": "스페인"
+    },
+    "changes": "영토 변화"
   },
   "info": {
+    "title": "ChronoAtlas — 지도에서 만나는 세계사",
     "heading": "지도에서 만나는 세계사",
     "faq": "자주 묻는 질문 및 출처",
     "explore": "주요 전투 살펴보기",
-    "more": "다른 전투",
     "top": "지구본으로 돌아가기",
-    "desc": "기원전 3400년부터 서기 2024년까지 국경의 변화를 3D 지구본에서 살펴보세요. 역사 속 국가와 정권의 이름 1,558개와 전쟁, 군사 작전, 전투 {count}건을 검색할 수 있습니다.",
+    "desc": "기원전 3400년부터 서기 2024년까지 국경의 변화를 3D 지구본에서 살펴보세요. 역사 속 국가와 정권의 이름 {polities}개와 전쟁, 군사 작전, 전투 {count}건을 검색할 수 있습니다.",
     "items": [
       [
         "지구본과 연대표는 어떻게 조작하나요?",
@@ -97,7 +122,7 @@
       ],
       [
         "국경 자료는 어디에서 가져왔나요?",
-        "J. S. Bennett와 Seshat Global History Databank가 만든 {dataset} 자료를 {license}에 따라 가공했습니다. 중복된 집단을 제외하고 경계의 좌표를 단순화했습니다. 기록은 총 11,569건이며 지도가 바뀌는 시점은 529개입니다. 자세한 내용은 {study}에서 확인하세요. {newberry} · {canada} · {northeast}"
+        "J. S. Bennett와 Seshat Global History Databank가 만든 {dataset} 자료를 {license}에 따라 가공했습니다. 중복된 집단을 제외하고 경계의 좌표를 단순화했습니다. 기록은 총 {records}건이며 지도가 바뀌는 시점은 {snapshots}개입니다. 자세한 내용은 {study}에서 확인하세요. {newberry} · {canada} · {northeast}"
       ],
       [
         "경계는 얼마나 정확한가요?",
@@ -109,7 +134,7 @@
       ],
       [
         "군사 사건은 어떤 자료를 바탕으로 하나요?",
-        "{qlever}를 통해 수집한 {wiki} 자료에 중국사 자료를 추가했습니다. 사건을 선택하면 출처가 표시됩니다. 여러 해에 걸친 사건은 해당하는 해마다 표시되며 한 지점이 전체 작전을 대표할 수 있습니다. 일부 명칭은 원문으로만 제공됩니다. {qin} · {alexander}"
+        "{qlever}를 통해 수집한 {wiki} 자료에 중국사 자료를 추가했습니다. 사건을 선택하면 출처가 표시됩니다. 여러 해에 걸친 사건은 해당하는 해마다 표시되며 한 지점이 전체 작전을 대표할 수 있습니다. 일부 명칭은 기계 번역이나 전투 유형별 표현을 사용하며 지명은 원어로 표기하기도 합니다. {qin} · {alexander} · {rome} · {islam}"
       ],
       [
         "일부 표시가 보이지 않는 이유는 무엇인가요?",
@@ -126,7 +151,8 @@
     ],
     "study": "연구 논문",
     "method": "지도 제작 방식",
-    "dependencies": "외부 구성 요소"
+    "dependencies": "외부 구성 요소",
+    "more": "다른 전투"
   },
   "summaries": {
     "Q38789": "1942년 여름 독일군이 볼가강 유역의 스탈린그라드로 진격했다. 시가전을 버텨 낸 소련군이 독일군을 포위했고, 1943년 2월 포위망 안의 마지막 독일군 부대가 항복했다.",

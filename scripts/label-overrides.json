@@ -5,22 +5,42 @@
     "Q593267": "Fall von Tenochtitlan",
     "Q1349891": "Schlacht von Gaixia",
     "Korea (Soviet zone)": "Korea (sowjetische Zone)",
-    "Korea (US zone)": "Korea (US-Zone)"
+    "Korea (US zone)": "Korea (US-Zone)",
+    "Syracuse": "Syrakus",
+    "Polity of Medina": "Gemeinwesen von Medina",
+    "Muawiya's Syrian faction": "Muʿāwiyas syrische Partei",
+    "Zubayrid Caliphate": "Kalifat der Zubairiden",
+    "Kusaila's coalition": "Koalition Kusailas"
   },
   "es": {
     "Q372153": "Campaña de Huaihai",
     "Korea (Soviet zone)": "Corea (zona soviética)",
-    "Korea (US zone)": "Corea (zona estadounidense)"
+    "Korea (US zone)": "Corea (zona estadounidense)",
+    "Syracuse": "Siracusa",
+    "Polity of Medina": "Estado de Medina",
+    "Muawiya's Syrian faction": "Bando sirio de Muawiya",
+    "Zubayrid Caliphate": "Califato zubairí",
+    "Kusaila's coalition": "Coalición de Kusaila"
   },
   "fr": {
     "Q372153": "Campagne de Huaihai",
     "Korea (Soviet zone)": "Corée (zone soviétique)",
-    "Korea (US zone)": "Corée (zone américaine)"
+    "Korea (US zone)": "Corée (zone américaine)",
+    "Syracuse": "Syracuse",
+    "Polity of Medina": "État de Médine",
+    "Muawiya's Syrian faction": "Parti syrien de Muʿāwiya",
+    "Zubayrid Caliphate": "Califat zubayride",
+    "Kusaila's coalition": "Coalition de Koceïla"
   },
   "ru": {
     "Q372153": "Хуайхайская операция",
     "Korea (Soviet zone)": "Корея (советская зона)",
-    "Korea (US zone)": "Корея (зона США)"
+    "Korea (US zone)": "Корея (зона США)",
+    "Syracuse": "Сиракузы",
+    "Polity of Medina": "Мединское государство",
+    "Muawiya's Syrian faction": "Сирийская партия Муавии",
+    "Zubayrid Caliphate": "Зубайридский халифат",
+    "Kusaila's coalition": "Коалиция Кусайлы"
   },
   "id": {
     "Q372153": "Kampanye Huaihai",
@@ -28,18 +48,33 @@
     "Q934157": "Pertempuran Ayacucho",
     "Q1291963": "Pertempuran Danau Poyang",
     "Korea (Soviet zone)": "Korea (zona Soviet)",
-    "Korea (US zone)": "Korea (zona AS)"
+    "Korea (US zone)": "Korea (zona AS)",
+    "Syracuse": "Sirakusa",
+    "Polity of Medina": "Negara Madinah",
+    "Muawiya's Syrian faction": "Faksi Suriah Muawiyah",
+    "Zubayrid Caliphate": "Kekhalifahan Zubairiyah",
+    "Kusaila's coalition": "Koalisi Kusaila"
   },
   "it": {
     "Q372153": "Campagna di Huaihai",
     "Q1078359": "Battaglia di Yamen",
     "Q488547": "Battaglia di Sarhu",
     "Korea (Soviet zone)": "Corea (zona sovietica)",
-    "Korea (US zone)": "Corea (zona americana)"
+    "Korea (US zone)": "Corea (zona americana)",
+    "Syracuse": "Siracusa",
+    "Polity of Medina": "Stato di Medina",
+    "Muawiya's Syrian faction": "Fazione siriana di Muʿāwiya",
+    "Zubayrid Caliphate": "Califfato zubayride",
+    "Kusaila's coalition": "Coalizione di Kusaila"
   },
   "ja": {
     "Korea (Soviet zone)": "朝鮮（ソ連占領区）",
-    "Korea (US zone)": "朝鮮（米国占領区）"
+    "Korea (US zone)": "朝鮮（米国占領区）",
+    "Syracuse": "シュラクサイ",
+    "Polity of Medina": "メディナ政権",
+    "Muawiya's Syrian faction": "ムアーウィヤのシリア勢力",
+    "Zubayrid Caliphate": "ズバイル家のカリフ政権",
+    "Kusaila's coalition": "クサイラの連合"
   },
   "ko": {
     "Q2038907": "우한 전투",
@@ -48,7 +83,12 @@
     "Q605321": "제1차 파니파트 전투",
     "Q155620": "제2차 하르키우 전투",
     "Korea (Soviet zone)": "한반도 소련군 점령지",
-    "Korea (US zone)": "한반도 미군 점령지"
+    "Korea (US zone)": "한반도 미군 점령지",
+    "Syracuse": "시라쿠사",
+    "Polity of Medina": "메디나 정권",
+    "Muawiya's Syrian faction": "무아위야의 시리아 세력",
+    "Zubayrid Caliphate": "주바이르 칼리파국",
+    "Kusaila's coalition": "쿠사일라 연합"
   },
   "pt": {
     "Q372153": "Campanha de Huaihai",
@@ -60,6 +100,11 @@
     "Q488547": "Batalha de Sarhu",
     "Q626796": "Batalha de Taierzhuang",
     "Korea (Soviet zone)": "Coreia (zona soviética)",
-    "Korea (US zone)": "Coreia (zona americana)"
+    "Korea (US zone)": "Coreia (zona americana)",
+    "Syracuse": "Siracusa",
+    "Polity of Medina": "Estado de Medina",
+    "Muawiya's Syrian faction": "Facção síria de Muawiya",
+    "Zubayrid Caliphate": "Califado zubáirida",
+    "Kusaila's coalition": "Coligação de Kusaila"
   }
 }

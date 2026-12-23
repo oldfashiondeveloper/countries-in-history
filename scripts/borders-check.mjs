@@ -25,10 +25,10 @@ assert.deepEqual(await loadBorders(2025), [])
 assert.deepEqual(await loadBorders(-3401), [])
 const index = await loadBorderIndex()
 assert.deepEqual(index, JSON.parse(await readFile(new URL('index.json', directory), 'utf8')))
-assert.equal(index.length, 11569)
-assert.equal(new Set(index.map((r) => r.name)).size, 1558)
+assert.equal(index.length, 11726)
+assert.equal(new Set(index.map((r) => r.name)).size, 1563)
 const years = [...new Set(index.map((r) => r.from))].sort((a, b) => a - b)
-assert.equal(years.length, 529)
+assert.equal(years.length, 612)
 let vertices = 0
 const visited = new Set()
 const outside = []
@@ -65,25 +65,41 @@ for (let year = -3400; year <= 2024; year++) {
   }
 }
 assert.equal(visited.size, index.length)
-assert.equal(vertices, 2833793)
+assert.equal(vertices, 2920817)
 assert.deepEqual(outside, [])
-assert.equal(requests.length, 48)
+assert.equal(requests.length, 49)
 assert.equal(new Set(requests).size, requests.length)
-console.log('Verified 5424 calendar years, 529 snapshots,', visited.size, 'records,', vertices, 'vertices.')
+console.log('Verified 5424 calendar years, 612 snapshots,', visited.size, 'records,', vertices, 'vertices.')
 
 // Spot checks against the final browser packs, after all editorial changes.
 for (const [year, lon, lat, expected] of [
-  [-1194,26.239,39.957,'Troy'],
-  [-1184,26.239,39.957,'Troy'],
-  [-1184,22.75,37.73,'Mycenaean Greece'],
-  [-490,23.97,38.15,'Classical Athens'],
-  [-480,23.73,37.98,'Classical Athens'],
-  [-480,22.43,37.07,'Peloponnesian League'],
-  [-478,23.73,37.98,'Delian League'],
-  [-431,23.73,37.98,'Delian League'],
-  [-431,22.43,37.07,'Peloponnesian League'],
-  [-431,27.27,37.53,'Delian League'],
-  [-404,23.73,37.98,'Peloponnesian League'],
+  [-264, 15.53, 38.17, 'Mamertines'],
+  [-213, 15.26, 37.1, 'Syracuse'],
+  [-147, 10.32, 36.85, 'Carthage'],
+  [-31, 23.73, 37.98, 'Roman Republic'],
+  [-27, 29.92, 31.2, 'Roman Empire'],
+  [-25, 35.44, 30.32, 'Nabataeans'],
+  [165, 44.58, 33.09, 'Parthian Empire'],
+  [198, 44.58, 33.09, 'Parthian Empire'],
+  [622, 39.61, 24.47, 'Polity of Medina'],
+  [624, 39.61, 24.47, 'Polity of Medina'],
+  [632, 39.61, 24.47, 'Rashidun Caliphate'],
+  [650, 62.18, 37.66, 'Sasanian Empire'],
+  [687, 44.39, 32.03, 'Zubayrid Caliphate'],
+  [697, 10.16, 36.79, 'Byzantine Empire'],
+  [732, 0.69, 47.4, 'Kingdom of the Franks'],
+  [750, -4.78, 37.88, 'Umayyad Caliphate'],
+  [-1194, 26.239, 39.957, 'Troy'],
+  [-1184, 26.239, 39.957, 'Troy'],
+  [-1184, 22.75, 37.73, 'Mycenaean Greece'],
+  [-490, 23.97, 38.15, 'Classical Athens'],
+  [-480, 23.73, 37.98, 'Classical Athens'],
+  [-480, 22.43, 37.07, 'Peloponnesian League'],
+  [-478, 23.73, 37.98, 'Delian League'],
+  [-431, 23.73, 37.98, 'Delian League'],
+  [-431, 22.43, 37.07, 'Peloponnesian League'],
+  [-431, 27.27, 37.53, 'Delian League'],
+  [-404, 23.73, 37.98, 'Peloponnesian League'],
   [-335, 28.04, 38.48, 'Achaemenid Empire'],
   [-334, 28.04, 38.48, 'Macedonian Empire'],
   [-333, 34.89, 36.91, 'Macedonian Empire'],
@@ -194,5 +210,56 @@ for (const [year, lon, lat] of [
     geoContains({ type: 'MultiPolygon', coordinates: us.coordinates }, [lon, lat]),
     false,
     String(year),
+  )
+}
+
+// Validate both sides of every curated transition using the shipped map packs.
+const changes = JSON.parse(await readFile(new URL('../src/changes.json', import.meta.url)))
+const linked = new Set()
+const events = new Map(
+  JSON.parse(await readFile(new URL('../public/data/battles/index.json', import.meta.url))).map((e) => [
+    e.id,
+    e,
+  ]),
+)
+for (const change of changes) {
+  const { year, lon, lat, from, to, ids } = change
+  assert.notEqual(from, to)
+  assert.ok(ids.length)
+  for (const id of ids) {
+    const event = events.get(id)
+    assert.ok(event && event.year <= year && year <= (event.end ?? event.year) + 1, id)
+    assert.ok(!linked.has(id), id)
+    linked.add(id)
+  }
+  for (const [date, name] of [
+    [year - 1, from],
+    [year, to],
+  ]) {
+    const matches = (await loadBorders(date)).filter((r) =>
+      geoContains({ type: 'MultiPolygon', coordinates: r.coordinates }, [lon, lat]),
+    )
+    assert.deepEqual(
+      matches.map((r) => r.name),
+      name ? [name] : [],
+      date + ' ' + lon + ' ' + lat,
+    )
+  }
+}
+console.log('Verified', changes.length, 'regional changes linked to', linked.size, 'events.')
+
+for (const [year, lon, lat, polity] of [
+  [-55, -0.12, 51.51, 'Roman Republic'],
+  [-54, 1.3, 51.15, 'Roman Republic'],
+  [-53, 4.5, 47.54, 'Roman Republic'],
+  [-52, 1.68, 44.95, 'Roman Republic'],
+  [629, 39.83, 21.42, 'Polity of Medina'],
+  [732, 0.69, 47.4, 'Umayyad Caliphate'],
+]) {
+  const row = (await loadBorders(year)).find((r) => r.name === polity)
+  assert.ok(row)
+  assert.ok(
+    !geoContains({ type: 'MultiPolygon', coordinates: row.coordinates }, [lon, lat]),
+    polity + ' ' + year,
   )
 }

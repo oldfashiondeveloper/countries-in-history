@@ -1,6 +1,15 @@
 {
   "dict": {
     "claim": "Rivendicazione territoriale",
+    "siege": "Assedio",
+    "legend": "Tradizione epica",
+    "traditional": "Date tradizionali",
+    "transfer": "Consegna",
+    "capture": "Presa",
+    "northeast": "Il nord-est rimase sotto la sovranità cinese. Entro maggio 1946 i sovietici si ritirarono da quasi tutta la regione. Port Arthur e Dalian avevano accordi speciali. I fronti locali della guerra civile non sono dettagliati.",
+    "war": "Guerra",
+    "campaign": "Campagna",
+    "warNote": "Il segnaposto indica uno dei luoghi di un conflitto più ampio. I combattimenti si sono svolti in più località.",
     "claimNote": "La linea tratteggiata indica a grandi linee il territorio rivendicato dagli Stati Uniti dopo l’acquisto del 1803 e prima dei trattati del 1818 e del 1819. I confini erano contesi e i popoli indigeni conservavano la sovranità su gran parte del territorio.",
     "title": "ChronoAtlas",
     "help": "Guida e fonti",
@@ -72,24 +81,40 @@
     "previousMap": "Mappa precedente",
     "nextMap": "Mappa successiva",
     "about": "Informazioni sull’atlante",
-    "short": {},
-    "war": "Guerra",
-    "campaign": "Campagna",
-    "siege": "Assedio",
-    "warNote": "Il segnaposto indica uno dei luoghi di un conflitto più ampio. I combattimenti si sono svolti in più località.",
-    "transfer": "Consegna",
-    "capture": "Presa",
-    "northeast": "Il nord-est rimase sotto la sovranità cinese. Entro maggio 1946 i sovietici si ritirarono da quasi tutta la regione. Port Arthur e Dalian avevano accordi speciali. I fronti locali della guerra civile non sono dettagliati.",
-    "legend": "Tradizione epica",
-    "traditional": "Date tradizionali"
+    "short": {
+      "Louisiana Purchase": "Acquisto della Louisiana",
+      "Union of Soviet Socialist Republics": "URSS",
+      "Republic of China": "Repubblica di Cina",
+      "Mongolian People's Republic": "Mongolia",
+      "Republic of Turkey": "Turchia",
+      "Nazi Germany": "Germania nazista",
+      "Kingdom of Saudi Arabia": "Arabia Saudita",
+      "Republic of India": "India",
+      "Pahlavi Dynasty": "Iran",
+      "Kingdom of Egypt": "Egitto",
+      "Kingdom of Afghanistan": "Afghanistan",
+      "Kingdom of Thailand": "Thailandia",
+      "Empire of Japan": "Impero giapponese",
+      "United States of America": "Stati Uniti",
+      "Commonwealth of Australia": "Australia",
+      "Unitary State of Brazil": "Brasile",
+      "Russian Federation": "Russia",
+      "People's Republic of China": "Cina",
+      "First French Empire": "Primo Impero francese",
+      "Republic of Brazil": "Brasile",
+      "Argentine Republic": "Argentina",
+      "Republic of Indonesia": "Indonesia",
+      "Kingdom of Spain": "Spagna"
+    },
+    "changes": "Cambiamenti territoriali"
   },
   "info": {
+    "title": "ChronoAtlas — Mappa interattiva della storia mondiale",
     "heading": "Mappa interattiva della storia mondiale",
     "faq": "Domande frequenti e fonti",
     "explore": "Esplora le battaglie principali",
-    "more": "Altre battaglie",
     "top": "Torna al globo",
-    "desc": "Esplora su un globo 3D come sono cambiati i confini dal 3400 a.C. al 2024 d.C. Cerca tra 1.558 nomi di entità politiche storiche e {count} guerre, campagne e battaglie.",
+    "desc": "Esplora su un globo 3D come sono cambiati i confini dal 3400 a.C. al 2024 d.C. Cerca tra {polities} nomi di entità politiche storiche e {count} guerre, campagne e battaglie.",
     "items": [
       [
         "Come si usano il globo e la cronologia?",
@@ -97,7 +122,7 @@
       ],
       [
         "Da dove provengono i confini?",
-        "Abbiamo adattato {dataset} di J. S. Bennett e del Seshat Global History Databank, con licenza {license}. Abbiamo rimosso i gruppi duplicati e semplificato le coordinate. I dati comprendono 11.569 voci e 529 anni di inizio delle mappe. Consulta lo {study}. {newberry} · {canada} · {northeast}"
+        "Abbiamo adattato {dataset} di J. S. Bennett e del Seshat Global History Databank, con licenza {license}. Abbiamo rimosso i gruppi duplicati e semplificato le coordinate. I dati comprendono {records} voci e {snapshots} anni di inizio delle mappe. Consulta lo {study}. {newberry} · {canada} · {northeast}"
       ],
       [
         "Quanto sono precisi i confini?",
@@ -109,7 +134,7 @@
       ],
       [
         "Da dove provengono i dati militari?",
-        "Usiamo i dati di {wiki} ottenuti tramite {qlever}, integrati con fonti storiche sulla Cina. Seleziona un evento per consultarne le fonti. Gli eventi che durano più anni compaiono in ciascuno di essi. Un punto può rappresentare un’intera campagna. Alcuni nomi sono disponibili solo nella lingua originale. {qin} · {alexander}"
+        "Usiamo i dati di {wiki} ottenuti tramite {qlever}, integrati con fonti storiche sulla Cina. Seleziona un evento per consultarne le fonti. Gli eventi che durano più anni compaiono in ciascuno di essi. Un punto può rappresentare un’intera campagna. Alcuni titoli usano traduzioni automatiche o formule per tipo di scontro. Alcuni toponimi conservano la grafia originale. {qin} · {alexander} · {rome} · {islam}"
       ],
       [
         "Perché alcuni segnaposto non sono visibili?",
@@ -126,7 +151,8 @@
     ],
     "study": "studio",
     "method": "metodologia",
-    "dependencies": "componenti di terze parti"
+    "dependencies": "componenti di terze parti",
+    "more": "Altre battaglie"
   },
   "summaries": {
     "Q38789": "Nell’estate del 1942 le forze tedesche avanzarono su Stalingrado, sul Volga. I sovietici resistettero nelle strade e accerchiarono gli attaccanti, le cui ultime unità si arresero nel febbraio 1943.",
