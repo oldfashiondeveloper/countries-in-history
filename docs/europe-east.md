@@ -1,0 +1,16 @@
+# Medieval eastern and southeastern Europe
+
+The supplement covers wars and selected missing engagements from the Byzantine reconquests to the turn of the sixteenth century. It includes campaigns in neighboring regions when they involved the same powers, including the Caucasus, North African and Levantine crusades and the Baltic. Conflicts that began before or in 1500 retain their actual end years where available.
+
+## Chronology
+
+- Byzantine campaigns follow the [Byzantine war chronology](https://en.wikipedia.org/wiki/List_of_Byzantine_wars) and linked individual entries, with the [World History Encyclopedia timeline](https://www.worldhistory.org/timeline/Byzantine_Empire/) as a cross-check. The Byzantine–Ottoman series here runs from the confrontations in 1302 to the fall of Constantinople in 1453. Successor territories such as the Morea have separate entries. For Bapheus we use 1302, following [Halil İnalcık's account of Osman I](https://islamansiklopedisi.org.tr/osman-i). Some reconstructions place the engagement in 1299.
+- The numbered crusades use military expedition dates. For example, the First Crusade's departure in 1096 follows the papal call in 1095. The Sixth uses Frederick II's Levantine expedition of 1228–29. The [Metropolitan Museum of Art](https://www.metmuseum.org/es/essays/the-crusades-1095-1291) gives the broader historical context. The Eighth Crusade and the battles of Nicopolis and Varna were already represented. The wider Varna crusade includes both Hunyadi's winter campaign and the later expedition.
+- The invasion of Kyivan Rus' uses the 1237–41 interval to include the northeast followed by the campaigns farther south. The battle on the Kalka in 1223 remains a separate event. See the [Internet Encyclopedia of Ukraine's account of the Mongols](https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CM%5CO%5CMongols.htm). The same encyclopedia's [Galicia entry](https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CG%5CA%5CGalicia.htm) describes the succession dispute from 1340 onward.
+- The 1478 and 1485 markers for Novgorod and Tver record the conclusion of Muscovite expansion in each principality. The [Presidential Library's biography of Ivan III](https://www.prlib.ru/news/1286025) provides additional context. These are campaign outcomes. The individual battles on the Shelon and Ugra are separate catalog entries.
+
+## Use and limitations
+
+Every entry has a source URL. The compilation uses historical overviews, individual reference articles and regional lists. The endpoint choices and inclusion of intermittent wars represent editorial judgments. A long interval can contain truces and years of little fighting. A representative point normally marks a siege, a major battle, an important fortress or an area of operations. Exact sites for several medieval encounters, including Rovine and the Ialomița, remain disputed. These points cannot establish the shape of a border or who controlled every city in a given year.
+
+The review compared Wikidata identifiers, titles, dates and nearby locations against the existing battle catalog. A campaign and an individual engagement within it can share a place. Entries derived from a larger chronology have no borrowed Wikidata identifier. English and Chinese display labels are concise descriptions and may differ from the article title.

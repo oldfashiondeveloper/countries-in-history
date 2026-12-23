@@ -1,0 +1,552 @@
+[
+  {
+    "en": "Wei campaigns west of the Yellow River",
+    "zh": "魏取河西之战",
+    "start": -419,
+    "end": -408,
+    "kind": "campaign",
+    "lat": 35.42,
+    "lon": 110.43,
+    "source": "https://zh.wikipedia.org/wiki/河西之战_(战国)"
+  },
+  {
+    "en": "Wei's defense of Shaoliang",
+    "zh": "魏筑少梁之战",
+    "start": -409,
+    "end": -409,
+    "kind": "battle",
+    "lat": 35.45,
+    "lon": 110.43,
+    "source": "https://zh.wikipedia.org/wiki/河西之战_(战国)"
+  },
+  {
+    "en": "Battle of Yangdi",
+    "zh": "阳翟之战",
+    "start": -400,
+    "end": -400,
+    "kind": "battle",
+    "lat": 34.16,
+    "lon": 113.47,
+    "source": "https://zh.wikipedia.org/wiki/戰國戰役列表"
+  },
+  {
+    "en": "Chu invasion of Zheng",
+    "zh": "楚伐郑之战",
+    "start": -398,
+    "end": -398,
+    "kind": "campaign",
+    "lat": 34.4,
+    "lon": 113.73,
+    "source": "https://zh.wikipedia.org/wiki/戰國戰役列表"
+  },
+  {
+    "en": "Qi invasion of Lu",
+    "zh": "齐伐鲁之战",
+    "start": -394,
+    "end": -394,
+    "kind": "campaign",
+    "lat": 35.6,
+    "lon": 117.0,
+    "source": "https://zh.wikipedia.org/wiki/戰國戰役列表"
+  },
+  {
+    "en": "Wei attack in Hexi",
+    "zh": "魏攻秦河西之战",
+    "start": -393,
+    "end": -393,
+    "kind": "battle",
+    "lat": 35.32,
+    "lon": 110.4,
+    "source": "https://zh.wikipedia.org/wiki/戰國戰役列表"
+  },
+  {
+    "en": "Qin attack on Wucheng",
+    "zh": "秦攻武城之战",
+    "start": -390,
+    "end": -390,
+    "kind": "battle",
+    "lat": 35.52,
+    "lon": 110.42,
+    "source": "https://zh.wikipedia.org/wiki/戰國戰役列表"
+  },
+  {
+    "en": "Wei attack on Wucheng",
+    "zh": "魏攻武城之战",
+    "start": -386,
+    "end": -386,
+    "kind": "battle",
+    "lat": 35.52,
+    "lon": 110.42,
+    "source": "https://zh.wikipedia.org/wiki/戰國戰役列表"
+  },
+  {
+    "en": "Battle of Luoyin",
+    "zh": "洛阴之战",
+    "start": -366,
+    "end": -366,
+    "kind": "battle",
+    "lat": 34.8,
+    "lon": 109.97,
+    "source": "https://zh.wikipedia.org/wiki/戰國戰役列表"
+  },
+  {
+    "en": "Battle of Shimen",
+    "zh": "石门山之战",
+    "start": -364,
+    "end": -364,
+    "kind": "battle",
+    "lat": 34.6,
+    "lon": 108.35,
+    "source": "https://zh.wikipedia.org/wiki/戰國戰役列表"
+  },
+  {
+    "en": "Battle of Shaoliang",
+    "zh": "少梁之战",
+    "start": -362,
+    "end": -362,
+    "kind": "battle",
+    "lat": 35.44,
+    "lon": 110.43,
+    "source": "https://zh.wikipedia.org/wiki/戰國戰役列表"
+  },
+  {
+    "en": "Wei siege of Handan",
+    "zh": "魏围邯郸之战",
+    "start": -354,
+    "end": -351,
+    "kind": "siege",
+    "lat": 36.61,
+    "lon": 114.49,
+    "source": "https://zh.wikipedia.org/wiki/戰國戰役列表"
+  },
+  {
+    "en": "Battle of Xiangling",
+    "zh": "襄陵之战",
+    "start": -353,
+    "end": -352,
+    "kind": "battle",
+    "lat": 34.5,
+    "lon": 115.04,
+    "source": "https://zh.wikipedia.org/wiki/戰國戰役列表"
+  },
+  {
+    "en": "Siege of Anyi",
+    "zh": "商鞅围安邑",
+    "start": -352,
+    "end": -352,
+    "kind": "siege",
+    "lat": 35.14,
+    "lon": 111.04,
+    "source": "https://zh.wikipedia.org/wiki/戰國戰役列表"
+  },
+  {
+    "en": "Shang Yang's attack on Prince Ang",
+    "zh": "商鞅袭魏公子卬之战",
+    "start": -340,
+    "end": -340,
+    "kind": "battle",
+    "lat": 35.51,
+    "lon": 110.42,
+    "source": "https://zh.wikipedia.org/wiki/河西之战_(战国)"
+  },
+  {
+    "en": "Battle of Diaoyin",
+    "zh": "雕阴之战",
+    "start": -332,
+    "end": -331,
+    "kind": "battle",
+    "lat": 35.98,
+    "lon": 109.37,
+    "source": "https://zh.wikipedia.org/wiki/河西之战_(战国)"
+  },
+  {
+    "en": "Qin siege of Fenyin and Pishi",
+    "zh": "秦围汾阴、皮氏之战",
+    "start": -329,
+    "end": -329,
+    "kind": "siege",
+    "lat": 35.4,
+    "lon": 110.7,
+    "source": "https://ctext.org/shiji/qin-ben-ji/zhs"
+  },
+  {
+    "en": "Battle of Xiuyu",
+    "zh": "修鱼之战",
+    "start": -317,
+    "end": -317,
+    "kind": "battle",
+    "lat": 34.88,
+    "lon": 113.68,
+    "source": "https://ctext.org/shiji/qin-ben-ji/zhs"
+  },
+  {
+    "en": "Qin capture of Hanzhong",
+    "zh": "秦取汉中之战",
+    "start": -312,
+    "end": -312,
+    "kind": "campaign",
+    "lat": 33.08,
+    "lon": 107.03,
+    "source": "https://ctext.org/shiji/qin-ben-ji/zhs"
+  },
+  {
+    "en": "Battle of Anmen",
+    "zh": "岸门之战",
+    "start": -312,
+    "end": -312,
+    "kind": "battle",
+    "lat": 35.68,
+    "lon": 112.17,
+    "source": "https://ctext.org/shiji/qin-ben-ji/zhs"
+  },
+  {
+    "en": "Fighting at the Shaqiu palace",
+    "zh": "沙丘之变",
+    "start": -295,
+    "end": -295,
+    "kind": "battle",
+    "lat": 37.07,
+    "lon": 115.07,
+    "source": "https://ctext.org/shiji/liu-guo-nian-biao/zh"
+  },
+  {
+    "en": "Bai Qi's capture of Xincheng",
+    "zh": "白起攻韩新城之战",
+    "start": -294,
+    "end": -294,
+    "kind": "siege",
+    "lat": 34.44,
+    "lon": 112.43,
+    "source": "https://ctext.org/shiji/bai-qi-wang-jian-lie-zhuan/zh"
+  },
+  {
+    "en": "Qin advance east of Anyi",
+    "zh": "秦取安邑以东之战",
+    "start": -292,
+    "end": -292,
+    "kind": "campaign",
+    "lat": 35.12,
+    "lon": 111.08,
+    "source": "https://ctext.org/shiji/bai-qi-wang-jian-lie-zhuan/zh"
+  },
+  {
+    "en": "Qin capture of Wan",
+    "zh": "秦拔宛之战",
+    "start": -291,
+    "end": -291,
+    "kind": "campaign",
+    "lat": 33.0,
+    "lon": 112.53,
+    "source": "https://ctext.org/shiji/bai-qi-wang-jian-lie-zhuan/zh"
+  },
+  {
+    "en": "Allied invasion of Qi under Yan",
+    "zh": "燕及诸侯联军伐齐",
+    "start": -284,
+    "end": -284,
+    "kind": "campaign",
+    "lat": 36.82,
+    "lon": 118.34,
+    "source": "https://zh.wikipedia.org/wiki/戰國戰役列表"
+  },
+  {
+    "en": "Defense of Ju",
+    "zh": "莒城保卫战",
+    "start": -284,
+    "end": -279,
+    "kind": "siege",
+    "lat": 35.58,
+    "lon": 118.84,
+    "source": "https://ctext.org/shiji/liu-guo-nian-biao/zh"
+  },
+  {
+    "en": "Qin campaign in Qianzhong",
+    "zh": "秦取黔中之战",
+    "start": -280,
+    "end": -280,
+    "kind": "campaign",
+    "lat": 28.15,
+    "lon": 109.71,
+    "source": "https://zh.wikipedia.org/wiki/戰國戰役列表"
+  },
+  {
+    "en": "Flooding of Yan in Chu",
+    "zh": "白起水攻鄢城",
+    "start": -279,
+    "end": -279,
+    "kind": "siege",
+    "lat": 31.7,
+    "lon": 112.26,
+    "source": "https://ctext.org/shiji/bai-qi-wang-jian-lie-zhuan/zh"
+  },
+  {
+    "en": "Qin capture of Ying",
+    "zh": "秦拔郢都之战",
+    "start": -278,
+    "end": -278,
+    "kind": "battle",
+    "lat": 30.44,
+    "lon": 112.18,
+    "source": "https://ctext.org/shiji/bai-qi-wang-jian-lie-zhuan/zh"
+  },
+  {
+    "en": "Bai Qi's campaign in Wu and Qianzhong",
+    "zh": "白起定巫、黔中之战",
+    "start": -277,
+    "end": -277,
+    "kind": "campaign",
+    "lat": 30.78,
+    "lon": 111.3,
+    "source": "https://ctext.org/shiji/bai-qi-wang-jian-lie-zhuan/zh"
+  },
+  {
+    "en": "Wei Ran's siege of Daliang",
+    "zh": "穰侯围大梁之战",
+    "start": -275,
+    "end": -275,
+    "kind": "siege",
+    "lat": 34.81,
+    "lon": 114.32,
+    "source": "https://ctext.org/shiji/liu-guo-nian-biao/zh"
+  },
+  {
+    "en": "Battle of Xingcheng",
+    "zh": "陉城之战",
+    "start": -264,
+    "end": -264,
+    "kind": "battle",
+    "lat": 35.5,
+    "lon": 112.84,
+    "source": "https://ctext.org/shiji/bai-qi-wang-jian-lie-zhuan/zh"
+  },
+  {
+    "en": "Qin blockade of the Taihang route",
+    "zh": "秦断太行道之战",
+    "start": -263,
+    "end": -263,
+    "kind": "campaign",
+    "lat": 35.21,
+    "lon": 112.26,
+    "source": "https://ctext.org/shiji/bai-qi-wang-jian-lie-zhuan/zh"
+  },
+  {
+    "en": "Qin capture of Yewang",
+    "zh": "秦取野王之战",
+    "start": -262,
+    "end": -262,
+    "kind": "siege",
+    "lat": 35.09,
+    "lon": 112.94,
+    "source": "https://ctext.org/shiji/bai-qi-wang-jian-lie-zhuan/zh"
+  },
+  {
+    "en": "Wang He's Shangdang campaign",
+    "zh": "王龁攻上党之战",
+    "start": -261,
+    "end": -260,
+    "kind": "campaign",
+    "lat": 36.19,
+    "lon": 113.12,
+    "source": "https://ctext.org/shiji/bai-qi-wang-jian-lie-zhuan/zh"
+  },
+  {
+    "en": "Wei capture of Puyang",
+    "zh": "魏取濮阳之战",
+    "start": -254,
+    "end": -254,
+    "kind": "campaign",
+    "lat": 35.76,
+    "lon": 115.03,
+    "source": "https://ctext.org/shiji/liu-guo-nian-biao/zh"
+  },
+  {
+    "en": "Battle of Hewai",
+    "zh": "河外之战",
+    "start": -247,
+    "end": -247,
+    "kind": "battle",
+    "lat": 34.93,
+    "lon": 111.88,
+    "source": "https://zh.wikipedia.org/wiki/戰國戰役列表"
+  },
+  {
+    "en": "Meng Ao suppresses the Jinyang revolt",
+    "zh": "蒙骜平晋阳之乱",
+    "start": -246,
+    "end": -246,
+    "kind": "battle",
+    "lat": 37.74,
+    "lon": 112.45,
+    "source": "https://ctext.org/shiji/qin-shi-huang-ben-ji/zhs"
+  },
+  {
+    "en": "Qin attack on Juan",
+    "zh": "麃公攻卷之战",
+    "start": -245,
+    "end": -245,
+    "kind": "battle",
+    "lat": 35.03,
+    "lon": 113.78,
+    "source": "https://ctext.org/shiji/qin-shi-huang-ben-ji/zhs"
+  },
+  {
+    "en": "Meng Ao's campaign against Han",
+    "zh": "蒙骜攻韩十三城",
+    "start": -244,
+    "end": -244,
+    "kind": "campaign",
+    "lat": 34.47,
+    "lon": 113.72,
+    "source": "https://ctext.org/shiji/qin-shi-huang-ben-ji/zhs"
+  },
+  {
+    "en": "Qin conquest of twenty Wei towns",
+    "zh": "蒙骜取魏二十城",
+    "start": -242,
+    "end": -242,
+    "kind": "campaign",
+    "lat": 35.14,
+    "lon": 114.2,
+    "source": "https://ctext.org/shiji/qin-shi-huang-ben-ji/zhs"
+  },
+  {
+    "en": "Battle of Zui",
+    "zh": "蕞之战",
+    "start": -241,
+    "end": -241,
+    "kind": "battle",
+    "lat": 34.39,
+    "lon": 109.2,
+    "source": "https://zh.wikipedia.org/wiki/戰國戰役列表"
+  },
+  {
+    "en": "Chengjiao's revolt at Tunliu",
+    "zh": "长安君成蟜屯留之乱",
+    "start": -239,
+    "end": -239,
+    "kind": "battle",
+    "lat": 36.31,
+    "lon": 112.89,
+    "source": "https://ctext.org/shiji/qin-shi-huang-ben-ji/zhs"
+  },
+  {
+    "en": "Revolt of Lao Ai",
+    "zh": "嫪毐之乱",
+    "start": -238,
+    "end": -238,
+    "kind": "battle",
+    "lat": 34.36,
+    "lon": 108.72,
+    "source": "https://ctext.org/shiji/qin-shi-huang-ben-ji/zhs"
+  },
+  {
+    "en": "Qin capture of Langmeng",
+    "zh": "秦取狼孟之战",
+    "start": -232,
+    "end": -232,
+    "kind": "battle",
+    "lat": 38.1,
+    "lon": 112.68,
+    "source": "https://ctext.org/shiji/qin-shi-huang-ben-ji/zhs"
+  },
+  {
+    "en": "Wang Jian's advance through Jingxing",
+    "zh": "王翦下井陉之战",
+    "start": -229,
+    "end": -229,
+    "kind": "campaign",
+    "lat": 38.03,
+    "lon": 114.14,
+    "source": "https://ctext.org/shiji/qin-shi-huang-ben-ji/zhs"
+  },
+  {
+    "en": "Fall of Handan",
+    "zh": "邯郸陷落",
+    "start": -229,
+    "end": -228,
+    "kind": "siege",
+    "lat": 36.61,
+    "lon": 114.49,
+    "source": "https://ctext.org/shiji/qin-shi-huang-ben-ji/zhs"
+  },
+  {
+    "en": "Battle of the Yi River",
+    "zh": "易水之战",
+    "start": -227,
+    "end": -227,
+    "kind": "battle",
+    "lat": 39.34,
+    "lon": 115.5,
+    "source": "https://ctext.org/shiji/qin-shi-huang-ben-ji/zhs"
+  },
+  {
+    "en": "Wang Jian's capture of Ji",
+    "zh": "王翦攻蓟之战",
+    "start": -226,
+    "end": -226,
+    "kind": "siege",
+    "lat": 39.9,
+    "lon": 116.35,
+    "source": "https://ctext.org/shiji/qin-shi-huang-ben-ji/zhs"
+  },
+  {
+    "en": "Battle of Chengfu",
+    "zh": "城父之战",
+    "start": -225,
+    "end": -225,
+    "kind": "battle",
+    "lat": 33.72,
+    "lon": 115.95,
+    "source": "https://zh.wikipedia.org/wiki/戰國戰役列表"
+  },
+  {
+    "en": "Wang Jian's advance to Pingyu",
+    "zh": "王翦取陈南至平舆",
+    "start": -224,
+    "end": -224,
+    "kind": "campaign",
+    "lat": 32.97,
+    "lon": 114.62,
+    "source": "https://ctext.org/shiji/qin-shi-huang-ben-ji/zhs"
+  },
+  {
+    "en": "Defeat of the Chu army in Huainan",
+    "zh": "王翦蒙武破楚军之战",
+    "start": -223,
+    "end": -223,
+    "kind": "battle",
+    "lat": 32.63,
+    "lon": 116.96,
+    "source": "https://ctext.org/shiji/qin-shi-huang-ben-ji/zhs"
+  },
+  {
+    "en": "Wang Ben's conquest of Liaodong",
+    "zh": "王贲定辽东之战",
+    "start": -222,
+    "end": -222,
+    "kind": "campaign",
+    "lat": 41.27,
+    "lon": 123.17,
+    "source": "https://ctext.org/shiji/qin-shi-huang-ben-ji/zhs"
+  },
+  {
+    "en": "Qin conquest of Dai",
+    "zh": "秦灭代之战",
+    "start": -222,
+    "end": -222,
+    "kind": "campaign",
+    "lat": 39.84,
+    "lon": 114.56,
+    "source": "https://ctext.org/shiji/qin-shi-huang-ben-ji/zhs"
+  },
+  {
+    "en": "Qin advance south of the Yangtze",
+    "zh": "王翦定江南之战",
+    "start": -222,
+    "end": -222,
+    "kind": "campaign",
+    "lat": 31.3,
+    "lon": 120.59,
+    "source": "https://ctext.org/shiji/qin-shi-huang-ben-ji/zhs"
+  }
+]

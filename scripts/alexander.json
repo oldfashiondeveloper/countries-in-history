@@ -1,0 +1,272 @@
+[
+  {
+    "en": "Wars of Alexander the Great",
+    "zh": "亚历山大大帝的战争",
+    "start": -335,
+    "end": -323,
+    "lat": 40.756,
+    "lon": 22.526,
+    "kind": "war",
+    "source": "https://www.livius.org/articles/person/alexander-the-great/alexander-the-great-5"
+  },
+  {
+    "en": "Alexander's Balkan campaign",
+    "zh": "亚历山大巴尔干战役",
+    "start": -335,
+    "end": -335,
+    "lat": 42.2,
+    "lon": 24.94,
+    "kind": "campaign",
+    "source": "https://www.livius.org/articles/person/alexander-the-great/alexander-the-great-5"
+  },
+  {
+    "en": "Alexander's conquest of the Persian Empire",
+    "zh": "亚历山大征服波斯帝国",
+    "start": -334,
+    "end": -330,
+    "lat": 40.16,
+    "lon": 26.4,
+    "kind": "campaign",
+    "source": "https://www.livius.org/articles/person/alexander-the-great/alexander-the-great-5"
+  },
+  {
+    "en": "Surrender of Sardis",
+    "zh": "萨第斯归降",
+    "start": -334,
+    "end": -334,
+    "lat": 38.48,
+    "lon": 28.04,
+    "kind": "transfer",
+    "source": "https://www.livius.org/articles/person/alexander-the-great/alexander-the-great-4"
+  },
+  {
+    "en": "Alexander enters Ephesus",
+    "zh": "亚历山大进入以弗所",
+    "start": -334,
+    "end": -334,
+    "lat": 37.94,
+    "lon": 27.34,
+    "kind": "transfer",
+    "source": "https://www.livius.org/articles/person/alexander-the-great/alexander-the-great-4"
+  },
+  {
+    "en": "Battle of Sagalassus",
+    "zh": "萨伽拉索斯之战",
+    "start": -334,
+    "end": -333,
+    "lat": 37.68,
+    "lon": 30.52,
+    "kind": "battle",
+    "source": "https://www.livius.org/articles/battle/sagalassus-334-bce"
+  },
+  {
+    "en": "Memnon's Aegean offensive",
+    "zh": "门农的爱琴海攻势",
+    "start": -333,
+    "end": -333,
+    "lat": 39.11,
+    "lon": 26.55,
+    "kind": "campaign",
+    "source": "https://www.livius.org/articles/person/alexander-the-great/alexander-the-great-5"
+  },
+  {
+    "en": "Alexander in Cilicia",
+    "zh": "奇里乞亚战役",
+    "start": -333,
+    "end": -333,
+    "lat": 36.917,
+    "lon": 34.89,
+    "kind": "campaign",
+    "source": "https://www.livius.org/articles/person/alexander-the-great/alexander-the-great-5"
+  },
+  {
+    "en": "Macedonian takeover of Egypt",
+    "zh": "马其顿接管埃及",
+    "start": -332,
+    "end": -332,
+    "lat": 29.85,
+    "lon": 31.25,
+    "kind": "transfer",
+    "source": "https://www.iranicaonline.org/articles/alexander-the-great/"
+  },
+  {
+    "en": "Surrender of Babylon",
+    "zh": "巴比伦归降",
+    "start": -331,
+    "end": -331,
+    "lat": 32.54,
+    "lon": 44.42,
+    "kind": "transfer",
+    "source": "https://www.livius.org/articles/person/alexander-the-great/alexander-the-great-5"
+  },
+  {
+    "en": "Surrender of Susa",
+    "zh": "苏萨归降",
+    "start": -331,
+    "end": -331,
+    "lat": 32.19,
+    "lon": 48.26,
+    "kind": "transfer",
+    "source": "https://www.livius.org/articles/person/alexander-the-great/alexander-the-great-5"
+  },
+  {
+    "en": "Capture of Persepolis",
+    "zh": "亚历山大占领波斯波利斯",
+    "start": -330,
+    "end": -330,
+    "lat": 29.935,
+    "lon": 52.89,
+    "kind": "capture",
+    "source": "https://www.livius.org/articles/person/alexander-the-great/alexander-the-great-5"
+  },
+  {
+    "en": "Capture of Ecbatana",
+    "zh": "马其顿攻取埃克巴坦那",
+    "start": -330,
+    "end": -330,
+    "lat": 34.8,
+    "lon": 48.52,
+    "kind": "capture",
+    "source": "https://www.livius.org/articles/person/alexander-the-great/alexander-the-great-5"
+  },
+  {
+    "en": "Hyrcanian campaign",
+    "zh": "希尔卡尼亚战役",
+    "start": -330,
+    "end": -330,
+    "lat": 36.84,
+    "lon": 54.42,
+    "kind": "campaign",
+    "source": "https://www.livius.org/articles/person/alexander-the-great/alexander-the-great-5"
+  },
+  {
+    "en": "Campaign in Aria",
+    "zh": "阿里亚战役",
+    "start": -330,
+    "end": -330,
+    "lat": 34.35,
+    "lon": 62.2,
+    "kind": "campaign",
+    "source": "https://www.livius.org/articles/person/alexander-the-great/alexander-the-great-5"
+  },
+  {
+    "en": "Advance into Drangiana",
+    "zh": "德兰吉亚那远征",
+    "start": -330,
+    "end": -330,
+    "lat": 30.99,
+    "lon": 61.5,
+    "kind": "campaign",
+    "source": "https://www.livius.org/articles/person/alexander-the-great/alexander-the-great-5"
+  },
+  {
+    "en": "Conquest of Bactria",
+    "zh": "巴克特里亚战役",
+    "start": -329,
+    "end": -329,
+    "lat": 36.76,
+    "lon": 66.9,
+    "kind": "campaign",
+    "source": "https://www.livius.org/articles/person/alexander-the-great/alexander-the-great-5"
+  },
+  {
+    "en": "Spitamenes’ revolt in Sogdiana",
+    "zh": "斯皮塔米尼斯反击",
+    "start": -329,
+    "end": -328,
+    "lat": 39.66,
+    "lon": 66.97,
+    "kind": "campaign",
+    "source": "https://www.iranicaonline.org/articles/sogdiana-iii-history-and-archaeology/"
+  },
+  {
+    "en": "Battle of the Polytimetus",
+    "zh": "波利提米图斯河之战",
+    "start": -329,
+    "end": -329,
+    "lat": 39.71,
+    "lon": 66.18,
+    "kind": "battle",
+    "source": "https://en.unesco.org/silkroad/sites/default/files/knowledge-bank-article/vol_II%20silk%20road_alexander%20and%20his%20successors%20in%20central%20asia.pdf"
+  },
+  {
+    "en": "Campaign against the Aspasioi and Assakenoi",
+    "zh": "阿斯帕西人与阿萨西尼人战役",
+    "start": -327,
+    "end": -326,
+    "lat": 34.8,
+    "lon": 71.35,
+    "kind": "campaign",
+    "source": "https://en.unesco.org/silkroad/sites/default/files/knowledge-bank-article/vol_II%20silk%20road_alexander%20and%20his%20successors%20in%20central%20asia.pdf"
+  },
+  {
+    "en": "Siege of Massaga",
+    "zh": "马萨加围城战",
+    "start": -326,
+    "end": -326,
+    "lat": 34.65,
+    "lon": 72.04,
+    "kind": "siege",
+    "source": "https://en.unesco.org/silkroad/sites/default/files/knowledge-bank-article/vol_II%20silk%20road_alexander%20and%20his%20successors%20in%20central%20asia.pdf"
+  },
+  {
+    "en": "Capture of Bazira",
+    "zh": "巴齐拉陷落",
+    "start": -326,
+    "end": -326,
+    "lat": 34.68,
+    "lon": 72.22,
+    "kind": "capture",
+    "source": "https://www.livius.org/articles/place/bazira-barikot"
+  },
+  {
+    "en": "Submission of Taxila",
+    "zh": "塔克西拉归顺",
+    "start": -326,
+    "end": -326,
+    "lat": 33.75,
+    "lon": 72.83,
+    "kind": "transfer",
+    "source": "https://www.livius.org/articles/person/alexander-the-great/alexander-the-great-5"
+  },
+  {
+    "en": "Mallian campaign",
+    "zh": "马利人战役",
+    "start": -326,
+    "end": -325,
+    "lat": 30.2,
+    "lon": 71.47,
+    "kind": "campaign",
+    "source": "https://en.wikipedia.org/wiki/Mallian_campaign"
+  },
+  {
+    "en": "Lower Indus campaign",
+    "zh": "印度河下游战役",
+    "start": -325,
+    "end": -325,
+    "lat": 25.4,
+    "lon": 68.37,
+    "kind": "campaign",
+    "source": "https://www.livius.org/articles/person/alexander-the-great/alexander-the-great-5"
+  },
+  {
+    "en": "March through Gedrosia",
+    "zh": "穿越格德罗西亚",
+    "start": -325,
+    "end": -325,
+    "lat": 25.8,
+    "lon": 63.0,
+    "kind": "campaign",
+    "source": "https://www.iranicaonline.org/articles/alexander-the-great/"
+  },
+  {
+    "en": "Campaign against the Cossaeans",
+    "zh": "科塞人战役",
+    "start": -324,
+    "end": -323,
+    "lat": 33.8,
+    "lon": 47.95,
+    "kind": "campaign",
+    "source": "https://www.livius.org/articles/person/alexander-the-great/alexander-the-great-5"
+  }
+]

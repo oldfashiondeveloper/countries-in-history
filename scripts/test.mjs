@@ -1,0 +1,95 @@
+import { geoContains } from 'd3-geo'
+import assert from 'node:assert/strict'
+import { readFileSync as read } from 'node:fs'
+const data = (path) => JSON.parse(read('public/data/' + path + '.json', 'utf8'))
+const events = data('battles/index')
+const names = data('names')
+const index = data('borders/index')
+assert.equal(events.length, 21243)
+assert.equal(new Set(events.map((e) => e.id)).size, events.length)
+for (const e of events) {
+  assert.ok(
+    /^(Q\d+|H[a-f0-9]{12})$/.test(e.id) &&
+      e.name &&
+      Number.isInteger(e.year) &&
+      e.year >= -3400 &&
+      e.year <= 2024 &&
+      e.year,
+  )
+  if (e.id.startsWith('H')) assert.equal(new URL(e.source).protocol, 'https:')
+  assert.ok(
+    ['war', 'battle', 'siege', 'campaign', 'transfer', 'capture', 'legend'].includes(e.kind || 'battle'),
+  )
+  assert.ok(!e.end || e.end >= e.year)
+  assert.ok(
+    Number.isFinite(e.lon) && Math.abs(e.lon) <= 180 && Number.isFinite(e.lat) && Math.abs(e.lat) <= 90,
+  )
+  assert.equal(typeof e.approx, 'boolean')
+}
+for (const row of index) {
+  assert.ok(names[row.name], row.name)
+  for (const member of row.memberOf.split(';').filter(Boolean)) assert.ok(names[member.trim()], member)
+}
+for (const [battle, date] of [
+  ['Battle of Thermopylae', -480],
+  ['Battle of Red Cliffs', 208],
+  ['Battle of Waterloo', 1815],
+  ['Battle of Stalingrad', 1942],
+]) {
+  assert.ok(events.some((e) => e.name === battle && e.year === date && e.zh))
+}
+console.log('Event identifiers, coordinates, dates, sample battles and polity translations verified.')
+
+const claims = data('claims')
+assert.equal(claims.length, 34)
+assert.equal(new Set(claims.map((c) => c.id)).size, claims.length)
+const contains = (c, point) => geoContains({ type: 'MultiPolygon', coordinates: c.coordinates }, point)
+for (const c of claims) {
+  assert.ok(c.id < 0 && c.to >= c.from && c.area > 0 && c.source.startsWith('https://'))
+  assert.ok(contains(c, [c.lon, c.lat]), c.name)
+}
+for (const [y, x, lat, name] of [
+  [1750, -95.99, 41.26, 'French Louisiana'],
+  [1770, -95.99, 41.26, 'Spanish Louisiana'],
+  [1750, -73.57, 45.5, 'Canada (New France)'],
+  [1800, -79.38, 43.66, 'Upper Canada'],
+  [1800, -73.57, 45.5, 'Lower Canada'],
+  [1856, -79.38, 43.66, 'Province of Canada'],
+  [1856, -97.14, 49.9, "Rupert's Land"],
+  [1872, -123.12, 49.28, 'Dominion of Canada'],
+])
+  assert.ok(
+    claims.some((c) => c.name === name && c.from <= y && y <= c.to && contains(c, [x, lat])),
+    y + ' ' + name,
+  )
+for (const [id, year] of [
+  ['Q17030515', -230],
+  ['Q15926015', -228],
+  ['Q15941779', -225],
+  ['Q17030506', -223],
+  ['Q17030514', -222],
+  ['Q17030525', -221],
+]) {
+  const e = events.find((b) => b.id === id)
+  assert.equal(e.end ?? e.year, year)
+  assert.ok(e.source && e.warZh)
+}
+const palette = JSON.parse(read('src/colors.json', 'utf8'))
+assert.ok(new Set(Object.values(palette)).size > 400)
+assert.notEqual(palette['Han Dynasty'], palette.Xianbei)
+console.log('Verified colonial claims, campaigns and color palette.')
+
+assert.match(events.find((e) => e.id === 'Q4871983').war, /Epirus/)
+assert.equal(
+  events.filter((e) => e.warZh === JSON.parse(read('scripts/supplement-labels.json', 'utf8')).alexander)
+    .length,
+  49,
+)
+
+const greek = events.filter((e) => e.collection?.startsWith('greece_'))
+assert.equal(greek.length, 266)
+assert.ok(greek.every((e) => e.zh && e.name && e.source?.startsWith('https://')))
+const epic = greek.find((e) => e.id === 'Q42937')
+assert.equal(epic.kind, 'legend')
+assert.deepEqual([epic.year, epic.end], [-1194, -1184])
+assert.ok(epic.approx)

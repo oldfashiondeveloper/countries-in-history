@@ -1,0 +1,16 @@
+# China and neighboring theaters since 1839
+
+The supplement in `scripts/china_modern.json` adds war-level entries, regional campaigns and selected engagements missing from the existing battle catalog. Separate work covers the main 1937–49 campaigns. A war and its component battles intentionally coexist. A marker denotes one representative location, often a major action or point of origin. It does not delineate the theater or imply a position on sovereignty.
+
+## Coverage and dates
+
+- The First Opium War begins with armed clashes in 1839. [Chinese historical narratives](https://www.cppcc.gov.cn/zxww/xinhai100/tansuo/index.shtml) also date the war from the British expedition in 1840. The Taiping Rebellion runs from the 1851 Jintian uprising to the fall of Tianjing in 1864, with outlying operations potentially continuing later. The Sino-French War includes the fighting at Son Tay in December 1883.
+- The 1911 Revolution extends to Qing abdication in 1912. Separate entries record its local fronts. The [Northern Expedition](https://www.mem.gov.cn/xw/ztzl/2021/dsxxjy/xxfd/202103/t20210329_382246.shtml) and [subsequent civil wars between Nationalist factions](https://www.chiculture.org.hk/index.php/en/photo-story/2775) coexist with the Communist–Nationalist conflict. Its first phase ends at the December 1936 Xi'an settlement for this timeline. Some histories use the 1937 formal United Front.
+- The Korean War ends at the 1953 armistice. The [five Chinese campaigns](https://photo.81.cn/tsjs/2017-07/28/content_7694107_8.htm) include a fifth offensive already in the main catalog. The 1958 Taiwan Strait marker covers the intense artillery crisis. Intermittent shelling continued beyond that year. The 1995–96 missile crisis represents military coercion and exercises without an assertion of combat.
+- The 1979 Sino-Vietnamese War and prolonged border clashes have different scopes. The 2020–21 China–India entry covers the initial confrontation through the first major disengagement, with a separate 2020 Galwan action and a [2022 clash in the Tawang sector](https://www.pib.gov.in/PressReleasePage.aspx?PRID=1883008&lang=2&reg=48). Official accounts from belligerents are used for dates and locations, without adopting claims about responsibility, casualties or borders.
+
+## Verification
+
+The [Chinese](https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E6%88%98%E4%BA%89%E5%88%97%E8%A1%A8) and [English](https://en.wikipedia.org/wiki/List_of_wars_and_battles_involving_China) chronologies provide leads. Each row has a source for the event, often a Chinese-language historical overview or linked article. An identifier is included only for an article on that event. Constituent actions documented by a broader source do not inherit its identifier.
+
+The review checked matching Wikidata identifiers and same-year titles against the existing index and the Chinese supplement, then examined nearby events for variants. This excluded duplicate engagements at Tongjiang, Fujin, Zhenbao Island, the Paracels and Johnson South Reef, among others. Distinct local actions and large-scale wars may still overlap geographically. The list is selective and later crises without a distinct armed confrontation are generally omitted.

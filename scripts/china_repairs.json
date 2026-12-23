@@ -1,0 +1,57 @@
+[
+  {
+    "en": "Battle of Baxi",
+    "zh": "巴西之战",
+    "start": 215,
+    "end": 215,
+    "lat": 30.87,
+    "lon": 106.97,
+    "kind": "battle",
+    "source": "https://www.wccdaily.com.cn/wapepaper/html/20230301/191161.html",
+    "qid": "Q3818303"
+  },
+  {
+    "en": "Siege of Guanggu",
+    "zh": "刘裕围广固之战",
+    "start": 409,
+    "end": 410,
+    "lat": 36.71,
+    "lon": 118.45,
+    "kind": "siege",
+    "source": "https://en.wikipedia.org/wiki/Siege_of_Guanggu",
+    "qid": "Q104861351"
+  },
+  {
+    "en": "Tang campaign against Karakhoja",
+    "zh": "唐灭高昌之战",
+    "start": 640,
+    "end": 640,
+    "lat": 42.85,
+    "lon": 89.53,
+    "kind": "campaign",
+    "source": "https://en.wikipedia.org/wiki/Tang_campaign_against_Karakhoja",
+    "qid": "Q16933958"
+  },
+  {
+    "en": "Tang campaigns against Karasahr",
+    "zh": "唐击焉耆之战",
+    "start": 644,
+    "end": 648,
+    "lat": 42.06,
+    "lon": 86.57,
+    "kind": "campaign",
+    "source": "https://en.wikipedia.org/wiki/Tang_campaigns_against_Karasahr",
+    "qid": "Q16933969"
+  },
+  {
+    "en": "Tang campaign against Kucha",
+    "zh": "唐攻龟兹之战",
+    "start": 648,
+    "end": 649,
+    "lat": 41.72,
+    "lon": 82.95,
+    "kind": "campaign",
+    "source": "https://en.wikipedia.org/wiki/Tang_campaign_against_Kucha",
+    "qid": "Q16933964"
+  }
+]

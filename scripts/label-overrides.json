@@ -1,0 +1,65 @@
+{
+  "de": {
+    "Q488547": "Schlacht von Sarhu",
+    "Q1333898": "Schlacht am Fei-Fluss",
+    "Q593267": "Fall von Tenochtitlan",
+    "Q1349891": "Schlacht von Gaixia",
+    "Korea (Soviet zone)": "Korea (sowjetische Zone)",
+    "Korea (US zone)": "Korea (US-Zone)"
+  },
+  "es": {
+    "Q372153": "Campaña de Huaihai",
+    "Korea (Soviet zone)": "Corea (zona soviética)",
+    "Korea (US zone)": "Corea (zona estadounidense)"
+  },
+  "fr": {
+    "Q372153": "Campagne de Huaihai",
+    "Korea (Soviet zone)": "Corée (zone soviétique)",
+    "Korea (US zone)": "Corée (zone américaine)"
+  },
+  "ru": {
+    "Q372153": "Хуайхайская операция",
+    "Korea (Soviet zone)": "Корея (советская зона)",
+    "Korea (US zone)": "Корея (зона США)"
+  },
+  "id": {
+    "Q372153": "Kampanye Huaihai",
+    "Q488547": "Pertempuran Sarhu",
+    "Q934157": "Pertempuran Ayacucho",
+    "Q1291963": "Pertempuran Danau Poyang",
+    "Korea (Soviet zone)": "Korea (zona Soviet)",
+    "Korea (US zone)": "Korea (zona AS)"
+  },
+  "it": {
+    "Q372153": "Campagna di Huaihai",
+    "Q1078359": "Battaglia di Yamen",
+    "Q488547": "Battaglia di Sarhu",
+    "Korea (Soviet zone)": "Corea (zona sovietica)",
+    "Korea (US zone)": "Corea (zona americana)"
+  },
+  "ja": {
+    "Korea (Soviet zone)": "朝鮮（ソ連占領区）",
+    "Korea (US zone)": "朝鮮（米国占領区）"
+  },
+  "ko": {
+    "Q2038907": "우한 전투",
+    "Q934157": "아야쿠초 전투",
+    "Q593267": "테노치티틀란 함락",
+    "Q605321": "제1차 파니파트 전투",
+    "Q155620": "제2차 하르키우 전투",
+    "Korea (Soviet zone)": "한반도 소련군 점령지",
+    "Korea (US zone)": "한반도 미군 점령지"
+  },
+  "pt": {
+    "Q372153": "Campanha de Huaihai",
+    "Q1273506": "Batalha de Muye",
+    "Q1333898": "Batalha do rio Fei",
+    "Q1195760": "Batalha de Changping",
+    "Q1349891": "Batalha de Gaixia",
+    "Q1078359": "Batalha de Yamen",
+    "Q488547": "Batalha de Sarhu",
+    "Q626796": "Batalha de Taierzhuang",
+    "Korea (Soviet zone)": "Coreia (zona soviética)",
+    "Korea (US zone)": "Coreia (zona americana)"
+  }
+}
