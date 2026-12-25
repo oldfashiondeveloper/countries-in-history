@@ -149,8 +149,8 @@ async function checkDefaultSpeed() {
     await el('#play').evaluate((button) => button.click())
     assert.equal(await (await nextPack).finished(), null)
     for (const [ms, expected] of [
-      [699, 1942],
-      [1, 1943],
+      [350, 1942],
+      [350, 1943],
       [700, 1944],
     ]) {
       await page.clock.fastForward(ms)
@@ -165,9 +165,12 @@ async function checkDefaultSpeed() {
     await track.evaluate((bar) => bar.dispatchEvent(new KeyboardEvent('keydown', { key: 'Home' })))
     await page.waitForFunction(() => document.querySelector('#atlas').getAttribute('aria-busy') === 'false', null, { polling: 20 })
     await el('#play').evaluate((button) => button.click())
-    await page.clock.fastForward(50)
-    assert.equal(await track.getAttribute('aria-valuenow'), '-3399')
-    assert.ok((await position()) < 0.003)
+    await page.clock.fastForward(1400)
+    assert.equal(await track.getAttribute('aria-valuenow'), '-3240')
+    assert.ok(Math.abs((await position()) - (6.25 * 2) / 30) < 0.001)
+    await page.clock.fastForward(19600)
+    assert.equal(await track.getAttribute('aria-valuenow'), '-1000')
+    assert.equal(await position(), 6.25)
     await el('#play').evaluate((button) => button.click())
   } finally {
     await page.clock.resume()

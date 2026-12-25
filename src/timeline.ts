@@ -22,15 +22,9 @@ const globalYears = [
   last,
 ]
 
-function yearDuration(year: number) {
-  if (year < -1000) return 50
-  if (year < 1) return 100
-  if (year < 1000) return 150
-  if (year < 1500) return 200
-  if (year < 1800) return 300
-  if (year < 1900) return 500
-  return 700
-}
+// Preserve 700 ms/year in the 30-year segments. Every full-range segment
+// takes the same time regardless of how many calendar years it contains.
+const segmentMs = 21_000
 
 const start = serial(first)
 const end = serial(last)
@@ -94,13 +88,22 @@ export function timeline(
     track.setAttribute('aria-valuemin', String(displayYear(calendar(bounds[0]))))
     track.setAttribute('aria-valuemax', String(displayYear(calendar(bounds[n]))))
   }
+  function position(index: number) {
+    const i = Math.max(0, bounds.findIndex((b) => b >= index) - 1)
+    return i + (index - bounds[i]) / (bounds[i + 1] - bounds[i])
+  }
+  function dateAt(x: number) {
+    const i = Math.min(Math.floor(x), bounds.length - 2)
+    return bounds[i] + (x - i) * (bounds[i + 1] - bounds[i])
+  }
+  function paint(x: number) {
+    track.style.setProperty('--pos', (100 * x) / (bounds.length - 1) + '%')
+  }
   function show(next: number) {
     year = next
     const index = serial(year)
     if (index < bounds[0] || index > bounds.at(-1)!) setBounds()
-    const i = Math.max(0, bounds.findIndex((b) => b >= index) - 1)
-    const fraction = (i + (index - bounds[i]) / (bounds[i + 1] - bounds[i])) / (bounds.length - 1)
-    track.style.setProperty('--pos', fraction * 100 + '%')
+    paint(position(index))
     track.setAttribute('aria-valuenow', String(displayYear(year)))
     track.setAttribute('aria-valuetext', yearText(year))
     el.querySelector<HTMLButtonElement>('#prev')!.disabled = year === first
@@ -109,7 +112,8 @@ export function timeline(
     else if (playing) prepare(year)
   }
   function pause() {
-    clearTimeout(playing)
+    cancelAnimationFrame(playing)
+    paint(position(serial(year)))
     playing = 0
     play.innerHTML = icon('Play', 22)
     play.setAttribute('aria-label', t.play)
@@ -122,24 +126,34 @@ export function timeline(
     play.setAttribute('aria-label', t.pause)
     play.title = t.pause
     prepare(year)
-    scheduleStep()
-  }
-  function scheduleStep() {
-    const duration = span ? 400 : yearDuration(year)
-    playing = window.setTimeout(
-      () => {
-        // Wait for the map on slow connections. show() pauses at the last year.
-        if (el.getAttribute('aria-busy') !== 'true') change(stepYear(year, 1))
-        if (playing) scheduleStep()
-      },
-      duration / Number(speed.value),
-    )
+    let previous = performance.now()
+    let x = position(serial(year))
+    function frame() {
+      const now = performance.now()
+      const elapsed = (now - previous) * Number(speed.value)
+      previous = now
+      if (el.getAttribute('aria-busy') !== 'true') {
+        // Advance in screen space. Sample one map per frame even when many
+        // early years pass, keeping fractional progress between frames.
+        const duration = span ? (400 * span) / (bounds.length - 1) : segmentMs
+        x = Math.min(bounds.length - 1, x + elapsed / duration)
+        const date = dateAt(x)
+        const target = calendar(Math.floor(date + 1e-8))
+        if (target !== year) change(target)
+        if (span && x === bounds.length - 1 && year !== last) {
+          setBounds()
+          x = position(serial(year))
+        }
+        paint(x)
+      }
+      if (playing) playing = requestAnimationFrame(frame)
+    }
+    playing = requestAnimationFrame(frame)
   }
   function move(e: PointerEvent) {
     const box = track.getBoundingClientRect()
     const x = clamp((e.clientX - box.left) / box.width, 0, 1) * (bounds.length - 1)
-    const i = Math.min(Math.floor(x), bounds.length - 2)
-    const y = calendar(Math.round(bounds[i] + (x - i) * (bounds[i + 1] - bounds[i])))
+    const y = calendar(Math.round(dateAt(x)))
     if (y !== year) change(y)
   }
   track.onpointerdown = (e) => {
@@ -185,14 +199,11 @@ export function timeline(
     show(year)
     if (playing) startPlaying()
   }
-  speed.onchange = () => {
-    if (playing) startPlaying()
-  }
   new ResizeObserver(drawTicks).observe(track)
   document.addEventListener('visibilitychange', () => {
     if (document.hidden) pause()
   })
   drawTicks()
   show(year)
-  return { show, pause, drawTicks }
+  return { show, pause, drawTicks, isPlaying: () => !!playing }
 }

@@ -103,7 +103,10 @@ function showError(err: unknown) {
   progress.innerHTML = t.failure + ' <button>' + t.retry + '</button>'
   progress.querySelector('button')!.onclick = () => location.reload()
 }
+let urlTimer = 0
 function syncUrl() {
+  clearTimeout(urlTimer)
+  urlTimer = 0
   const url = new URL(location.href)
   if (
     location.pathname.includes('/battles/') &&
@@ -170,7 +173,11 @@ async function setYear(target: number, initial = false) {
   track.show(year)
   const rows = index.filter((entry) => active(entry, year))
   const unchanged = borders.length === rows.length && borders.every((b) => active(b, year))
-  if (!initial) syncUrl()
+  // Rapid playback can exceed browser limits on history.replaceState.
+  if (!initial) {
+    if (!track.isPlaying()) syncUrl()
+    else if (!urlTimer) urlTimer = window.setTimeout(syncUrl, 400)
+  }
   $('year').querySelector('strong')!.textContent = String(astronomical ? serial(year) : Math.abs(year))
   $('suffix').textContent = astronomical ? '' : year < 0 ? t.bce : t.ce
   const disabled = ['map', 'battles', 'countries', 'key', 'mobile-events']
