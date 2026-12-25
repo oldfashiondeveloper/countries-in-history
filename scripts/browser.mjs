@@ -133,20 +133,41 @@ async function checkLocalizedRoots() {
 
 async function checkDefaultSpeed() {
   assert.equal(await el('#speed').inputValue(), '1')
+  assert.deepEqual(await el('#speed option').allTextContents(), ['1×', '2×', '5×', '10×', '20×'])
   // Freeze only the last mobile page. Desktop tests still exercise live timers.
   const start = Date.UTC(2025, 0, 1)
   await page.clock.install({ time: new Date(start) })
   await page.clock.pauseAt(new Date(start + 2000))
   try {
+    // With time frozen in 1942, the 1944 pack should already download.
+    const packs = []
+    const record = (req) => {
+      if (/\/borders\/\d+\.bin$/.test(req.url())) packs.push(req.url())
+    }
+    page.on('request', record)
+    const nextPack = page.waitForResponse(/\/borders\/58\.bin$/)
     await el('#play').evaluate((button) => button.click())
+    assert.equal(await (await nextPack).finished(), null)
     for (const [ms, expected] of [
-      [399, 1942],
+      [699, 1942],
       [1, 1943],
-      [400, 1944],
+      [700, 1944],
     ]) {
       await page.clock.fastForward(ms)
       assert.equal(await el('#track').getAttribute('aria-valuenow'), String(expected))
     }
+    await el('#play').evaluate((button) => button.click())
+    page.off('request', record)
+    assert.equal(packs.filter((url) => url.endsWith('/58.bin')).length, 1)
+    const track = el('#track')
+    const position = () => track.evaluate((bar) => parseFloat(bar.style.getPropertyValue('--pos')))
+    assert.ok(Math.abs((await position()) - (81.25 + 6.25 * 14 / 30)) < 0.001)
+    await track.evaluate((bar) => bar.dispatchEvent(new KeyboardEvent('keydown', { key: 'Home' })))
+    await page.waitForFunction(() => document.querySelector('#atlas').getAttribute('aria-busy') === 'false', null, { polling: 20 })
+    await el('#play').evaluate((button) => button.click())
+    await page.clock.fastForward(50)
+    assert.equal(await track.getAttribute('aria-valuenow'), '-3399')
+    assert.ok((await position()) < 0.003)
     await el('#play').evaluate((button) => button.click())
   } finally {
     await page.clock.resume()

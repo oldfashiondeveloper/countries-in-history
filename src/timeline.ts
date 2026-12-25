@@ -2,10 +2,44 @@ import { first, last, calendar, serial, stepYear, clamp } from './model'
 import { t, yearText, astronomical, displayYear } from './i18n'
 import { icon } from './icons'
 
-const globalYears = [first, -2000, -1000, 1, 500, 1000, 1300, 1500, 1700, 1800, 1900, 1950, last]
+const globalYears = [
+  first,
+  -1000,
+  1,
+  500,
+  1000,
+  1300,
+  1500,
+  1600,
+  1700,
+  1750,
+  1800,
+  1850,
+  1900,
+  1930,
+  1960,
+  1990,
+  last,
+]
+
+function yearDuration(year: number) {
+  if (year < -1000) return 50
+  if (year < 1) return 100
+  if (year < 1000) return 150
+  if (year < 1500) return 200
+  if (year < 1800) return 300
+  if (year < 1900) return 500
+  return 700
+}
+
 const start = serial(first)
 const end = serial(last)
-export function timeline(el: HTMLElement, year: number, change: (year: number) => void) {
+export function timeline(
+  el: HTMLElement,
+  year: number,
+  change: (year: number) => void,
+  prepare: (year: number) => void,
+) {
   const track = el.querySelector<HTMLElement>('#track')!
   const ticks = el.querySelector<HTMLElement>('#ticks')!
   const play = el.querySelector<HTMLButtonElement>('#play')!
@@ -72,9 +106,10 @@ export function timeline(el: HTMLElement, year: number, change: (year: number) =
     el.querySelector<HTMLButtonElement>('#prev')!.disabled = year === first
     el.querySelector<HTMLButtonElement>('#next')!.disabled = year === last
     if (year === last) pause()
+    else if (playing) prepare(year)
   }
   function pause() {
-    clearInterval(playing)
+    clearTimeout(playing)
     playing = 0
     play.innerHTML = icon('Play', 22)
     play.setAttribute('aria-label', t.play)
@@ -86,7 +121,19 @@ export function timeline(el: HTMLElement, year: number, change: (year: number) =
     play.innerHTML = icon('Pause', 22)
     play.setAttribute('aria-label', t.pause)
     play.title = t.pause
-    playing = window.setInterval(() => change(stepYear(year, 1)), 400 / Number(speed.value))
+    prepare(year)
+    scheduleStep()
+  }
+  function scheduleStep() {
+    const duration = span ? 400 : yearDuration(year)
+    playing = window.setTimeout(
+      () => {
+        // Wait for the map on slow connections. show() pauses at the last year.
+        if (el.getAttribute('aria-busy') !== 'true') change(stepYear(year, 1))
+        if (playing) scheduleStep()
+      },
+      duration / Number(speed.value),
+    )
   }
   function move(e: PointerEvent) {
     const box = track.getBoundingClientRect()
@@ -136,6 +183,7 @@ export function timeline(el: HTMLElement, year: number, change: (year: number) =
     span = Number(scale.value)
     setBounds()
     show(year)
+    if (playing) startPlaying()
   }
   speed.onchange = () => {
     if (playing) startPlaying()

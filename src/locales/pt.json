@@ -188,7 +188,7 @@
     "items": [
       [
         "Como usar o globo e a linha do tempo?",
-        "Arraste para girar o globo. Para ajustar o zoom, junte ou afaste dois dedos na tela sensível ao toque ou no trackpad do Mac, ou use a roda do mouse. Selecione um ano para ir até ele. Na velocidade 1×, cada ano dura 0,4 segundo. A linha do tempo pula o ano zero. Em intervalos mais curtos, o espaço entre os anos é uniforme. O ano 1 a.C. precede 1 d.C. Em astronomia, 1 a.C. é 0 e 2 a.C. é −1."
+        "Arraste para girar o globo. Para ajustar o zoom, junte ou afaste dois dedos na tela sensível ao toque ou no trackpad do Mac, ou use a roda do mouse. Selecione um ano para ir até ele. Na linha do tempo completa, a reprodução fica mais lenta à medida que se aproxima do presente. O ano zero é omitido. Nos intervalos mais curtos, os anos têm espaçamento uniforme e a velocidade é constante. O ano 1 a.C. precede 1 d.C. Em astronomia, 1 a.C. é 0 e 2 a.C. é −1."
       ],
       [
         "De onde vêm as fronteiras?",

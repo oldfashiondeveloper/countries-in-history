@@ -188,7 +188,7 @@
     "items": [
       [
         "How do I navigate the globe and timeline?",
-        "Drag to rotate. Use the mouse wheel or pinch with two fingers on a touchscreen or Mac trackpad to zoom. Select the year to jump directly. At 1×, one year takes 0.4 seconds. All time uses uneven intervals to give recent centuries more space. Shorter ranges use a linear scale. Historical dating goes directly from 1 BC to AD 1. In astronomical years, 1 BC is 0 and 2 BC is −1."
+        "Drag to rotate. Use the mouse wheel or pinch with two fingers on a touchscreen or Mac trackpad to zoom. Select the year to jump directly. Playback slows toward the present on the full timeline. Shorter ranges use evenly spaced years and a constant playback speed. Historical dating goes directly from 1 BC to AD 1. In astronomical years, 1 BC is 0 and 2 BC is −1."
       ],
       [
         "Where do the historical borders come from?",

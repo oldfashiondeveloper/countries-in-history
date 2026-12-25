@@ -6,7 +6,7 @@ import changes from './changes.json'
 import topics from './locales/search.json'
 import { geoContains } from 'd3-geo'
 import { gunzipSync, strFromU8 } from 'fflate'
-import { loadBorderIndex, loadBorders } from '../scripts/borders-loader'
+import { loadBorderIndex, loadBorders, prefetchNextBorders } from '../scripts/borders-loader'
 import {
   active,
   serial,
@@ -72,7 +72,12 @@ const visibleClaims = () => claims.filter((c) => active(c, year))
 let globe: Awaited<ReturnType<typeof createGlobe>>
 let selected: Battle | Border | null = null
 let ticket = 0
-const track = timeline(atlas, year, (y) => void setYear(y))
+const track = timeline(
+  atlas,
+  year,
+  (y) => void setYear(y),
+  (y) => void prefetchNextBorders(y, download),
+)
 const nameOf = (e: Battle | BorderEntry) => ('year' in e ? eventName(e) : label(e))
 const participant = (key: string) => names['_dispute:' + key] || key
 const eventIcon = (e: Battle) =>

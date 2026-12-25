@@ -188,7 +188,7 @@
     "items": [
       [
         "Bagaimana cara menggunakan globe dan linimasa?",
-        "Seret untuk memutar globe. Untuk memperbesar atau memperkecil tampilan, gunakan dua jari pada layar sentuh atau trackpad Mac, atau putar roda tetikus. Pilih tahun untuk langsung menuju ke sana. Pada kecepatan 1×, setiap tahun berlangsung 0,4 detik. Linimasa melewati tahun nol. Pada rentang waktu yang lebih pendek, jarak antartahun seragam. Tahun 1 SM langsung diikuti 1 M. Dalam astronomi, 1 SM adalah 0 dan 2 SM adalah −1."
+        "Seret untuk memutar globe. Untuk memperbesar atau memperkecil tampilan, gunakan dua jari pada layar sentuh atau trackpad Mac, atau putar roda tetikus. Pilih tahun untuk langsung menuju ke sana. Pada rentang waktu penuh, pemutaran melambat saat mendekati masa kini. Linimasa melewati tahun nol. Pada rentang yang lebih pendek, jarak antartahun seragam dan kecepatan pemutaran tetap. Tahun 1 SM langsung diikuti 1 M. Dalam astronomi, 1 SM adalah 0 dan 2 SM adalah −1."
       ],
       [
         "Dari mana data batas wilayah berasal?",

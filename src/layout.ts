@@ -58,7 +58,7 @@ export const layout = `
       <div class="player">
         ${btn('prev', 'SkipBack', t.prev, 17)}${btn('play', 'Play', t.play, 22)}${btn('next', 'SkipForward', t.next, 17)}
         <label class="select speed"><select id="speed" aria-label="${t.speed}">
-          ${[0.5, 1, 2, 5, 10, 20].map((n) => '<option value="' + n + '" ' + (n === 1 ? 'selected' : '') + '>' + n + '×</option>').join('')}
+          ${[1, 2, 5, 10, 20].map((n) => '<option value="' + n + '" ' + (n === 1 ? 'selected' : '') + '>' + n + '×</option>').join('')}
         </select>${down}</label>
       </div>
       <div id="track" role="slider" tabindex="0" aria-label="${t.time}"><div class="line"></div><div id="ticks"></div><b></b></div>

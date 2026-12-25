@@ -27,6 +27,7 @@ type Pack = Record<number, DeltaPolygon[]>
 
 const cache = new Map<number, Promise<Pack>>()
 const decoded = new WeakMap<DeltaPolygon[], number[][][][]>()
+const packStarts: number[] = []
 let index: Promise<BorderEntry[]> | undefined
 
 type Download = (path: string) => Promise<Uint8Array>
@@ -43,10 +44,15 @@ async function read<T>(file: string | number, download?: Download): Promise<T> {
 }
 
 export function loadBorderIndex(download?: Download): Promise<BorderEntry[]> {
-  index ??= read<BorderEntry[]>('index', download).catch((error) => {
-    index = undefined
-    throw error
-  })
+  index ??= read<BorderEntry[]>('index', download)
+    .then((rows) => {
+      for (const { chunk, from } of rows) packStarts[chunk] = Math.min(packStarts[chunk] ?? Infinity, from)
+      return rows
+    })
+    .catch((error) => {
+      index = undefined
+      throw error
+    })
   return index
 }
 
@@ -92,4 +98,15 @@ export async function loadBorders(year: number, download?: Download): Promise<Bo
   const chunk = Math.max(...rows.map((row) => row.chunk))
   const pack = await loadPack(chunk, download)
   return rows.map((row) => ({ ...row, coordinates: coordinates(pack[row.id]!) }))
+}
+
+// Warm the first snapshot of the next chronological pack, including decoded rings.
+export async function prefetchNextBorders(year: number, download?: Download) {
+  const next = packStarts.findIndex((start) => start > year)
+  if (next < 0 || cache.has(next)) return
+  try {
+    await loadBorders(packStarts[next], download)
+  } catch {
+    // loadPack evicts failed requests so normal navigation can retry.
+  }
 }

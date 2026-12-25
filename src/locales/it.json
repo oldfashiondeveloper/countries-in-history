@@ -188,7 +188,7 @@
     "items": [
       [
         "Come si usano il globo e la cronologia?",
-        "Trascina per ruotare il globo. Per lo zoom, avvicina o allontana due dita sullo schermo tattile o sul trackpad del Mac, oppure usa la rotellina del mouse. Seleziona un anno per raggiungerlo. Alla velocità di 1×, ogni anno dura 0,4 secondi. La cronologia salta l’anno zero. Negli intervalli più brevi gli anni sono equidistanti. Dopo l’1 a.C. viene l’1 d.C. In astronomia, 1 a.C. è 0 e 2 a.C. è −1."
+        "Trascina per ruotare il globo. Per lo zoom, avvicina o allontana due dita sullo schermo tattile o sul trackpad del Mac, oppure usa la rotellina del mouse. Seleziona un anno per raggiungerlo. Nella vista completa, la riproduzione rallenta avvicinandosi al presente. La cronologia salta l’anno zero. Negli intervalli più brevi gli anni sono equidistanti e la velocità è costante. Dopo l’1 a.C. viene l’1 d.C. In astronomia, 1 a.C. è 0 e 2 a.C. è −1."
       ],
       [
         "Da dove provengono i confini?",
